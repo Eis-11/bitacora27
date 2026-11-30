@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-11-27",
+  lastUpdated: "2026-11-30",
   searchLog: [
     {
       date: "2026-11-21",
@@ -29,6 +29,10 @@ window.VACANTES = {
     {
       date: "2026-11-27",
       summary: "4 nuevas: GM Silao (Becario Soluciones Digitales, oficial), Toshiba GDL (QA Automation Intern, oficial), Capital One CDMX (Technology Internship 2027, oficial, ago 2027) y un becario remoto de desarrollo (agregador). 2 cerradas: GM becario IA/Visión (404 en el portal) y CTA Group León (oferta retirada). Siguen abiertas: Amazon SDE Intern (Zapopan y CDMX), Thomson Reuters, Intel Silicon Flows, HP y Continental HR Automate. Regiones: Guadalajara, CDMX, Guanajuato, San Luis Potosí, Querétaro, Baja California, Zacatecas, Torreón y remoto."
+    },
+    {
+      date: "2026-11-30",
+      summary: "4 nuevas: Caterpillar Practicante de IT en San Luis Potosí (oficial, empieza en enero 2027) y 3 de Computrabajo (Evenplan Querétaro $8,000, Proser Mérida programación, Construkom CDMX). 2 cerradas: Thomson Reuters Application Support (ya no está en Workday) e Intel GDL Software Intern (sin plaza vigente). HP Tlaquepaque sigue abierta. Indeed bloquea la lectura automática."
     }
   ],
   items: [
@@ -236,9 +240,9 @@ window.VACANTES = {
       stack: ["C", "C++", "Python", "Automatización", "IA"],
       fuente: "Built In / iAgora",
       url: "https://builtin.com/job/software-intern/4559063",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Intel GDL publica internships todo el año; revisa jobs.intel.com filtrando Guadalajara.",
+      nota: "CERRADA (30 nov 2026): no hay Software Intern de Guadalajara en el portal oficial de Intel. Intel GDL publica internships todo el año; revisa jobs.intel.com filtrando Guadalajara.",
       encontrada: "2026-11-21"
     },
     {
@@ -350,9 +354,9 @@ window.VACANTES = {
       stack: ["Soporte de aplicaciones", "SQL", "Testing"],
       fuente: "Thomson Reuters Careers (Workday, oficial, JREQ203709)",
       url: "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Mexico-Mexico-City/Internship---Application-Support_JREQ203709",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Pide estar estudiando (encaja con 9°/residencia). Empresa global con muy buena reputación y modelo híbrido.",
+      nota: "CERRADA (30 nov 2026): ya no aparece en el portal oficial de Thomson Reuters. Pide estar estudiando (encaja con 9°/residencia). Empresa global con muy buena reputación y modelo híbrido.",
       encontrada: "2026-11-22"
     },
     {
@@ -582,6 +586,82 @@ window.VACANTES = {
       encaje: "medio",
       nota: "Remoto (puedes hacerlo desde Zacatecas), pero son solo 15 h/semana: confirma si alcanza las horas que pide tu residencia. Empieza en soporte/testing y luego pasa a desarrollo.",
       encontrada: "2026-11-27"
+    },
+    {
+      id: "cat-slp-practicante-it-2027", top: true,
+      titulo: "Practicante de IT (digitalización y automatización)",
+      empresa: "Caterpillar",
+      ciudad: "San Luis Potosí, SLP (Parque Industrial Logistik)",
+      region: "San Luis Potosí",
+      modalidad: "Presencial, tiempo completo (lunes a viernes)",
+      inicio: "Enero 2027",
+      duracion: "Periodo de prácticas (convenio escuela-empresa)",
+      pago: "Beca + comedor subsidiado, transporte y seguro",
+      requisitos: "Estudiante de ISC / Sistemas / Software (la vacante dice 5°–8° semestre: confirma si aceptan 9° en residencia). Deseable: Office avanzado, inglés intermedio, Power Platform (Power Apps, Power Automate, Power BI), Python, C#, JavaScript, C++, Linux, bases de datos, SharePoint y Git.",
+      stack: ["C#", "Python", "JavaScript", "Power Platform", "Power BI", "SQL", "Git", "Linux"],
+      fuente: "Caterpillar Careers (Workday, oficial, R0000407051)",
+      url: "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/San-Luis-Potosi-San-Luis-Potos/Practicante-de-IT_R0000407051",
+      verificacion: "oficial",
+      encaje: "alto",
+      nota: "Publicada ~25 nov 2026 y empieza en enero: coincide con tu residencia. Pide C# y SQL, lo que ya estudias. Antes de postularte, pregunta si aceptan a alguien de 9° semestre.",
+      encontrada: "2026-11-30"
+    },
+    {
+      id: "evenplan-qro-becario-software-ti",
+      titulo: "Becario de Ing. de Software / Sistemas Computacionales / TI",
+      empresa: "Servicios Integrales Evenplan (para empresa global de electrónica)",
+      ciudad: "Santa Rosa Jáuregui, Querétaro",
+      region: "Querétaro",
+      modalidad: "Presencial",
+      inicio: "Por confirmar (publicada ~24 nov 2026)",
+      duracion: "Prácticas profesionales",
+      pago: "$8,000/mes",
+      requisitos: "Estudiante de Sistemas Computacionales, Software, Mecatrónica o TI. Actividades: documentación de proyectos, apoyo en implementación y en proyectos de automatización.",
+      stack: ["Automatización", "Documentación", "TI"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-ingde-software-ing-mecatronica-sistemas-comp-ti-en-santa-rosa-jauregui-qtro-en-queretaro-A048F7BBB57987DD61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es la beca más alta de esta búsqueda. Es una agencia que recluta para otra empresa: pregunta el nombre de la empresa y si la fecha de inicio coincide con enero 2027.",
+      encontrada: "2026-11-30"
+    },
+    {
+      id: "proser-merida-becario-programacion",
+      titulo: "Becario de programación (últimos semestres)",
+      empresa: "Proser Grupo Constructor",
+      ciudad: "Mérida, Yuc.",
+      region: "Yucatán",
+      modalidad: "Presencial",
+      inicio: "Por confirmar (publicada ~25 nov 2026)",
+      duracion: "Por temporada",
+      pago: "$3,700/mes",
+      requisitos: "Estudiante de últimos semestres de Sistemas, Informática o afín; bases de desarrollo (PHP, JavaScript o Python), bases de datos y Git; deseable algún framework web.",
+      stack: ["PHP", "JavaScript", "Python", "SQL", "Git"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-programacion-ultimos-semestres-en-merida-81F5C3D38DC264BB61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "El puesto sí es de desarrollo y pide últimos semestres, como tú. En contra: la beca es baja y hay que ir a Mérida.",
+      encontrada: "2026-11-30"
+    },
+    {
+      id: "construkom-cdmx-becario-sistemas",
+      titulo: "Becario/a de Sistemas",
+      empresa: "Construkom",
+      ciudad: "Álvaro Obregón, CDMX",
+      region: "CDMX",
+      modalidad: "Presencial",
+      inicio: "Por confirmar (publicada 29 nov 2026)",
+      duracion: "Por temporada",
+      pago: "$4,000/mes",
+      requisitos: "Estudiante de Sistemas, Informática o afín; interés en tecnología y actitud de servicio.",
+      stack: ["Soporte TI", "Sistemas"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-sistemas-en-alvaro-obregon-D59C34698395D77F61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Es más de soporte que de programar. Tenla solo como respaldo en CDMX.",
+      encontrada: "2026-11-30"
     }
   ]
 };

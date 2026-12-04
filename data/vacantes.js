@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-02",
+  lastUpdated: "2026-12-04",
   searchLog: [
     {
       date: "2026-11-21",
@@ -37,6 +37,10 @@ window.VACANTES = {
     {
       date: "2026-12-02",
       summary: "12 nuevas: 2 oficiales de Caterpillar que empiezan en enero 2027 (Data Science en Monterrey y Desarrollo Digital en Acuña), becario C#/.NET/SQL vía Adecco (Tlalnepantla) y 9 más de Computrabajo/OCC (CDMX, Monterrey, Guanajuato, Morelia y Culiacán). 1 cerrada: Capital One Technology Development Program. Siguen abiertas: Amazon (2), Caterpillar SLP, GM Soluciones Digitales, HP, Intel, Continental, Toshiba y Capital One Internship. Thomson Reuters y Bosch sin plazas de becario TI; sin novedades en Zacatecas, Aguascalientes ni Torreón, ni bancos TecNM 2027."
+    },
+    {
+      date: "2026-12-04",
+      summary: "6 nuevas: BMW Group IT Internship en San Luis Potosí (oficial, 1 ene–30 jun 2027, $9,600; encaje alto), Siemens Application Support Intern CDMX, Amazon BI Engineer Intern Apodaca y Continental Project Automation Intern SLP (oficiales), más Talisis Monterrey y FORVIA Silao (Computrabajo). 1 cerrada: GM Becario Soluciones Digitales (404). Siguen abiertas: Amazon SDE (2), HP, Intel Silicon Flows, Continental HR Automate y Capital One Internship; Bosch y Thomson Reuters sin becarios TI; sin novedades en Zacatecas, Aguascalientes ni Torreón."
     }
   ],
   items: [
@@ -529,9 +533,9 @@ window.VACANTES = {
       stack: ["JavaScript", "Google Apps Script", "Power Platform", "AppSheet", "Looker"],
       fuente: "GM Careers (oficial, JR-202623844)",
       url: "https://search-careers.gm.com/en/jobs/jr-202623844/becario-de-innovacion-y-desarrollo-de-soluciones-digitales/",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Desarrollo de herramientas digitales con JavaScript para manufactura: encaja con tu perfil. OJO: piden que te quede al menos un año para graduarte; pregunta si aceptan residencia de último semestre.",
+      nota: "4 dic 2026: CERRADA — la publicación da 404 en el portal de GM y ya no aparece en el listado de becarios México. Antes: desarrollo de herramientas digitales con JavaScript para manufactura: encaja con tu perfil. OJO: piden que te quede al menos un año para graduarte; pregunta si aceptan residencia de último semestre.",
       encontrada: "2026-11-27"
     },
     {
@@ -894,6 +898,149 @@ window.VACANTES = {
       encaje: "medio",
       nota: "Menciona .NET y acepta últimos semestres, aunque el trabajo es más de pruebas. Es una publicación vieja: confirma que siga vigente.",
       encontrada: "2026-12-02"
+    },
+    {
+      id: "bmw-slp-it-internship-ene-jun-2027",
+      top: true,
+      titulo: "IT Internship",
+      empresa: "BMW Group",
+      ciudad: "San Luis Potosí, SLP (Planta BMW Group)",
+      region: "San Luis Potosí",
+      modalidad: "Presencial, lun–vie, 40 h/semana (preferente 7:00–14:30)",
+      inicio: "1 de enero de 2027",
+      duracion: "6 meses (1 ene – 30 jun 2027)",
+      pago: "$9,600 MXN/mes + vacaciones, prima vacacional, aguinaldo y PTU",
+      requisitos: "Estudiante activo de Computer Science, TI o afín de 6° a 9° semestre; promedio 80/100; RFC vigente; buen manejo de MS Office; comunicación y gestión de proyectos; inglés avanzado.",
+      stack: [
+        "TI",
+        "Proyectos de digitalización"
+      ],
+      fuente: "BMW Group Jobs (oficial, ID 195197)",
+      url: "https://jobs.bmwgroup.com/job/IT-Internship/195197-en_US/",
+      verificacion: "oficial",
+      encaje: "alto",
+      nota: "Fechas exactas de tu residencia (ene–jun 2027) y aceptan 9° semestre. Publicada el 7 sep 2026 y sigue abierta al 4 dic. Proceso por la plataforma Visio Talent: revisa tu correo personal. Piden inglés avanzado.",
+      encontrada: "2026-12-04"
+    },
+    {
+      id: "siemens-cdmx-ssp-application-support-intern",
+      top: true,
+      titulo: "Strategic Student Program – Application Support Engineer Intern",
+      empresa: "Siemens Industry Software (Siemens Digital Industries)",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Híbrido, medio tiempo",
+      inicio: "Por confirmar",
+      duracion: "Plazo fijo (programa de estudiantes)",
+      pago: "Competitivo + prestaciones de ley y seguro médico (monto no publicado)",
+      requisitos: "Estudiante de ingeniería con graduación entre dic 2026 y jun 2027; medio tiempo; inglés avanzado; conocimientos de hardware y sistemas operativos (Windows/Linux); instalación y licenciamiento deseable.",
+      stack: [
+        "Soporte de aplicaciones",
+        "Windows",
+        "Linux",
+        "Licenciamiento"
+      ],
+      fuente: "Siemens Careers (oficial, Job ID 494283)",
+      url: "https://jobs.siemens.com/en_US/externaljobs/JobDetail/494283",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "Tu fecha de egreso (jun 2027) entra justo en lo que piden y es empresa top con posible contratación al egresar. Es soporte técnico de software (no desarrollo) y medio tiempo: confirma que te sirva como residencia. Publicada desde feb 2026 pero sigue activa.",
+      encontrada: "2026-12-04"
+    },
+    {
+      id: "amazon-apodaca-bi-engineer-intern",
+      top: true,
+      titulo: "Business Intelligence Engineer Intern",
+      empresa: "Amazon",
+      ciudad: "Apodaca, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial 5 días/semana, 6 h diarias (30 h/semana)",
+      inicio: "Por confirmar",
+      duracion: "12 meses",
+      pago: "No especificado",
+      requisitos: "Licenciatura en curso (matemáticas, ingeniería, estadística, computación, negocios o afín) con fecha de titulación entre ene 2025 y dic 2027; Excel (tablas dinámicas, BUSCARV, gráficas); SQL para extraer datos; inglés intermedio; disponibilidad para 12 meses.",
+      stack: [
+        "SQL",
+        "Excel",
+        "Reportes / BI"
+      ],
+      fuente: "Amazon Jobs (oficial, ID 10621454)",
+      url: "https://www.amazon.jobs/en/jobs/10621454/business-intel-eng-intern",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "Publicada el 4 dic 2026. Usa SQL (tu stack) en Amazon, pero dura 12 meses: excede tu periodo ene–jun; pregunta si se puede acortar o si te conviene seguir después de la residencia.",
+      encontrada: "2026-12-04"
+    },
+    {
+      id: "continental-slp-project-automation-intern",
+      top: true,
+      titulo: "Project – Automation Intern",
+      empresa: "Continental",
+      ciudad: "San Luis Potosí, SLP",
+      region: "San Luis Potosí",
+      modalidad: "Presencial",
+      inicio: "Por confirmar",
+      duracion: "No especificada",
+      pago: "No especificado",
+      requisitos: "Perfil Ing. Industrial / Calidad / Mecánica / Administración; Excel intermedio-avanzado; Power BI y Power Apps (deseable); análisis y organización; inglés deseable.",
+      stack: [
+        "Power BI",
+        "Power Apps",
+        "Excel",
+        "Automatización de reportes"
+      ],
+      fuente: "Continental vía SmartRecruiters (oficial, 744000155320932)",
+      url: "https://jobs.smartrecruiters.com/Continental/744000155320932-project-automation-intern",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "Automatización de reportes e indicadores para Ingeniería. Piden carreras industriales, pero Power Apps/Power BI encajan con sistemas: vale la pena postular junto con la de HR Automate (misma planta). Publicada el 13 oct 2026.",
+      encontrada: "2026-12-04"
+    },
+    {
+      id: "talisis-mty-practicante-ti",
+      titulo: "Practicante TI (Tecnologías de la Información)",
+      empresa: "Talisis (U-ERRE, UNID, Harmon Hall)",
+      ciudad: "Centro de Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial (oficina lun–vie 8:00–19:00)",
+      inicio: "Por confirmar",
+      duracion: "Por temporada (prácticas)",
+      pago: "Apoyo económico mensual (monto a convenir), seguro de vida y de accidentes",
+      requisitos: "Estudiante activo de Sistemas Computacionales, Informática, TI o afín; conocimientos básicos de tecnología; no requiere experiencia.",
+      stack: [
+        "TI",
+        "Programación"
+      ],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-ti-tecnologias-de-la-informacion-en-monterrey-A56DBC1569CABC9E61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Dan convenio y carta al terminar y mencionan experiencia en programación. Pregunta las fechas y el horario exacto (el de oficina es amplio).",
+      encontrada: "2026-12-04"
+    },
+    {
+      id: "forvia-silao-practicante-soporte-it",
+      titulo: "Practicante de Soporte IT",
+      empresa: "FORVIA (vía ANCABE)",
+      ciudad: "Silao de la Victoria, Gto.",
+      region: "Guanajuato",
+      modalidad: "Presencial, lun–vie 8:00–16:00",
+      inicio: "Por confirmar",
+      duracion: "6 a 12 meses",
+      pago: "$7,500 MXN/mes",
+      requisitos: "Estudiante activo de Sistemas Computacionales, Informática o afín; RFC y seguro facultativo; inglés intermedio; disponibilidad de 6 a 12 meses.",
+      stack: [
+        "Soporte técnico",
+        "Windows",
+        "Redes",
+        "Respaldos"
+      ],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-soporte-it-en-silao-de-la-victoria-6C1B6B08EE521F1161373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Planta automotriz global. Es soporte e infraestructura (parches, inventario, servidor de respaldos), no desarrollo; la duración mínima de 6 meses coincide con ene–jun.",
+      encontrada: "2026-12-04"
     }
   ]
 };

@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-04",
+  lastUpdated: "2026-12-05",
   searchLog: [
     {
       date: "2026-11-21",
@@ -41,6 +41,10 @@ window.VACANTES = {
     {
       date: "2026-12-04",
       summary: "6 nuevas: BMW Group IT Internship en San Luis Potosí (oficial, 1 ene–30 jun 2027, $9,600; encaje alto), Siemens Application Support Intern CDMX, Amazon BI Engineer Intern Apodaca y Continental Project Automation Intern SLP (oficiales), más Talisis Monterrey y FORVIA Silao (Computrabajo). 1 cerrada: GM Becario Soluciones Digitales (404). Siguen abiertas: Amazon SDE (2), HP, Intel Silicon Flows, Continental HR Automate y Capital One Internship; Bosch y Thomson Reuters sin becarios TI; sin novedades en Zacatecas, Aguascalientes ni Torreón."
+    },
+    {
+      date: "2026-12-05",
+      summary: "3 nuevas (Computrabajo): Practicante de Soporte Técnico en Torreón (Human Staff, $1,500/semana), becario de herramientas digitales Power BI/Power Apps en Toluca (Evenplan, $8,000) y Becario en Sistemas en CDMX (Forefront Médica); 0 cerradas. Siguen abiertas en portales oficiales: Amazon SDE (Zapopan y CDMX) y BI Apodaca, HP, Intel Silicon Flows, Capital One Internship y Continental (2); las 15 de Computrabajo revisadas siguen publicadas. Sin becarios TI nuevos en Thomson Reuters, Bosch, GM, John Deere, Intel u Oracle; sin novedades en Zacatecas ni Aguascalientes."
     }
   ],
   items: [
@@ -1041,6 +1045,74 @@ window.VACANTES = {
       encaje: "medio",
       nota: "Planta automotriz global. Es soporte e infraestructura (parches, inventario, servidor de respaldos), no desarrollo; la duración mínima de 6 meses coincide con ene–jun.",
       encontrada: "2026-12-04"
+    },
+    {
+      id: "humanstaff-torreon-practicante-soporte-tecnico",
+      titulo: "Practicante de Soporte Técnico",
+      empresa: "Human Staff (Human Group)",
+      ciudad: "Torreón, Coah.",
+      region: "Torreón (Coahuila)",
+      modalidad: "Presencial, lun–vie 8:30–18:00",
+      inicio: "Por confirmar",
+      duracion: "Por confirmar",
+      pago: "$1,500 MXN/semana (apoyo económico)",
+      requisitos: "Interés en tecnología; soporte técnico básico, administración de sistemas y control de equipos asignados.",
+      stack: [
+        "Soporte técnico",
+        "Administración de sistemas"
+      ],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-soporte-tecnico-en-torreon-66A826D811E26AC261373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Primera vacante en Torreón en semanas. Es soporte (no desarrollo) y el horario es largo; pregunta si aceptan residencia ene–jun y si ajustan horario.",
+      encontrada: "2026-12-05"
+    },
+    {
+      id: "evenplan-toluca-becario-programacion-digital",
+      titulo: "Becario de Ing. Mecatrónica / Mecánica / Programación / Química (herramientas digitales)",
+      empresa: "Servicios Integrales Evenplan (para empresa trasnacional)",
+      ciudad: "Toluca, Edo. Méx.",
+      region: "Otra",
+      modalidad: "Presencial",
+      inicio: "Por confirmar",
+      duracion: "Por confirmar",
+      pago: "$8,000 MXN/mes libres + seguro contra accidentes",
+      requisitos: "Estudiante activo desde 5° semestre (1 año para terminar) de Mecatrónica, Mecánica, Programación o Química.",
+      stack: [
+        "Power BI",
+        "Power Apps",
+        "Copilot",
+        "Digitalización"
+      ],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-ing mecatronica ing mecanica programacion ing quimica-en-toluca-en-toluca-7D177961A058DCFC61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Crear herramientas digitales (Power BI, Power Apps) para líneas productivas; liberan prácticas profesionales. Confirma que acepten 9° semestre y fechas ene–jun.",
+      encontrada: "2026-12-05"
+    },
+    {
+      id: "forefront-cdmx-becario-sistemas",
+      titulo: "Becario en Sistemas – Prácticas profesionales",
+      empresa: "Forefront Médica México",
+      ciudad: "Benito Juárez, CDMX",
+      region: "CDMX",
+      modalidad: "Presencial, medio tiempo (8:00–13:00 o 13:00–16:00)",
+      inicio: "Por confirmar",
+      duracion: "Contrato por tiempo determinado",
+      pago: "A convenir + ayuda de transporte",
+      requisitos: "Licenciatura en Informática o afín en últimos semestres; mantenimiento de equipos, soporte N1/N2, configuración de equipos.",
+      stack: [
+        "Soporte técnico",
+        "Mantenimiento de equipos"
+      ],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-en-sistemas-practicas-profesionales-en-benito-juarez-564D59DBEAB8217861373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Liberan prácticas profesionales o servicio social. Es soporte, no desarrollo; medio tiempo compatible con escuela.",
+      encontrada: "2026-12-05"
     }
   ]
 };

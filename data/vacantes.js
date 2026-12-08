@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-05",
+  lastUpdated: "2026-12-08",
   searchLog: [
     {
       date: "2026-11-21",
@@ -45,6 +45,10 @@ window.VACANTES = {
     {
       date: "2026-12-05",
       summary: "3 nuevas (Computrabajo): Practicante de Soporte Técnico en Torreón (Human Staff, $1,500/semana), becario de herramientas digitales Power BI/Power Apps en Toluca (Evenplan, $8,000) y Becario en Sistemas en CDMX (Forefront Médica); 0 cerradas. Siguen abiertas en portales oficiales: Amazon SDE (Zapopan y CDMX) y BI Apodaca, HP, Intel Silicon Flows, Capital One Internship y Continental (2); las 15 de Computrabajo revisadas siguen publicadas. Sin becarios TI nuevos en Thomson Reuters, Bosch, GM, John Deere, Intel u Oracle; sin novedades en Zacatecas ni Aguascalientes."
+    },
+    {
+      date: "2026-12-08",
+      summary: "5 nuevas, ninguna con encaje alto: Toshiba DevOps/Infrastructure Intern en Guadalajara (oficial, sin fechas; encaje medio), Oracle Intern Software Engineer en Zapopan (oficial, inicia jul 2027), Lyft Frontend Intern CDMX y C3 AI QA Intern GDL (verano 2027) y Probecarios Tijuana análisis de datos (12 meses). 0 cerradas. Siguen abiertas en portales oficiales: Amazon SDE (Zapopan y CDMX) y BI Apodaca, HP Data & Systems, Intel Silicon Flows, Capital One Internship, Continental (2) y Toshiba QA. Sin becarios TI nuevos en Thomson Reuters, Bosch o GM; sin novedades en Zacatecas, Aguascalientes ni Torreón."
     }
   ],
   items: [
@@ -1113,6 +1117,104 @@ window.VACANTES = {
       encaje: "medio",
       nota: "Liberan prácticas profesionales o servicio social. Es soporte, no desarrollo; medio tiempo compatible con escuela.",
       encontrada: "2026-12-05"
+    },
+    {
+      id: "oracle-zapopan-intern-software-engineer-2027",
+      top: true,
+      titulo: "Intern Software Engineer",
+      empresa: "Oracle",
+      ciudad: "Zapopan, Jal.",
+      region: "Guadalajara (Jalisco)",
+      modalidad: "Presencial (Oracle Zapopan)",
+      inicio: "Julio 2027 (estimado)",
+      duracion: "No especificada (30 h/semana)",
+      pago: "No especificado (\"competitive compensation\")",
+      requisitos: "Estudiante activo de Licenciatura/Ingeniería en Computación o afín durante toda la práctica; egreso esperado dentro de 2 años del inicio; disponibilidad de 30 h/semana; bases de programación en al menos un lenguaje; CV en inglés. Deseable: bases de datos/SQL, pruebas, nube, IA.",
+      stack: ["Programación general","SQL","Cloud","Testing","IA/ML (deseable)"],
+      fuente: "Oracle Careers (oficial, requisición 352861, publicada 4 dic 2026)",
+      url: "https://careers.oracle.com/en/sites/jobsearch/job/352861",
+      verificacion: "oficial",
+      encaje: "bajo",
+      nota: "Muy buen perfil (desarrollo de software en Oracle MDC) pero empieza en julio 2027 y exige seguir inscrito: no cubre ene–jun 2027. Útil solo si tu residencia se pudiera mover o sigues como estudiante.",
+      encontrada: "2026-12-08"
+    },
+    {
+      id: "toshiba-gdl-devops-infra-intern",
+      top: true,
+      titulo: "Intern – DevOps/Infrastructure Engineer",
+      empresa: "Toshiba Global Commerce Solutions",
+      ciudad: "Guadalajara, Jal.",
+      region: "Guadalajara (Jalisco)",
+      modalidad: "Presencial (oficina Guadalajara)",
+      inicio: "Por confirmar (publicada 8 dic 2026)",
+      duracion: "No especificada",
+      pago: "No especificado",
+      requisitos: "Estudiante de Computación, TI o afín; bases de Windows y Linux/Unix y línea de comandos; Python, Bash o PowerShell es plus; interés en DevOps, CI/CD, automatización y nube; inglés fluido.",
+      stack: ["DevOps","CI/CD","Linux","Windows","PowerShell","Python","Bash"],
+      fuente: "Toshiba Careers (Greenhouse, oficial, ID 5320384007)",
+      url: "https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5320384007",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "Recién publicada; sin fechas definidas, así que podría encajar con ene–jun 2027 (pregúntalo al postular). Más infraestructura/DevOps que desarrollo C#.",
+      encontrada: "2026-12-08"
+    },
+    {
+      id: "lyft-cdmx-frontend-intern-summer-2027",
+      top: true,
+      titulo: "Software Engineer Intern, Frontend (Summer 2027)",
+      empresa: "Lyft",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Presencial (oficina CDMX)",
+      inicio: "Verano 2027",
+      duracion: "12 semanas, 40 h/semana",
+      pago: "No especificado",
+      requisitos: "Estudiante de Computación o afín en universidad mexicana; egreso entre dic 2027 y verano 2028 (obligatorio); JavaScript, CSS, HTML y frameworks modernos (React); fundamentos de CS; buen inglés; CV en inglés.",
+      stack: ["JavaScript","HTML","CSS","React"],
+      fuente: "Lyft Careers (Greenhouse, oficial, ID 8797819002)",
+      url: "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002",
+      verificacion: "oficial",
+      encaje: "bajo",
+      nota: "Stack frontend muy afín, pero es de verano 2027 y pide egresar dic 2027 o después: no encaja con residencia ene–jun 2027.",
+      encontrada: "2026-12-08"
+    },
+    {
+      id: "c3ai-gdl-qa-intern-summer-2027",
+      titulo: "QA Engineer – Intern (Summer 2027)",
+      empresa: "C3 AI",
+      ciudad: "Guadalajara, Jal.",
+      region: "Guadalajara (Jalisco)",
+      modalidad: "Presencial (Guadalajara)",
+      inicio: "Verano 2027",
+      duracion: "Programa de verano",
+      pago: "No especificado",
+      requisitos: "Estudiante de Computación o afín; programación básica para automatizar casos de prueba; planes y casos de prueba, triage de defectos; uso de asistentes de IA para scripts de prueba.",
+      stack: ["QA","Testing automatizado","IA"],
+      fuente: "C3 AI Careers (Greenhouse, oficial, ID 8739266002)",
+      url: "https://c3.ai/job-description/8739266002?gh_jid=8739266002",
+      verificacion: "oficial",
+      encaje: "bajo",
+      nota: "Mismo programa de verano 2027 que el Software Engineer Intern de C3 AI ya registrado; fechas no encajan con ene–jun 2027.",
+      encontrada: "2026-12-08"
+    },
+    {
+      id: "probecarios-tijuana-becario-analisis-calidad-datos",
+      titulo: "Becario de Análisis y Calidad de Datos",
+      empresa: "Probecarios (para empresa global de tecnología médica)",
+      ciudad: "Tijuana, B.C. (Col. Leandro Valle)",
+      region: "Baja California",
+      modalidad: "Presencial, L–V 7:00–13:00",
+      inicio: "Inmediato (publicada 8 dic 2026)",
+      duracion: "12 meses",
+      pago: "$10,000 MXN/mes netos + seguro contra accidentes",
+      requisitos: "Estudiante activo desde 7° semestre de Sistemas Computacionales; debe seguir inscrito al menos hasta dic 2027 (no egresados); Excel intermedio (tablas dinámicas); inglés básico.",
+      stack: ["Excel","Análisis de datos","Calidad de datos"],
+      fuente: "Computrabajo (Probecarios, empresa verificada)",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-analisis-y-calidad-de-datos-tijuana-baja-california-en-tijuana-88170C9A789AC53061373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Proyecto de depuración de datos del sistema NRP. Buen pago, pero dura 12 meses y exige seguir inscrito hasta dic 2027: difícil de empatar con residencia ene–jun 2027.",
+      encontrada: "2026-12-08"
     }
   ]
 };

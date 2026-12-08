@@ -49,6 +49,10 @@ window.VACANTES = {
     {
       date: "2026-12-08",
       summary: "5 nuevas, ninguna con encaje alto: Toshiba DevOps/Infrastructure Intern en Guadalajara (oficial, sin fechas; encaje medio), Oracle Intern Software Engineer en Zapopan (oficial, inicia jul 2027), Lyft Frontend Intern CDMX y C3 AI QA Intern GDL (verano 2027) y Probecarios Tijuana análisis de datos (12 meses). 0 cerradas. Siguen abiertas en portales oficiales: Amazon SDE (Zapopan y CDMX) y BI Apodaca, HP Data & Systems, Intel Silicon Flows, Capital One Internship, Continental (2) y Toshiba QA. Sin becarios TI nuevos en Thomson Reuters, Bosch o GM; sin novedades en Zacatecas, Aguascalientes ni Torreón."
+    },
+    {
+      date: "2026-12-08",
+      summary: "Segunda revisión del día: 0 nuevas y 0 cerradas. Amazon, Continental (sumó un Intern de Ingeniería Industrial en SLP, que no es de software), Bosch, Intel y HP no tienen becarios de TI nuevos en México. Hay una pista sin confirmar: Corporativo PREA en Torreón (Prácticas de Desarrollo de Software y Programación, en Indeed, que bloquea la lectura); revísala a mano. Regiones: Torreón, Aguascalientes, Zacatecas, Querétaro, SLP, Saltillo, Chihuahua, Guadalajara, Monterrey, CDMX y remoto."
     }
   ],
   items: [

@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-08",
+  lastUpdated: "2026-12-10",
   searchLog: [
     {
       date: "2026-11-21",
@@ -53,6 +53,10 @@ window.VACANTES = {
     {
       date: "2026-12-08",
       summary: "Segunda revisión del día: 0 nuevas y 0 cerradas. Amazon, Continental (sumó un Intern de Ingeniería Industrial en SLP, que no es de software), Bosch, Intel y HP no tienen becarios de TI nuevos en México. Hay una pista sin confirmar: Corporativo PREA en Torreón (Prácticas de Desarrollo de Software y Programación, en Indeed, que bloquea la lectura); revísala a mano. Regiones: Torreón, Aguascalientes, Zacatecas, Querétaro, SLP, Saltillo, Chihuahua, Guadalajara, Monterrey, CDMX y remoto."
+    },
+    {
+      date: "2026-12-10",
+      summary: "6 nuevas, ninguna con encaje alto: VIAKEM Practicante Desarrollo TI en N.L. (C#/ASP.NET/SQL Server; Indeed, sin confirmar fechas), Bravo Montacargas SLP (automatización e IA), CALVEK Querétaro (soporte TI), HP Finance RPA Intern en Tlaquepaque (oficial, exige graduarse en dic 2027), Probecarios San Pedro (12 meses) y un becario tester móvil en Polanco. 0 cerradas: siguen abiertas Amazon (3), HP Data & Systems, Intel Silicon Flows, Capital One Internship, Caterpillar (3) y Continental (2); sin becarios TI nuevos en Thomson Reuters ni Bosch. Regiones: Monterrey, Guadalajara, CDMX, Querétaro, SLP, Aguascalientes, Torreón, Zacatecas, Saltillo y remoto."
     }
   ],
   items: [
@@ -1219,6 +1223,120 @@ window.VACANTES = {
       encaje: "bajo",
       nota: "Proyecto de depuración de datos del sistema NRP. Buen pago, pero dura 12 meses y exige seguir inscrito hasta dic 2027: difícil de empatar con residencia ene–jun 2027.",
       encontrada: "2026-12-08"
+    },
+    {
+      id: "viakem-nl-practicante-desarrollo-ti",
+      titulo: "Practicante Desarrollo TI",
+      empresa: "VIAKEM",
+      ciudad: "Parque Industrial Stiva Barragán, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial, medio tiempo",
+      inicio: "No especificado (publicada ~20 nov 2026)",
+      duracion: "No especificada",
+      pago: "~$8,000 MXN/mes (según el resumen de Indeed)",
+      requisitos: "Estudiante de Ing. en Sistemas, Software, TI o afín; seguro facultativo vigente; disponibilidad para prácticas.",
+      stack: ["C#","ASP.NET","SQL Server","APIs REST","Git"],
+      fuente: "Indeed (vía buscador; Indeed bloquea la lectura automática)",
+      url: "https://mx.indeed.com/cmp/Viakem/jobs",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es la que mejor coincide con tu stack (C#, ASP.NET, SQL Server y Git). Empresa mexicana de química fina. No pude abrir la oferta ni confirmar fechas: búscala a mano en Indeed como «VIAKEM Practicante Desarrollo TI».",
+      encontrada: "2026-12-10"
+    },
+    {
+      id: "bravo-montacargas-slp-practicante-sistemas-inteligentes",
+      titulo: "Practicante de Sistemas Inteligentes y TI",
+      empresa: "Bravo Montacargas SLP",
+      ciudad: "Zona Industrial, San Luis Potosí, S.L.P.",
+      region: "San Luis Potosí",
+      modalidad: "Presencial, L–V 9:00–14:00",
+      inicio: "No especificado (publicada 9 dic 2026)",
+      duracion: "No especificada",
+      pago: "$4,000 MXN/mes netos (pago quincenal)",
+      requisitos: "Estudiante de Ing. en Sistemas, Informática, Software o TI; UML y modelado de sistemas; diagramas de flujo y documentación técnica; seguro facultativo vigente (indispensable). Deseable: BPMN, Draw.io/Lucidchart/Mermaid.",
+      stack: ["Automatización","APIs","LLM / IA","UML","BPMN"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-sistemas-inteligentes-y-ti-en-san-luis-potosi-8032E7AB8895072C61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Proyectos de automatización, integración de APIs (CRM, correo, bases de datos) y agentes con LLM. El horario de medio día deja espacio para la escuela. El pago es bajo y no indica fechas.",
+      encontrada: "2026-12-10"
+    },
+    {
+      id: "calvek-qro-practicante-ti-sistemas",
+      titulo: "Practicante TI / Sistemas",
+      empresa: "CALVEK",
+      ciudad: "Santiago de Querétaro, Qro.",
+      region: "Querétaro",
+      modalidad: "Presencial, L–V matutino",
+      inicio: "No especificado (publicada ~6 dic 2026)",
+      duracion: "No especificada",
+      pago: "Apoyo económico mensual (monto no publicado)",
+      requisitos: "Estudiante activo de últimos semestres de TI, Sistemas Computacionales, Redes o afín; Windows, Office 365, mantenimiento preventivo/correctivo y redes básicas; seguro facultativo vigente; vivir en Querétaro.",
+      stack: ["Soporte técnico","Redes","Office 365","Windows"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-ti-practicante-de-sistemas-en-queretaro-E5421C167BC78A3761373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es de soporte e infraestructura, no de desarrollo. Ofrece mentoría 1 a 1, respeta semanas de exámenes y libera prácticas profesionales formalmente.",
+      encontrada: "2026-12-10"
+    },
+    {
+      id: "hp-tlaquepaque-finance-rpa-intern", top: true,
+      titulo: "Finance Robotic Process Automation Intern",
+      empresa: "HP Inc.",
+      ciudad: "San Pedro Tlaquepaque, Jal.",
+      region: "Guadalajara (Jalisco)",
+      modalidad: "Presencial, tiempo completo",
+      inicio: "No especificado (publicada 8 dic 2026)",
+      duracion: "1 año (pagado)",
+      pago: "Pagado (monto no publicado)",
+      requisitos: "Estudiante de licenciatura en Computer Science, Computer/Software Engineering o afín que se gradúe en diciembre de 2027 (obligatorio); inglés fluido; CV en inglés con fecha de graduación. Deseable: programación, diseño de software, Agile.",
+      stack: ["RPA","Python","Bases de datos","GenAI"],
+      fuente: "HP Careers (Workday)",
+      url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Finance-Robotic-Process-Automation-Intern_UNI5132",
+      verificacion: "oficial",
+      encaje: "bajo",
+      nota: "Automatizar procesos de finanzas con RPA, Python, bases de datos y GenAI. Exige graduarse en dic 2027 y dura un año: no empata con una residencia ene–jun 2027 si egresas a mediados de 2027.",
+      encontrada: "2026-12-10"
+    },
+    {
+      id: "probecarios-spgg-becario-sistemas-bilingue",
+      titulo: "Becario de Ingeniería en Sistemas / Eléctrico Bilingüe",
+      empresa: "Probecarios (para compañía estadounidense de hardware, software y automatización)",
+      ciudad: "San Pedro Garza García, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Híbrido, L–V 8:00–14:00",
+      inicio: "No especificado (publicada ~8 dic 2026)",
+      duracion: "12 meses",
+      pago: "$9,000 MXN/mes",
+      requisitos: "Estudiante activo desde 6° semestre de Ing. Sistemas, Electrónica o Mecatrónica; debe seguir inscrito 18 meses; inglés avanzado (con examen); Excel avanzado; macros y Python.",
+      stack: ["Python","Excel / macros"],
+      fuente: "Computrabajo (Probecarios)",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-ingenieria-en-sistemas-electrico-bilingue-san-pedro-garza-garcia-nl-en-san-pedro-garza-garcia-98FEB7E3C015D55661373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Buen pago y horario de medio día, pero dura 12 meses y exige seguir inscrito 18 meses: no encaja si terminas la carrera en 2027.",
+      encontrada: "2026-12-10"
+    },
+    {
+      id: "polanco-becario-tester-apps-moviles",
+      titulo: "Becario(a) Tester de Aplicaciones Móviles",
+      empresa: "Empresa confidencial de servicios TI (Polanco)",
+      ciudad: "Miguel Hidalgo, CDMX",
+      region: "CDMX",
+      modalidad: "Híbrido (3 días presencial, 2 en línea), 30 h/semana",
+      inicio: "No especificado (actualizada 9 dic 2026)",
+      duracion: "Tiempo determinado",
+      pago: "$8,000 MXN/mes libres",
+      requisitos: "Estudiante desde 6° semestre, sin ser egresado ni cursar el último semestre; pruebas en Android/iOS con emuladores y simuladores; laptop propia; vivir en CDMX o zona metropolitana.",
+      stack: ["QA / Testing","Android","iOS"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-a-tester-aplicaciones-moviles-en-miguel-hidalgo-1A5F08496D99AB2761373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Parece de la misma empresa que el Becario Tester QA de Claro Drive. Excluye a quien curse su último semestre, así que no aplica si el 9° es tu último.",
+      encontrada: "2026-12-10"
     }
   ]
 };

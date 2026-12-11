@@ -41,7 +41,7 @@
     if (!el) return;
     const ini = (load(LS.AJ, {}) || {}).inicioRes || "2027-01-18";
     const n = Math.round((toDate(ini) - today()) / DAY);
-    const nuevas = VAC.items.filter(isNew).length;
+    const nuevas = VAC_APP()?.newCount() || 0;
     el.innerHTML = n > 0 ? `
       <p class="eyebrow">Faltan</p>
       <div class="big mt-2">${n} <em>días</em></div>
@@ -57,240 +57,8 @@
   window.APP_updateRail = () => updateRail();
 
   /* ==================== VACANTES ==================== */
-  const VAC = window.VACANTES || { items: [], searchLog: [], lastUpdated: "—" };
-  const PORTALES = window.PORTALES_VACANTES || [];
-  const ESTADOS = {
-    none: { label: "Sin postular", cls: "" },
-    saved: { label: "Me interesa", cls: "chip-warn" },
-    applied: { label: "Postulado", cls: "chip-accent" },
-    interview: { label: "Entrevista", cls: "chip-accent" },
-    offer: { label: "¡Aceptado!", cls: "chip-ok" },
-    rejected: { label: "Descartada", cls: "chip-bad" }
-  };
-  const VERIF = {
-    oficial: { label: "Fuente oficial", cls: "chip-ok" },
-    agregador: { label: "Agregador · verifica", cls: "chip-warn" },
-    cerrada: { label: "Cerrada", cls: "" }
-  };
-  const ENCAJE = { alto: ["Encaje alto", "var(--ok)"], medio: ["Encaje medio", "var(--warn)"], bajo: ["Encaje bajo", "var(--muted)"] };
-
-  let vacState = load(LS.VAC, {});
-  let vacNotes = load(LS.VAC_NOTES, {});
-  const seenBefore = new Set(load(LS.SEEN, null) || []);
-  const firstVisit = load(LS.SEEN, null) === null;
-  const vf = { q: "", region: "all", encaje: "all", estado: "all", ocultarCerradas: true, top: false, conPago: false, remoto: false, orden: "encaje" };
-
-  function isNew(v) { return !firstVisit && !seenBefore.has(v.id); }
-
-  /* Pago mensual aproximado a partir del texto (p. ej. "$8,000 MXN/mes", "$1,500/semana", "$10,000 – $15,000").
-     Devuelve { min, max, mid } en MXN al mes, o null si no hay monto publicado. */
-  const pagoCache = new Map();
-  function pagoMes(v) {
-    if (pagoCache.has(v.id)) return pagoCache.get(v.id);
-    const txt = String(v.pago || "");
-    const nums = [...txt.matchAll(/\$\s?([\d,]+(?:\.\d+)?)/g)].map((m) => parseFloat(m[1].replace(/,/g, ""))).filter((n) => n >= 100);
-    let r = null;
-    if (nums.length) {
-      const f = /semana/i.test(txt) ? 4.33 : /quincena/i.test(txt) ? 2 : 1;
-      const min = Math.min(...nums.slice(0, 2)) * f, max = Math.max(...nums.slice(0, 2)) * f;
-      r = { min, max, mid: (min + max) / 2, semanal: f !== 1 };
-    }
-    pagoCache.set(v.id, r);
-    return r;
-  }
-  const money = (n) => "$" + Math.round(n).toLocaleString("es-MX");
-  const esRemota = (v) => /remot|home office|desde casa|híbrid|hibrid/i.test(`${v.modalidad} ${v.region}`);
-
-  function renderVacantesShell() {
-    const regions = [...new Set(VAC.items.map((v) => v.region))].sort();
-    const el = document.getElementById("view-vacantes");
-    el.innerHTML = `
-      ${UI.head("03", "Vacantes", `Prácticas <em>enero–junio 2027</em>`,
-        `Última búsqueda: <span class="mono">${esc(VAC.lastUpdated)}</span>. Se buscan nuevas automáticamente lunes, miércoles y viernes. Las de agregador cambian a diario: abre la fuente antes de postular.`)}
-
-      <section id="vacKpis" class="panel grid grid-cols-2 sm:grid-cols-4"></section>
-
-      <div class="grid gap-6 xl:grid-cols-[minmax(0,1fr)_310px] items-start">
-        <div class="space-y-4 min-w-0">
-          <section class="panel p-3 sm:p-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-[minmax(0,2fr)_1fr_1fr_1fr]">
-            <input id="vacQ" type="search" placeholder="Buscar empresa, puesto, stack…" class="field" />
-            <select id="vacRegion" class="field"><option value="all">Todas las regiones</option>${regions.map((r) => `<option>${esc(r)}</option>`).join("")}</select>
-            <select id="vacEncaje" class="field"><option value="all">Cualquier encaje</option><option value="alto">Encaje alto</option><option value="medio">Encaje medio</option><option value="bajo">Encaje bajo</option></select>
-            <select id="vacEstado" class="field"><option value="all">Todos mis estados</option>${Object.entries(ESTADOS).map(([k, v]) => `<option value="${k}">${v.label}</option>`).join("")}</select>
-            <div class="sm:col-span-2 lg:col-span-4 flex flex-wrap gap-x-5 gap-y-2 pt-1 text-sm text-slate-600 dark:text-slate-300">
-              <label class="check items-center"><input id="vacCerradas" type="checkbox" checked /> Ocultar cerradas</label>
-              <label class="check items-center"><input id="vacTop" type="checkbox" /> Solo empresas grandes</label>
-              <label class="check items-center"><input id="vacConPago" type="checkbox" /> Solo con pago publicado</label>
-              <label class="check items-center"><input id="vacRemoto" type="checkbox" /> Remotas / híbridas</label>
-              <label class="flex items-center gap-2">Ordenar
-                <select id="vacOrden" class="field !w-auto !py-1 text-xs">
-                  <option value="encaje">Por encaje</option><option value="pago">Mayor pago</option><option value="reciente">Más recientes</option>
-                </select></label>
-              <span id="vacCount" class="ml-auto mono text-xs text-slate-400 self-center"></span>
-            </div>
-          </section>
-          <details id="vacPagos" class="panel" open>
-            <summary class="cursor-pointer p-4 sm:p-5 flex flex-wrap items-baseline justify-between gap-2">
-              <span class="sec-title !m-0"><span class="eyebrow">¿Cuánto paga cada una?</span></span>
-              <span id="vacPagosResumen" class="mono text-xs text-slate-500"></span>
-            </summary>
-            <div id="vacPagosBody" class="border-t hair"></div>
-          </details>
-          <div id="vacList" class="grid gap-4 md:grid-cols-2"></div>
-        </div>
-
-        <aside class="space-y-5 xl:sticky xl:top-8">
-          <section class="panel p-5">
-            <h3 class="sec-title"><span class="eyebrow">Revisar a mano</span></h3>
-            <p class="text-xs text-slate-500 mt-1">Portales que cambian a diario. Dales una vuelta 2 veces por semana.</p>
-            <ul class="mt-3 text-sm">${PORTALES.map((p) => `<li class="border-t hair first:border-t-0"><a class="flex justify-between gap-2 py-2 hover:text-[color:var(--accent-ink)] dark:hover:text-[color:var(--accent)]" target="_blank" rel="noopener" href="${esc(safeUrl(p.url))}"><span>${esc(p.nombre)}</span><span class="mono text-slate-400">↗</span></a></li>`).join("")}</ul>
-          </section>
-          <section class="panel p-5">
-            <h3 class="sec-title"><span class="eyebrow">Historial de búsquedas</span></h3>
-            <ol class="mt-3 space-y-3 text-sm max-h-80 overflow-auto pr-1">${[...(VAC.searchLog || [])].reverse().map((l) => `<li><span class="mono text-[11px] accent">${esc(l.date)}</span><p class="text-slate-600 dark:text-slate-300 text-xs leading-relaxed mt-0.5">${esc(l.summary)}</p></li>`).join("")}</ol>
-          </section>
-        </aside>
-      </div>`;
-
-    const bind = (id, key, prop = "value") => document.getElementById(id).addEventListener("input", (e) => { vf[key] = e.target[prop]; renderVacList(); });
-    bind("vacQ", "q"); bind("vacRegion", "region"); bind("vacEncaje", "encaje"); bind("vacEstado", "estado"); bind("vacCerradas", "ocultarCerradas", "checked"); bind("vacTop", "top", "checked");
-    bind("vacConPago", "conPago", "checked"); bind("vacRemoto", "remoto", "checked"); bind("vacOrden", "orden");
-    renderVacList();
-  }
-
-  /* Tabla de pagos: mismas vacantes que la lista filtrada, de mayor a menor pago mensual. */
-  function renderPagos(items) {
-    const body = document.getElementById("vacPagosBody");
-    const res = document.getElementById("vacPagosResumen");
-    if (!body) return;
-    const con = items.filter((v) => pagoMes(v)).sort((a, b) => pagoMes(b).mid - pagoMes(a).mid);
-    const sin = items.filter((v) => !pagoMes(v));
-    const mids = con.map((v) => pagoMes(v).mid).sort((a, b) => a - b);
-    const prom = mids.length ? mids.reduce((s, n) => s + n, 0) / mids.length : 0;
-    const med = mids.length ? mids[Math.floor(mids.length / 2)] : 0;
-    const max = mids.length ? Math.max(...con.map((v) => pagoMes(v).max)) : 1;
-    if (res) res.textContent = mids.length
-      ? `${con.length} con monto · promedio ${money(prom)}/mes · mediana ${money(med)} · máx ${money(max)}`
-      : "Sin montos publicados con estos filtros";
-    const row = (v, i) => {
-      const p = pagoMes(v);
-      const rango = p.min === p.max ? money(p.min) : `${money(p.min)} – ${money(p.max)}`;
-      return `<tr class="border-t hair first:border-t-0 align-top">
-        <td class="py-2.5 pl-4 sm:pl-5 pr-2 mono text-[11px] text-slate-400">${i + 1}</td>
-        <td class="py-2.5 pr-3 min-w-[180px]"><a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener" class="font-medium hover:underline">${esc(v.titulo)}</a>
-          <p class="text-xs text-slate-500 mt-0.5">${esc(v.empresa)}${v.top ? " ★" : ""} · ${esc(v.ciudad)}</p></td>
-        <td class="py-2.5 pr-3 text-xs text-slate-500 hidden md:table-cell">${esc(v.modalidad)}</td>
-        <td class="py-2.5 pr-4 sm:pr-5 w-[38%] min-w-[170px]">
-          <div class="flex justify-between gap-2"><span class="mono text-sm font-semibold">${rango}<span class="text-slate-400 font-normal">/mes</span></span></div>
-          <div class="bar mt-1.5 ${p.mid >= 10000 ? "ok" : ""}"><i style="width:${Math.max(4, (p.mid / max) * 100).toFixed(1)}%"></i></div>
-          <p class="text-[11px] text-slate-500 mt-1">${esc(v.pago)}${p.semanal ? " (convertido a mensual)" : ""}</p></td>
-      </tr>`;
-    };
-    body.innerHTML = `
-      <div class="max-h-[560px] overflow-auto">
-        <table class="w-full text-sm"><tbody>${con.map(row).join("") || `<tr><td class="p-5 text-slate-500">Ninguna vacante con monto publicado en este filtro.</td></tr>`}</tbody></table>
-      </div>
-      ${sin.length ? `<div class="border-t hair p-4 sm:p-5">
-        <p class="eyebrow">Sin monto publicado (${sin.length})</p>
-        <p class="text-xs text-slate-500 mt-1">Casi todas pagan beca, pero no publican cuánto: pregúntalo en la entrevista.</p>
-        <ul class="mt-2 grid sm:grid-cols-2 gap-x-6 gap-y-1 text-xs">${sin.map((v) => `<li class="flex justify-between gap-2"><a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener" class="hover:underline truncate">${esc(v.empresa)} — ${esc(v.titulo)}</a><span class="text-slate-400 shrink-0 truncate max-w-[45%]" title="${esc(v.pago)}">${esc(v.pago)}</span></li>`).join("")}</ul>
-      </div>` : ""}`;
-  }
-
-  function renderVacList() {
-    const q = vf.q.trim().toLowerCase();
-    const order = { alto: 0, medio: 1, bajo: 2 };
-    const items = VAC.items
-      .filter((v) => !(vf.ocultarCerradas && v.verificacion === "cerrada"))
-      .filter((v) => !vf.top || v.top)
-      .filter((v) => vf.region === "all" || v.region === vf.region)
-      .filter((v) => vf.encaje === "all" || v.encaje === vf.encaje)
-      .filter((v) => vf.estado === "all" || (vacState[v.id] || "none") === vf.estado)
-      .filter((v) => !q || [v.titulo, v.empresa, v.ciudad, v.requisitos, (v.stack || []).join(" "), v.nota, v.pago].join(" ").toLowerCase().includes(q))
-      .filter((v) => !vf.conPago || pagoMes(v))
-      .filter((v) => !vf.remoto || esRemota(v))
-      .sort((a, b) => {
-        const pa = pagoMes(a)?.mid || 0, pb = pagoMes(b)?.mid || 0;
-        if (vf.orden === "pago") return (pb - pa) || (order[a.encaje] - order[b.encaje]);
-        if (vf.orden === "reciente") return String(b.encontrada).localeCompare(String(a.encontrada)) || (pb - pa);
-        return (isNew(b) - isNew(a)) || (order[a.encaje] - order[b.encaje]) || String(b.encontrada).localeCompare(String(a.encontrada));
-      });
-    renderPagos(items);
-
-    const list = document.getElementById("vacList");
-    list.innerHTML = items.length ? items.map(vacCard).join("") :
-      `<div class="panel p-10 text-center md:col-span-2 text-slate-500">No hay vacantes con esos filtros.</div>`;
-    const c = document.getElementById("vacCount");
-    if (c) c.textContent = `${items.length} de ${VAC.items.length}`;
-
-    list.querySelectorAll("select[data-vac]").forEach((s) => s.addEventListener("change", (e) => {
-      vacState[e.target.dataset.vac] = e.target.value; save(LS.VAC, vacState); renderVacList(); updateKpis();
-    }));
-    list.querySelectorAll("textarea[data-note]").forEach((t) => t.addEventListener("change", (e) => {
-      vacNotes[e.target.dataset.note] = e.target.value; save(LS.VAC_NOTES, vacNotes); toast("Nota guardada");
-    }));
-    list.querySelectorAll("button[data-tpl]").forEach((b) => b.addEventListener("click", () => {
-      if (typeof window.openTemplateModal === "function") {
-        window.openTemplateModal();
-        const c2 = document.getElementById("tplCompany");
-        if (c2) { c2.value = b.dataset.tpl; c2.dispatchEvent(new Event("input", { bubbles: true })); }
-      }
-    }));
-    updateKpis();
-  }
-
-  function vacCard(v) {
-    const st = vacState[v.id] || "none";
-    const ver = VERIF[v.verificacion] || VERIF.agregador;
-    const closed = v.verificacion === "cerrada";
-    const enc = ENCAJE[v.encaje] || ENCAJE.bajo;
-    return `
-      <article class="panel p-5 flex flex-col gap-3.5 transition-shadow hover:shadow-card-hover ${closed ? "opacity-60" : ""}">
-        <div class="flex items-start justify-between gap-3">
-          <p class="mono text-[11px] tracking-[.14em] uppercase accent font-medium">${esc(v.empresa)}${v.top ? ' <span title="Empresa grande / top" class="text-slate-400">★</span>' : ""}</p>
-          <div class="flex flex-wrap justify-end gap-1">
-            ${isNew(v) ? '<span class="chip chip-solid">NUEVA</span>' : ""}
-            <span class="chip ${ver.cls}">${ver.label}</span>
-          </div>
-        </div>
-        <div>
-          <h3 class="text-[17px] font-semibold leading-snug">${esc(v.titulo)}</h3>
-          <p class="mt-1 text-xs flex items-center gap-1.5 text-slate-500"><span class="dot" style="background:${enc[1]}"></span>${enc[0]}${st !== "none" ? ` · <span class="chip ${ESTADOS[st].cls} !py-0">${ESTADOS[st].label}</span>` : ""}</p>
-        </div>
-        <dl class="grid grid-cols-2 gap-x-4 gap-y-2.5 kv border-y hair py-3">
-          <div class="kv"><dt>Ubicación</dt><dd>${esc(v.ciudad)}</dd></div>
-          <div class="kv"><dt>Modalidad</dt><dd>${esc(v.modalidad)}</dd></div>
-          <div class="kv"><dt>Inicio</dt><dd>${esc(v.inicio)}</dd></div>
-          <div class="kv"><dt>Pago</dt><dd>${pagoMes(v) ? `<span class="font-semibold">${esc(v.pago)}</span>${pagoMes(v).semanal ? ` <span class="text-slate-400">(≈ ${money(pagoMes(v).mid)}/mes)</span>` : ""}` : `<span class="text-slate-500">${esc(v.pago)}</span>`}</dd></div>
-        </dl>
-        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${esc(v.requisitos)}</p>
-        <div class="flex flex-wrap gap-1">${(v.stack || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div>
-        ${v.nota ? `<p class="text-xs leading-relaxed pl-3 border-l-2" style="border-color:var(--accent)">${esc(v.nota)}</p>` : ""}
-        <textarea data-note="${esc(v.id)}" rows="1" placeholder="Tus notas: contacto, fecha en que postulaste…" class="field text-xs resize-y">${esc(vacNotes[v.id] || "")}</textarea>
-        <div class="mt-auto flex flex-wrap items-center gap-2">
-          <a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver vacante ↗</a>
-          <button type="button" data-tpl="${esc(v.empresa)}" class="btn btn-sm">Plantilla</button>
-          <select data-vac="${esc(v.id)}" aria-label="Estado de postulación" class="field !w-auto !py-1.5 text-xs ml-auto">
-            ${Object.entries(ESTADOS).map(([k, e]) => `<option value="${k}" ${k === st ? "selected" : ""}>${e.label}</option>`).join("")}
-          </select>
-        </div>
-        <p class="mono text-[10px] text-slate-400 leading-relaxed">${esc(v.fuente)} · ${esc(v.encontrada)}</p>
-      </article>`;
-  }
-
-  function updateKpis() {
-    const open = VAC.items.filter((v) => v.verificacion !== "cerrada");
-    const applied = Object.values(vacState).filter((s) => ["applied", "interview", "offer"].includes(s)).length;
-    const nuevas = VAC.items.filter(isNew).length;
-    const top = open.filter((v) => v.top).length;
-    const k = document.getElementById("vacKpis");
-    if (k) k.innerHTML = [
-      [open.length, "abiertas", ""], [nuevas, "nuevas", nuevas ? "accent" : ""], [top, "empresas grandes", ""], [applied, "postuladas", ""]
-    ].map(([n, l, c], i) => `<div class="p-5 ${i % 2 ? "border-l" : ""} ${i > 1 ? "border-t sm:border-t-0" : ""} sm:border-l first:border-l-0 hair">${UI.stat(n, l, c)}</div>`).join("");
-    const t = document.getElementById("tabVacCount");
-    if (t) t.textContent = nuevas ? `${nuevas} nuevas` : open.length;
-    updateRail();
-  }
+  // La vista vive en js/vacantes.js (window.VAC_APP); aquí solo se conecta con el riel, el respaldo y el inicio.
+  const VAC_APP = () => window.VAC_APP;
 
   /* ==================== RUTA DE APRENDIZAJE ==================== */
   const RUTA = window.RUTA || [];
@@ -596,13 +364,12 @@
         const d = JSON.parse(await e.target.files[0].text());
         if (window.APP_BACKUP && window.APP_BACKUP.restore(d)) return;
         if (d.ruta && typeof d.ruta === "object") prog = Object.assign(prog, d.ruta);
-        if (d.vacantes && typeof d.vacantes === "object") vacState = Object.assign(vacState, d.vacantes);
-        if (d.notas && typeof d.notas === "object") vacNotes = Object.assign(vacNotes, d.notas);
+        VAC_APP()?.importData(d);
         if (d.certs && typeof d.certs === "object") { certState = Object.assign(certState, d.certs); save(LS.CERTS, certState); }
-        save(LS.RUTA, prog); save(LS.VAC, vacState); save(LS.VAC_NOTES, vacNotes);
+        save(LS.RUTA, prog);
         if (d.midia && window.MIDIA) window.MIDIA.importData(d.midia);
         if (d.control && window.CONTROL) window.CONTROL.importData(d.control);
-        rerender(); renderVacList(); toast("Respaldo importado");
+        rerender(); toast("Respaldo importado");
       } catch { toast("Archivo no válido"); }
     });
   }
@@ -611,14 +378,14 @@
   /* ==================== INICIO ==================== */
   function init() {
     document.querySelectorAll(".tab-btn").forEach((b) => b.addEventListener("click", () => setTab(b.dataset.tab)));
-    renderVacantesShell();
+    VAC_APP()?.init();
     renderRuta();
     const [fromHash, sub] = location.hash.replace("#", "").split("/");
     if (fromHash === "control" && sub) setTimeout(() => window.CONTROL?.show(sub), 0);
     setTab(["dia", "empresas", "vacantes", "ruta", "control"].includes(fromHash) ? fromHash : load(LS.TAB, "dia"));
     updateRail();
     // Marca como vistas las vacantes actuales (las que lleguen después aparecerán como NUEVAS).
-    save(LS.SEEN, VAC.items.map((v) => v.id));
+    VAC_APP()?.markSeen();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();

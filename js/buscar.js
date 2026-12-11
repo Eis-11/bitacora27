@@ -15,7 +15,7 @@
     }));
     (window.VACANTES?.items || []).forEach((v) => out.push({
       tipo: "Vacante", t: `${v.empresa} — ${v.titulo}`, sub: `${v.ciudad} · ${v.modalidad || ""}`, txt: [v.empresa, v.titulo, v.ciudad, v.region, (v.stack || []).join(" ")].join(" "),
-      go: () => { goTab("vacantes"); setTimeout(() => { const q = document.getElementById("vacQ"); if (q) { q.value = v.empresa; q.dispatchEvent(new Event("input", { bubbles: true })); } }, 50); }
+      go: () => { goTab("vacantes"); setTimeout(() => { if (window.VAC_APP) return window.VAC_APP.search(v.empresa); const q = document.getElementById("vacQ"); if (q) { q.value = v.empresa; q.dispatchEvent(new Event("input", { bubbles: true })); } }, 50); }
     }));
     (window.CERTS || []).forEach((c) => out.push({ tipo: "Certificación", t: c.nombre, sub: `${c.emisor} · ${c.cuando}`, txt: [c.nombre, c.emisor, c.porque].join(" "),
       go: () => { goTab("ruta"); setTimeout(() => document.getElementById("certs")?.scrollIntoView({ behavior: "smooth" }), 80); } }));

@@ -325,6 +325,8 @@
           <div class="min-w-0 max-w-xl">
             <p class="eyebrow">${day.week ? `Semana ${day.week} del dashboard · ` : ""}${total ? `≈ ${Math.floor(total / 60)} h ${total % 60} min${isRes ? " fuera del trabajo" : ""}` : ""}</p>
             ${day.deliverable ? `<p class="text-sm mt-2"><span class="eyebrow accent mr-1.5">Entregable</span>${esc(day.deliverable)}</p>` : ""}
+            ${day.sprint ? `<div class="mt-3 flex flex-wrap items-center gap-1.5">${(day.skills || []).map((k) => `<button type="button" class="chip hover:border-[color:var(--accent)]" data-vskill="${esc(k)}" title="Ver las vacantes que piden ${esc(k)}">${esc(k)} · ${(window.VACANTES?.items || []).filter((v) => v.verificacion !== "cerrada" && window.VAC_APP?.info(v).skills.includes(k)).length} vacantes</button>`).join("")}
+              <button type="button" class="btn btn-sm" data-claude-day title="Abre Claude con el tema y las tareas de hoy">✦ Estudiar con Claude</button></div>` : ""}
           </div>
           <div class="text-right">
             <div class="font-display text-6xl leading-none ${p >= 80 ? "text-[color:var(--ok)]" : ""}">${p}<span class="text-3xl text-slate-400">%</span></div>
@@ -355,6 +357,12 @@
 
   function bind(el) {
     el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => go(b.dataset.go)));
+    el.querySelectorAll("[data-vskill]").forEach((b) => b.addEventListener("click", () => { document.querySelector('.tab-btn[data-tab="vacantes"]')?.click(); window.VAC_APP?.search(""); setTimeout(() => { const s2 = document.getElementById("vacSkill"); if (s2) { s2.value = b.dataset.vskill; s2.dispatchEvent(new Event("change", { bubbles: true })); } }, 0); }));
+    el.querySelector("[data-claude-day]")?.addEventListener("click", () => {
+      const dd = getDay(sel); if (!dd || !window.ASK_CLAUDE) return;
+      const prog = dd.blocks.find((b) => b.key === "prog");
+      window.ASK_CLAUDE(`Soy estudiante de ISC y me preparo para prácticas profesionales (enero 2027). Hoy estudio: ${dd.title}.\nObjetivo: ${dd.objective}\nEntregable: ${dd.deliverable}\nTareas:\n${(prog?.items || []).map((i) => "- " + i.t).join("\n")}\n\nSé mi tutor: explícame lo esencial en 10 minutos con ejemplos, luego guíame paso a paso por las tareas sin darme la solución completa de golpe, y al final hazme 3 preguntas tipo entrevista sobre el tema.`);
+    });
     el.querySelectorAll("[data-nav]").forEach((b) => b.addEventListener("click", () => go(addDays(sel, Number(b.dataset.nav)))));
     el.querySelector("#pickDate")?.addEventListener("change", (e) => e.target.value && go(e.target.value));
     el.querySelector("#ajBtn")?.addEventListener("click", () => el.querySelector("#ajPanel").classList.toggle("hidden"));

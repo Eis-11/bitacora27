@@ -360,3 +360,46 @@ button.hm-c:hover { outline: 1px solid var(--ink); }
 .rail-actions .lbl kbd { margin-left: .5rem; }
 .btn kbd { background: transparent; color: inherit; border-color: currentColor; opacity: .6; }
 @media (pointer: coarse) { .btn kbd, .rail-actions .lbl kbd { display: none; } }
+
+/* ───────── Vacantes (rediseño) ───────── */
+.vac-tabs { display: flex; gap: .25rem; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+.vac-tabs button { position: relative; display: inline-flex; align-items: center; gap: .45rem; padding: .7rem .9rem; font-size: .85rem; color: var(--muted); white-space: nowrap; }
+.vac-tabs button:hover { color: var(--ink); }
+.vac-tabs button[aria-selected="true"] { color: var(--ink); font-weight: 600; }
+.vac-tabs button[aria-selected="true"]::after { content: ""; position: absolute; left: .6rem; right: .6rem; bottom: -1px; height: 2px; background: var(--accent); }
+.vac-tabs .tb { font-family: "Geist Mono", monospace; font-size: 10px; color: var(--muted); font-weight: 400; }
+.vac-tabs .tb:empty { display: none; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg button { padding: .35rem .7rem; font-size: .75rem; color: var(--ink-2); border-left: 1px solid var(--line); }
+.seg button:first-child { border-left: 0; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.seg-sm button { padding: .25rem .5rem; font-size: .68rem; }
+.pill { display: inline-flex; gap: .35rem; align-items: center; padding: .3rem .7rem; border: 1px solid var(--line); border-radius: 999px; font-size: .78rem; color: var(--ink-2); }
+.pill:hover { border-color: var(--ink); }
+.pill[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.vac-card { min-width: 0; padding: 1.15rem 1.25rem; display: flex; flex-direction: column; transition: box-shadow .2s, border-color .2s; }
+.vac-card:hover { border-color: color-mix(in srgb, var(--ink) 30%, var(--line)); }
+.vac-more summary::-webkit-details-marker { display: none; }
+.vac-more summary::before { content: "▸ "; }
+.vac-more[open] summary::before { content: "▾ "; }
+.match { font-family: "Geist Mono", monospace; font-size: 11px; font-weight: 600; padding: .15rem .45rem; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+.match.mid { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 50%, transparent); }
+.match.hi { color: #000; background: var(--ok); border-color: var(--ok); }
+.chip.skill { cursor: pointer; }
+.chip.skill:hover { border-color: var(--accent); }
+.chip.skill.have { border-color: color-mix(in srgb, var(--ok) 55%, transparent); color: var(--ok); }
+.chip.skill.have::before { content: "✓"; }
+.claude-menu { position: relative; }
+.claude-menu > summary { list-style: none; }
+.claude-menu > summary::-webkit-details-marker { display: none; }
+.claude-menu .menu { position: absolute; z-index: 30; bottom: calc(100% + 6px); left: 0; min-width: 190px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: .3rem; box-shadow: 0 10px 30px rgba(0,0,0,.12); display: grid; }
+.claude-menu .menu button { text-align: left; padding: .45rem .6rem; font-size: .8rem; border-radius: 6px; }
+.claude-menu .menu button:hover { background: var(--line-2); }
+.dark .claude-menu .menu button:hover { background: #141414; }
+.vac-table th { text-align: left; font-family: "Geist Mono", monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 500; padding: .7rem .75rem; border-bottom: 1px solid var(--line); }
+.vac-table td { padding: .65rem .75rem; border-top: 1px solid var(--line-2); vertical-align: top; }
+.vac-table .claude-menu .menu { right: 0; left: auto; }
+.kanban { display: grid; gap: .75rem; grid-template-columns: repeat(5, minmax(220px, 1fr)); overflow-x: auto; padding-bottom: .5rem; }
+.kcol { background: color-mix(in srgb, var(--line-2) 60%, transparent); border: 1px solid var(--line); border-radius: 12px; padding: .6rem; min-height: 200px; }
+.kcol > header { display: flex; justify-content: space-between; align-items: baseline; padding: .2rem .3rem .6rem; font-size: .8rem; font-weight: 600; }
+.kcard { background: var(--surface); border: 1px solid var(--line); border-radius: 9px; padding: .65rem .7rem; }

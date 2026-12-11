@@ -2,7 +2,7 @@
  * Archivos propios: primero red (para ver vacantes y cambios nuevos), si no hay red usa la copia guardada.
  * Tailwind y fuentes: usa la copia guardada y la actualiza en segundo plano.
  * Cambia VERSION cuando publiques cambios grandes para limpiar la caché vieja. */
-const VERSION = "b27-v2";
+const VERSION = "b27-v3";
 const CORE = [
   "./", "./index.html", "./manifest.webmanifest",
   "./css/app.css",

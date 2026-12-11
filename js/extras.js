@@ -78,9 +78,28 @@
   let vacNotes = load(LS.VAC_NOTES, {});
   const seenBefore = new Set(load(LS.SEEN, null) || []);
   const firstVisit = load(LS.SEEN, null) === null;
-  const vf = { q: "", region: "all", encaje: "all", estado: "all", ocultarCerradas: true, top: false };
+  const vf = { q: "", region: "all", encaje: "all", estado: "all", ocultarCerradas: true, top: false, conPago: false, remoto: false, orden: "encaje" };
 
   function isNew(v) { return !firstVisit && !seenBefore.has(v.id); }
+
+  /* Pago mensual aproximado a partir del texto (p. ej. "$8,000 MXN/mes", "$1,500/semana", "$10,000 – $15,000").
+     Devuelve { min, max, mid } en MXN al mes, o null si no hay monto publicado. */
+  const pagoCache = new Map();
+  function pagoMes(v) {
+    if (pagoCache.has(v.id)) return pagoCache.get(v.id);
+    const txt = String(v.pago || "");
+    const nums = [...txt.matchAll(/\$\s?([\d,]+(?:\.\d+)?)/g)].map((m) => parseFloat(m[1].replace(/,/g, ""))).filter((n) => n >= 100);
+    let r = null;
+    if (nums.length) {
+      const f = /semana/i.test(txt) ? 4.33 : /quincena/i.test(txt) ? 2 : 1;
+      const min = Math.min(...nums.slice(0, 2)) * f, max = Math.max(...nums.slice(0, 2)) * f;
+      r = { min, max, mid: (min + max) / 2, semanal: f !== 1 };
+    }
+    pagoCache.set(v.id, r);
+    return r;
+  }
+  const money = (n) => "$" + Math.round(n).toLocaleString("es-MX");
+  const esRemota = (v) => /remot|home office|desde casa|híbrid|hibrid/i.test(`${v.modalidad} ${v.region}`);
 
   function renderVacantesShell() {
     const regions = [...new Set(VAC.items.map((v) => v.region))].sort();
@@ -101,9 +120,22 @@
             <div class="sm:col-span-2 lg:col-span-4 flex flex-wrap gap-x-5 gap-y-2 pt-1 text-sm text-slate-600 dark:text-slate-300">
               <label class="check items-center"><input id="vacCerradas" type="checkbox" checked /> Ocultar cerradas</label>
               <label class="check items-center"><input id="vacTop" type="checkbox" /> Solo empresas grandes</label>
+              <label class="check items-center"><input id="vacConPago" type="checkbox" /> Solo con pago publicado</label>
+              <label class="check items-center"><input id="vacRemoto" type="checkbox" /> Remotas / híbridas</label>
+              <label class="flex items-center gap-2">Ordenar
+                <select id="vacOrden" class="field !w-auto !py-1 text-xs">
+                  <option value="encaje">Por encaje</option><option value="pago">Mayor pago</option><option value="reciente">Más recientes</option>
+                </select></label>
               <span id="vacCount" class="ml-auto mono text-xs text-slate-400 self-center"></span>
             </div>
           </section>
+          <details id="vacPagos" class="panel" open>
+            <summary class="cursor-pointer p-4 sm:p-5 flex flex-wrap items-baseline justify-between gap-2">
+              <span class="sec-title !m-0"><span class="eyebrow">¿Cuánto paga cada una?</span></span>
+              <span id="vacPagosResumen" class="mono text-xs text-slate-500"></span>
+            </summary>
+            <div id="vacPagosBody" class="border-t hair"></div>
+          </details>
           <div id="vacList" class="grid gap-4 md:grid-cols-2"></div>
         </div>
 
@@ -122,7 +154,47 @@
 
     const bind = (id, key, prop = "value") => document.getElementById(id).addEventListener("input", (e) => { vf[key] = e.target[prop]; renderVacList(); });
     bind("vacQ", "q"); bind("vacRegion", "region"); bind("vacEncaje", "encaje"); bind("vacEstado", "estado"); bind("vacCerradas", "ocultarCerradas", "checked"); bind("vacTop", "top", "checked");
+    bind("vacConPago", "conPago", "checked"); bind("vacRemoto", "remoto", "checked"); bind("vacOrden", "orden");
     renderVacList();
+  }
+
+  /* Tabla de pagos: mismas vacantes que la lista filtrada, de mayor a menor pago mensual. */
+  function renderPagos(items) {
+    const body = document.getElementById("vacPagosBody");
+    const res = document.getElementById("vacPagosResumen");
+    if (!body) return;
+    const con = items.filter((v) => pagoMes(v)).sort((a, b) => pagoMes(b).mid - pagoMes(a).mid);
+    const sin = items.filter((v) => !pagoMes(v));
+    const mids = con.map((v) => pagoMes(v).mid).sort((a, b) => a - b);
+    const prom = mids.length ? mids.reduce((s, n) => s + n, 0) / mids.length : 0;
+    const med = mids.length ? mids[Math.floor(mids.length / 2)] : 0;
+    const max = mids.length ? Math.max(...con.map((v) => pagoMes(v).max)) : 1;
+    if (res) res.textContent = mids.length
+      ? `${con.length} con monto · promedio ${money(prom)}/mes · mediana ${money(med)} · máx ${money(max)}`
+      : "Sin montos publicados con estos filtros";
+    const row = (v, i) => {
+      const p = pagoMes(v);
+      const rango = p.min === p.max ? money(p.min) : `${money(p.min)} – ${money(p.max)}`;
+      return `<tr class="border-t hair first:border-t-0 align-top">
+        <td class="py-2.5 pl-4 sm:pl-5 pr-2 mono text-[11px] text-slate-400">${i + 1}</td>
+        <td class="py-2.5 pr-3 min-w-[180px]"><a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener" class="font-medium hover:underline">${esc(v.titulo)}</a>
+          <p class="text-xs text-slate-500 mt-0.5">${esc(v.empresa)}${v.top ? " ★" : ""} · ${esc(v.ciudad)}</p></td>
+        <td class="py-2.5 pr-3 text-xs text-slate-500 hidden md:table-cell">${esc(v.modalidad)}</td>
+        <td class="py-2.5 pr-4 sm:pr-5 w-[38%] min-w-[170px]">
+          <div class="flex justify-between gap-2"><span class="mono text-sm font-semibold">${rango}<span class="text-slate-400 font-normal">/mes</span></span></div>
+          <div class="bar mt-1.5 ${p.mid >= 10000 ? "ok" : ""}"><i style="width:${Math.max(4, (p.mid / max) * 100).toFixed(1)}%"></i></div>
+          <p class="text-[11px] text-slate-500 mt-1">${esc(v.pago)}${p.semanal ? " (convertido a mensual)" : ""}</p></td>
+      </tr>`;
+    };
+    body.innerHTML = `
+      <div class="max-h-[560px] overflow-auto">
+        <table class="w-full text-sm"><tbody>${con.map(row).join("") || `<tr><td class="p-5 text-slate-500">Ninguna vacante con monto publicado en este filtro.</td></tr>`}</tbody></table>
+      </div>
+      ${sin.length ? `<div class="border-t hair p-4 sm:p-5">
+        <p class="eyebrow">Sin monto publicado (${sin.length})</p>
+        <p class="text-xs text-slate-500 mt-1">Casi todas pagan beca, pero no publican cuánto: pregúntalo en la entrevista.</p>
+        <ul class="mt-2 grid sm:grid-cols-2 gap-x-6 gap-y-1 text-xs">${sin.map((v) => `<li class="flex justify-between gap-2"><a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener" class="hover:underline truncate">${esc(v.empresa)} — ${esc(v.titulo)}</a><span class="text-slate-400 shrink-0 truncate max-w-[45%]" title="${esc(v.pago)}">${esc(v.pago)}</span></li>`).join("")}</ul>
+      </div>` : ""}`;
   }
 
   function renderVacList() {
@@ -134,8 +206,16 @@
       .filter((v) => vf.region === "all" || v.region === vf.region)
       .filter((v) => vf.encaje === "all" || v.encaje === vf.encaje)
       .filter((v) => vf.estado === "all" || (vacState[v.id] || "none") === vf.estado)
-      .filter((v) => !q || [v.titulo, v.empresa, v.ciudad, v.requisitos, (v.stack || []).join(" "), v.nota].join(" ").toLowerCase().includes(q))
-      .sort((a, b) => (isNew(b) - isNew(a)) || (order[a.encaje] - order[b.encaje]) || String(b.encontrada).localeCompare(String(a.encontrada)));
+      .filter((v) => !q || [v.titulo, v.empresa, v.ciudad, v.requisitos, (v.stack || []).join(" "), v.nota, v.pago].join(" ").toLowerCase().includes(q))
+      .filter((v) => !vf.conPago || pagoMes(v))
+      .filter((v) => !vf.remoto || esRemota(v))
+      .sort((a, b) => {
+        const pa = pagoMes(a)?.mid || 0, pb = pagoMes(b)?.mid || 0;
+        if (vf.orden === "pago") return (pb - pa) || (order[a.encaje] - order[b.encaje]);
+        if (vf.orden === "reciente") return String(b.encontrada).localeCompare(String(a.encontrada)) || (pb - pa);
+        return (isNew(b) - isNew(a)) || (order[a.encaje] - order[b.encaje]) || String(b.encontrada).localeCompare(String(a.encontrada));
+      });
+    renderPagos(items);
 
     const list = document.getElementById("vacList");
     list.innerHTML = items.length ? items.map(vacCard).join("") :
@@ -181,7 +261,7 @@
           <div class="kv"><dt>Ubicación</dt><dd>${esc(v.ciudad)}</dd></div>
           <div class="kv"><dt>Modalidad</dt><dd>${esc(v.modalidad)}</dd></div>
           <div class="kv"><dt>Inicio</dt><dd>${esc(v.inicio)}</dd></div>
-          <div class="kv"><dt>Apoyo</dt><dd>${esc(v.pago)}</dd></div>
+          <div class="kv"><dt>Pago</dt><dd>${pagoMes(v) ? `<span class="font-semibold">${esc(v.pago)}</span>${pagoMes(v).semanal ? ` <span class="text-slate-400">(≈ ${money(pagoMes(v).mid)}/mes)</span>` : ""}` : `<span class="text-slate-500">${esc(v.pago)}</span>`}</dd></div>
         </dl>
         <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${esc(v.requisitos)}</p>
         <div class="flex flex-wrap gap-1">${(v.stack || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div>

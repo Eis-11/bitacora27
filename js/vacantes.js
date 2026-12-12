@@ -65,6 +65,7 @@
   }
   const money = (n) => "$" + Math.round(n).toLocaleString("es-MX");
   const esRemota = (v) => /remot|home office|desde casa|híbrid|hibrid/i.test(`${v.modalidad} ${v.region}`);
+  const es100Remota = (v) => /remot|home office|desde casa/i.test(`${v.modalidad} ${v.region}`) && !/h[ií]brid|presencial/i.test(v.modalidad);
   const catName = (k) => (CATS.find((c) => c[0] === k) || [k, "Otras"])[1];
 
   /* ───────── Estado ───────── */
@@ -146,6 +147,7 @@
       if (vf.cat !== "all" && !i.cats.includes(vf.cat)) return false;
       if (vf.region !== "all" && v.region !== vf.region) return false;
       if (vf.modo === "remoto" && !esRemota(v)) return false;
+      if (vf.modo === "remoto100" && !es100Remota(v)) return false;
       if (vf.modo === "presencial" && esRemota(v)) return false;
       if (vf.pago === "con" && !i.pago) return false;
       if (/^\d+$/.test(vf.pago) && !(i.pago && i.pago.mid >= Number(vf.pago))) return false;
@@ -243,7 +245,7 @@
         <div class="flex flex-wrap gap-1.5" id="vacCats"></div>
         <div class="grid gap-2 grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
           ${sel("vacRegion", "region", [["all", "Todas las regiones"], ...regions.map((r) => [r, r])])}
-          ${sel("vacModo", "modo", [["all", "Cualquier modalidad"], ["remoto", "Remota / híbrida"], ["presencial", "Presencial"]])}
+          ${sel("vacModo", "modo", [["all", "Cualquier modalidad"], ["remoto100", "100 % remota"], ["remoto", "Remota o híbrida"], ["presencial", "Presencial"]])}
           ${sel("vacPago", "pago", [["all", "Con o sin pago publicado"], ["con", "Con pago publicado"], ["8000", "≥ $8,000 / mes"], ["10000", "≥ $10,000 / mes"], ["12000", "≥ $12,000 / mes"]])}
           ${sel("vacSkill", "skill", [["all", "Cualquier habilidad"], ...SKILLS.map(([n]) => [n, n])])}
           ${sel("vacEstado", "estado", [["all", "Todos mis estados"], ...Object.entries(ESTADOS).map(([k, v]) => [k, v.label])])}

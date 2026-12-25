@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-24",
+  lastUpdated: "2026-12-25",
   searchLog: [
     {
       date: "2026-11-21",
@@ -101,6 +101,18 @@ window.VACANTES = {
     {
       date: "2026-12-24",
       summary: "Segunda búsqueda de las 16:00 (complementa la anterior): 9 nuevas (4 con monto). Destacan GM Becario de Automatización y Analítica en Toluca (oficial, Python, SQL y Power BI; publicada el 23 dic), Medicamentos Exclusivos Auxiliar de Desarrollo Web ($12,400, empleo), Blik Ciencia de Datos ($9,000–11,000) y CEMEX Mérida ($8,000–8,800). 9 cerradas, comprobadas en sus portales oficiales: Toshiba GDL (QA y DevOps), Jabil Desarrollo de Software, HP Data & Systems, Caterpillar (IT San Luis Potosí, Data Science Monterrey y Desarrollo Digital Acuña), Continental HR Automate y NielsenIQ Data Science. La vigencia de OCC y Computrabajo se revisa en la corrida de la mañana."
+    },
+    {
+      date: "2026-12-24",
+      summary: "Barrido general de portales y páginas de empresas: 41 nuevas (18 con monto) y 54 cerradas. Destacan Venkel Cargo en Veracruz (desarrollo, enero–julio 2027), ZF Digitalization Intern en Ciudad Juárez (JavaScript, C# y SQL), Tanger BRM en CDMX ($10,000–15,000), PRS Querétaro (Python y C#, $10,000–12,000), Desarrollo Web en San Pedro ($7,500) y Johnson Electric en Calera, Zacatecas. Cerradas: 19 de OCC, 25 de Computrabajo, 3 de IBM, 2 de C3 AI, 4 de SimplyHired y Solidigm. 24 siguen en la lista con la nota «Sin confirmar al 24 dic 2026». Se anotó la fecha de vencimiento a 37 que cierran antes del 11 de enero. Sin acceso: Indeed (Security Check), LinkedIn (pide cuenta), Schneider (503) y casi todos los portales de Workday (límite de consultas)."
+    },
+    {
+      date: "2026-12-24",
+      summary: "Búsqueda enfocada en Torreón y Gómez Palacio, Aguascalientes, Zacatecas y 100 % remotas del resto del país: 15 nuevas (8 con monto), 0 cerradas. Destacan Autoliv Data and AI en Aguascalientes (oficial, Python, SQL y Power BI) y dos de Johnson Electric en Calera, Zacatecas (automatización, y Python con C#). En Torreón no hubo prácticas de TI nuevas, solo empleos de entrada. Las remotas nuevas son casi todas empleos junior o prácticas sin pago."
+    },
+    {
+      date: "2026-12-25",
+      summary: "Búsqueda de las 9:00 (corrió a las 14:00): 3 nuevas (2 con monto), todas de OCC y ninguna de encaje alto: Grupo AlEn Inteligencia Comercial en CDMX (Power BI y SQL, sin monto), Levbeth Medical Practicante de TI en Monterrey ($6,000–7,000) y Nubecom Telecomunicaciones en CDMX ($4,000). 1 cerrada: Softtek Soporte Técnico Trainee (OCC). Amazon, Capital One, Thomson Reuters, Intel, GM, Bosch, Continental y AUMOVIO sin plazas nuevas de TI. Sin revisar: Computrabajo (el navegador pidió un permiso; ni nuevas ni vigencia), HP (no abrió) y 4 ofertas de OCC por límite de consultas."
     }
   ],
   items: [
@@ -120,7 +132,7 @@ window.VACANTES = {
       url: "https://careers.caterpillar.com/es/",
       verificacion: "agregador",
       encaje: "alto",
-      nota: "2 dic 2026: no apareció en el portal oficial al buscarla (los agregadores aún la muestran); confirma que siga vigente. En el portal busca «Practicante» y filtra México. Inicio en enero encaja perfecto con tu periodo.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. 2 dic 2026: no apareció en el portal oficial al buscarla (los agregadores aún la muestran); confirma que siga vigente. En el portal busca «Practicante» y filtra México. Inicio en enero encaja perfecto con tu periodo.",
       encontrada: "2026-11-21"
     },
     {
@@ -139,7 +151,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/q-pr%C3%A1cticas-profesionales-l-monterrey,-n.-l.-empleos.html",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Perfil más de TI/soporte que de desarrollo; buena paga.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Perfil más de TI/soporte que de desarrollo; buena paga.",
       encontrada: "2026-11-21"
     },
     {
@@ -177,7 +189,7 @@ window.VACANTES = {
       url: "https://www.glassdoor.com.mx/Empleo/monterrey-practicas-profesionales-ingenieria-software-empleos-SRCH_IL.0,9_IM1579_KO10,53.htm",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Stack distinto a C#, pero los conceptos (API REST, POO, SQL) se transfieren.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Stack distinto a C#, pero los conceptos (API REST, POO, SQL) se transfieren.",
       encontrada: "2026-11-21"
     },
     {
@@ -194,9 +206,9 @@ window.VACANTES = {
       stack: ["Aplicaciones internas"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/trabajo-de-becario-ti-en-aguascalientes",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Ofrece liberar prácticas: ideal para residencia.",
+      nota: "24 dic 2026: ya no aparece en Computrabajo. Ofrece liberar prácticas: ideal para residencia.",
       encontrada: "2026-11-21"
     },
     {
@@ -215,7 +227,7 @@ window.VACANTES = {
       url: "https://mx.jooble.org/trabajo-practicante-desarrollador-web/Aguascalientes%2C-Ags.",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Pide PHP; tu JS de la fase 3 te sirve.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Pide PHP; tu JS de la fase 3 te sirve.",
       encontrada: "2026-11-21"
     },
     {
@@ -234,7 +246,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/q-practicas-profesionales-l-aguascalientes-empleos.html",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Consultora grande; revisa también su portal de carreras.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Consultora grande; revisa también su portal de carreras.",
       encontrada: "2026-11-21"
     },
     {
@@ -251,9 +263,9 @@ window.VACANTES = {
       stack: ["Desarrollo de software"],
       fuente: "Computrabajo (apareció en búsqueda de Zacatecas)",
       url: "https://mx.computrabajo.com/trabajo-de-practicante-en-zacatecas",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Remoto: puedes hacerla desde Zacatecas. Confirma que tu escuela acepte residencia remota.",
+      nota: "24 dic 2026: ya no aparece en Computrabajo. Remoto: puedes hacerla desde Zacatecas. Confirma que tu escuela acepte residencia remota.",
       encontrada: "2026-11-21"
     },
     {
@@ -291,7 +303,7 @@ window.VACANTES = {
       url: "https://www.glassdoor.com.mx/Empleo/becario-en-desarrollo-de-software-empleos-SRCH_KO0,33.htm",
       verificacion: "agregador",
       encaje: "alto",
-      nota: "Encaja con tu ruta full stack.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Encaja con tu ruta full stack.",
       encontrada: "2026-11-21"
     },
     {
@@ -327,9 +339,9 @@ window.VACANTES = {
       stack: ["Software", "Firmware"],
       fuente: "DreamworkHQ",
       url: "https://www.dreamworkhq.com/job/9b421558-1f2a-48f1-908f-2d209f250742",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Muy buena paga; CV en inglés.",
+      nota: "24 dic 2026: la publicación enlazada ya no está disponible (410). Muy buena paga; CV en inglés.",
       encontrada: "2026-11-21"
     },
     {
@@ -346,9 +358,9 @@ window.VACANTES = {
       stack: ["Software", "IA"],
       fuente: "C3 AI Careers (oficial)",
       url: "https://c3.ai/job-description/8739323002?gh_jid=8739323002",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "No encaja en ene–jun (es de verano). Útil si tu residencia se extiende o como plan B.",
+      nota: "24 dic 2026: C3 AI responde «Job not found». No encaja en ene–jun (es de verano). Útil si tu residencia se extiende o como plan B.",
       encontrada: "2026-11-21"
     },
     {
@@ -517,9 +529,9 @@ window.VACANTES = {
       stack: ["SAP", "Datos", "Procesos"],
       fuente: "IBM Careers (oficial, ID 142059)",
       url: "https://careers.ibm.com/careers/JobDetail?jobId=142059",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Aunque el título dice Desarrollador, el trabajo es de cadena de suministro y piden graduación 2028+. Sirve para seguir las pasantías de IBM GDL: revisa su portal cada semana.",
+      nota: "24 dic 2026: IBM la marca como cerrada. Aunque el título dice Desarrollador, el trabajo es de cadena de suministro y piden graduación 2028+. Sirve para seguir las pasantías de IBM GDL: revisa su portal cada semana.",
       encontrada: "2026-11-22"
     },
     {
@@ -574,9 +586,9 @@ window.VACANTES = {
       stack: ["Desarrollo de software", "Automatización"],
       fuente: "Computrabajo (listado de becas/prácticas en El Marqués)",
       url: "https://mx.computrabajo.com/trabajo-de-programador-junior-en-el-marques-jornada-beca-practicas",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Empresa de automatización industrial. El enlace es el listado: busca la oferta de Antal ahí. En la misma zona aparecieron DATAWARE (practicante de programación, medio tiempo, ~$6,500) y Altegra (practicante de sistemas, ~$6,000).",
+      nota: "24 dic 2026: ya no aparece en Computrabajo. Empresa de automatización industrial. El enlace es el listado: busca la oferta de Antal ahí. En la misma zona aparecieron DATAWARE (practicante de programación, medio tiempo, ~$6,500) y Altegra (practicante de sistemas, ~$6,000).",
       encontrada: "2026-11-25"
     },
     {
@@ -688,9 +700,9 @@ window.VACANTES = {
       stack: ["Automatización", "Documentación", "TI"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-ingde-software-ing-mecatronica-sistemas-comp-ti-en-santa-rosa-jauregui-qtro-en-queretaro-A048F7BBB57987DD61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "OJO: piden conclusión de créditos a partir de dic 2027 o ser de 6° semestre en adelante; aclara si te aceptan. También pide .NET, Angular y SQL Server. Es una agencia que recluta para otra empresa: pregunta el nombre de la empresa y si la fecha de inicio coincide con enero 2027.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. OJO: piden conclusión de créditos a partir de dic 2027 o ser de 6° semestre en adelante; aclara si te aceptan. También pide .NET, Angular y SQL Server. Es una agencia que recluta para otra empresa: pregunta el nombre de la empresa y si la fecha de inicio coincide con enero 2027.",
       encontrada: "2026-11-30"
     },
     {
@@ -805,6 +817,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Sí es desarrollo (herramientas internas) y paga bien. Confirma si liberan residencia y si la licencia de conducir es indispensable.",
+      vence: "2026-12-28",
       encontrada: "2026-12-02"
     },
     {
@@ -919,6 +932,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Desarrollo web con tu stack (HTML, CSS, JS y SQL), pero está en Culiacán. La publicación incluye otra plaza de soporte: pide la de desarrollo.",
+      vence: "2027-01-02",
       encontrada: "2026-12-02"
     },
     {
@@ -954,9 +968,9 @@ window.VACANTES = {
       stack: [".NET", "QA", "Testing"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ti-desarrollo-de-software-y-qa-en-leon-56ADBFCC8BFD696861373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Menciona .NET y acepta últimos semestres, aunque el trabajo es más de pruebas. Es una publicación vieja: confirma que siga vigente.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Menciona .NET y acepta últimos semestres, aunque el trabajo es más de pruebas. Es una publicación vieja: confirma que siga vigente.",
       encontrada: "2026-12-02"
     },
     {
@@ -1244,9 +1258,9 @@ window.VACANTES = {
       stack: ["QA","Testing automatizado","IA"],
       fuente: "C3 AI Careers (Greenhouse, oficial, ID 8739266002)",
       url: "https://c3.ai/job-description/8739266002?gh_jid=8739266002",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Mismo programa de verano 2027 que el Software Engineer Intern de C3 AI ya registrado; fechas no encajan con ene–jun 2027.",
+      nota: "24 dic 2026: C3 AI ya no la tiene en su bolsa (404). Mismo programa de verano 2027 que el Software Engineer Intern de C3 AI ya registrado; fechas no encajan con ene–jun 2027.",
       encontrada: "2026-12-08"
     },
     {
@@ -1284,7 +1298,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/cmp/Viakem/jobs",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Es la que mejor coincide con tu stack (C#, ASP.NET, SQL Server y Git). Empresa mexicana de química fina. No pude abrir la oferta ni confirmar fechas: búscala a mano en Indeed como «VIAKEM Practicante Desarrollo TI».",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Es la que mejor coincide con tu stack (C#, ASP.NET, SQL Server y Git). Empresa mexicana de química fina. No pude abrir la oferta ni confirmar fechas: búscala a mano en Indeed como «VIAKEM Practicante Desarrollo TI».",
       encontrada: "2026-12-10"
     },
     {
@@ -1323,6 +1337,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Es de soporte e infraestructura, no de desarrollo. Ofrece mentoría 1 a 1, respeta semanas de exámenes y libera prácticas profesionales formalmente.",
+      vence: "2027-01-02",
       encontrada: "2026-12-10"
     },
     {
@@ -1377,9 +1392,9 @@ window.VACANTES = {
       stack: ["QA / Testing","Android","iOS"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-a-tester-aplicaciones-moviles-en-miguel-hidalgo-1A5F08496D99AB2761373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Parece de la misma empresa que el Becario Tester QA de Claro Drive. Excluye a quien curse su último semestre, así que no aplica si el 9° es tu último.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Parece de la misma empresa que el Becario Tester QA de Claro Drive. Excluye a quien curse su último semestre, así que no aplica si el 9° es tu último.",
       encontrada: "2026-12-10"
     },
     {
@@ -1472,9 +1487,9 @@ window.VACANTES = {
       stack: ["Soporte TI", "Redes"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-sistemas-6800--bonos-de-productividad-en-gustavo-a-madero-AEFF6AD076C14C7461373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "El título dice $6,800; la oferta, $6,500 más bonos.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. El título dice $6,800; la oferta, $6,500 más bonos.",
       encontrada: "2026-12-11"
     },
     {
@@ -1510,9 +1525,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-sistemas-soporte-tecnico-en-culiacan-21A6BAD97C9A458061373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. ",
       encontrada: "2026-12-11"
     },
     {
@@ -1529,9 +1544,9 @@ window.VACANTES = {
       stack: ["Sistemas", "Soporte TI"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-practicante-de-sistemas-en-altamira-8AB171186C66D84761373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. ",
       encontrada: "2026-12-11"
     },
     {
@@ -1548,9 +1563,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-sistemas-practicas-profesionales-yo-servicio-social-en-tultitlan-C7E488D59C5ECCA561373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Pide explícitamente que estés liberando prácticas o residencia: encaja con tu trámite.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Pide explícitamente que estés liberando prácticas o residencia: encaja con tu trámite.",
       encontrada: "2026-12-11"
     },
     {
@@ -1570,6 +1585,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "",
+      vence: "2027-01-08",
       encontrada: "2026-12-11"
     },
     {
@@ -1647,6 +1663,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "",
+      vence: "2026-12-26",
       encontrada: "2026-12-11"
     },
     {
@@ -1664,9 +1681,9 @@ window.VACANTES = {
       stack: ["Power BI", "Datos"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-power-bi-data-milwaukee-tool-en-miguel-hidalgo-AC3A4ED98DC3DFEA61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Publicada el 1 de diciembre.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Publicada el 1 de diciembre.",
       encontrada: "2026-12-11"
     },
     {
@@ -1683,9 +1700,9 @@ window.VACANTES = {
       stack: ["Datos", "Excel"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-analisis-de-datos-de-produccion-en-atizapan-de-zaragoza-3279E45288419F8161373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. ",
       encontrada: "2026-12-11"
     },
     {
@@ -1703,9 +1720,9 @@ window.VACANTES = {
       stack: ["TI"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-ti-en-benito-juarez-0269512E2DB0E16D61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "«Benito Juárez» puede ser el municipio de Cancún o la alcaldía de CDMX; revisa la dirección en la oferta.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. «Benito Juárez» puede ser el municipio de Cancún o la alcaldía de CDMX; revisa la dirección en la oferta.",
       encontrada: "2026-12-11"
     },
     {
@@ -1798,9 +1815,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "Computrabajo / Indeed",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-ti-en-cuauhtemoc-5770DA791E925F1E61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. ",
       encontrada: "2026-12-11"
     },
     {
@@ -1817,9 +1834,9 @@ window.VACANTES = {
       stack: ["SAP SuccessFactors"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-soporte-sap-successfactors-en-naucalpan-de-juarez-7FD073E66B06ECC661373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. ",
       encontrada: "2026-12-11"
     },
     {
@@ -2113,6 +2130,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Publicada hace ~1 mes: confirma que siga abierta.",
+      vence: "2027-01-09",
       encontrada: "2026-12-11"
     },
     {
@@ -2351,6 +2369,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Publicada hace ~1 mes: confirma que siga abierta.",
+      vence: "2027-01-03",
       encontrada: "2026-12-11"
     },
     {
@@ -2408,7 +2427,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=7613651de0090eba",
       verificacion: "agregador",
       encaje: "alto",
-      nota: "La práctica mejor pagada que encontré. Publicada hace 1 día.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. La práctica mejor pagada que encontré. Publicada hace 1 día.",
       encontrada: "2026-12-11"
     },
     {
@@ -2448,7 +2467,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=4372f61d6e8978cd",
       verificacion: "agregador",
       encaje: "alto",
-      nota: "Búscala también en search-careers.gm.com para postular por el portal oficial.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Búscala también en search-careers.gm.com para postular por el portal oficial.",
       encontrada: "2026-12-11"
     },
     {
@@ -2468,7 +2487,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=c4255251d3f72f07",
       verificacion: "agregador",
       encaje: "alto",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2488,7 +2507,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=472bb24a82510fe6",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2508,7 +2527,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=ce9c083023157ea0",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2588,7 +2607,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=658932f93debdb0a",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2668,7 +2687,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=3b33d70b0a56f62f",
       verificacion: "agregador",
       encaje: "bajo",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2728,7 +2747,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=442dea39dae57a7d",
       verificacion: "agregador",
       encaje: "bajo",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2766,7 +2785,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=5abd4b04fc364610",
       verificacion: "agregador",
       encaje: "bajo",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2785,7 +2804,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=266403a2752e977e",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2804,7 +2823,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=f94262b3692775b3",
       verificacion: "agregador",
       encaje: "bajo",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2842,7 +2861,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=f5dee2ad504876b0",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -3091,7 +3110,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=38846852d8be54a0",
       verificacion: "agregador",
       encaje: "bajo",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -3110,7 +3129,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=858411e419192fb4",
       verificacion: "agregador",
       encaje: "bajo",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -3129,7 +3148,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=4c9f2837d9164ffd",
       verificacion: "agregador",
       encaje: "bajo",
-      nota: "",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -3165,9 +3184,9 @@ window.VACANTES = {
       stack: ["Desarrollo de software"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/bdy0IhmXQExsvwEXPMmqDOJ961KpxtipLQzkbylO0huE6QIaFyPkVw",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está disponible en SimplyHired. ",
       encontrada: "2026-12-11"
     },
     {
@@ -3302,6 +3321,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "",
+      vence: "2027-01-04",
       encontrada: "2026-12-11"
     },
     {
@@ -3319,9 +3339,9 @@ window.VACANTES = {
       stack: ["QA automation", "SAP"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21440241/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Publicada hace ~1 mes.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Publicada hace ~1 mes.",
       encontrada: "2026-12-11"
     },
     {
@@ -3342,6 +3362,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Publicada hace ~1 mes.",
+      vence: "2027-01-10",
       encontrada: "2026-12-11"
     },
     {
@@ -3437,9 +3458,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21465977/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). ",
       encontrada: "2026-12-11"
     },
     {
@@ -3460,6 +3481,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Pide 6 meses de prácticas: encaja con enero–junio.",
+      vence: "2027-01-04",
       encontrada: "2026-12-11"
     },
     {
@@ -3499,6 +3521,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "",
+      vence: "2027-01-08",
       encontrada: "2026-12-11"
     },
     {
@@ -3557,6 +3580,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Publicada hace ~1 mes.",
+      vence: "2026-12-28",
       encontrada: "2026-12-11"
     },
     {
@@ -3614,6 +3638,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "",
+      vence: "2027-01-09",
       encontrada: "2026-12-11"
     },
     {
@@ -3650,9 +3675,9 @@ window.VACANTES = {
       stack: ["Soporte TI", "Redes"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-soporte-tecnico-en-leon-37280EF77C74DB9761373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. ",
       encontrada: "2026-12-11"
     },
     {
@@ -3751,6 +3776,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "alto",
       nota: "Consultora de TI y desarrollo de software: encaja con tu perfil y tu sprint (IA, SQL, Python).",
+      vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
     {
@@ -3789,6 +3815,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Publicada hace ~1 mes.",
+      vence: "2027-01-10",
       encontrada: "2026-12-11"
     },
     {
@@ -3828,6 +3855,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "alto",
       nota: "Es explícitamente para residencias y pide .NET: de las que mejor encajan contigo.",
+      vence: "2026-12-29",
       encontrada: "2026-12-11"
     },
     {
@@ -3882,9 +3910,9 @@ window.VACANTES = {
       stack: ["Power Apps", "Excel", "Inglés"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21456011/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Buen pago, pero pide que te falte año y medio de carrera.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Buen pago, pero pide que te falte año y medio de carrera.",
       encontrada: "2026-12-11"
     },
     {
@@ -3979,9 +4007,9 @@ window.VACANTES = {
       stack: ["Power BI", "Excel", "IA"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-analista-de-datos-jr-en-tlalpan-26BA226BB4EFC18861373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Es un puesto de tiempo completo para pasantes, no prácticas; el listado muestra $26,880, pero la descripción dice $12,100 brutos.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Es un puesto de tiempo completo para pasantes, no prácticas; el listado muestra $26,880, pero la descripción dice $12,100 brutos.",
       encontrada: "2026-12-11"
     },
     {
@@ -4001,6 +4029,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "Medio tiempo. Publicada hace más de 30 días.",
+      vence: "2027-01-01",
       encontrada: "2026-12-11"
     },
     {
@@ -4020,6 +4049,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "Publicada hace más de 30 días.",
+      vence: "2027-01-07",
       encontrada: "2026-12-11"
     },
     {
@@ -4093,9 +4123,9 @@ window.VACANTES = {
       stack: ["QA", "Python", "Linux", "Git", "CI/CD"],
       fuente: "IBM Careers (oficial, ID 146283)",
       url: "https://careers.ibm.com/careers/JobDetail?jobId=146283",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Piden fecha de graduación a partir de diciembre de 2027: si egresas en 2027 pregunta antes de postularte. Las pasantías de IBM GDL salen seguido; revisa su portal cada semana.",
+      nota: "24 dic 2026: IBM la marca como cerrada. Piden fecha de graduación a partir de diciembre de 2027: si egresas en 2027 pregunta antes de postularte. Las pasantías de IBM GDL salen seguido; revisa su portal cada semana.",
       encontrada: "2026-12-11"
     },
     {
@@ -4131,9 +4161,9 @@ window.VACANTES = {
       stack: ["Python", "Bash", "Linux", "QA", "Redes"],
       fuente: "IBM Careers (oficial, ID 145642)",
       url: "https://careers.ibm.com/careers/JobDetail?jobId=145642",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Equipo ágil de almacenamiento en IBM GDL. En el fragmento revisado no aparece restricción de fecha de graduación; confírmalo al postularte.",
+      nota: "24 dic 2026: IBM la marca como cerrada. Equipo ágil de almacenamiento en IBM GDL. En el fragmento revisado no aparece restricción de fecha de graduación; confírmalo al postularte.",
       encontrada: "2026-12-11"
     },
     {
@@ -4210,6 +4240,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
+      vence: "2027-01-02",
       encontrada: "2026-12-11"
     },
     {
@@ -4229,6 +4260,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "alto",
       nota: "Publicada por Evenplan (intermediario) para una empresa cliente.",
+      vence: "2027-01-02",
       encontrada: "2026-12-11"
     },
     {
@@ -4248,6 +4280,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "Publicada por Probecarios para una empresa cliente.",
+      vence: "2027-01-03",
       encontrada: "2026-12-11"
     },
     {
@@ -4267,6 +4300,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Publicada por Probecarios para una empresa cliente.",
+      vence: "2027-01-03",
       encontrada: "2026-12-11"
     },
     {
@@ -4286,6 +4320,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "alto",
       nota: "Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      vence: "2027-01-08",
       encontrada: "2026-12-11"
     },
     {
@@ -4305,6 +4340,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "alto",
       nota: "Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      vence: "2027-01-09",
       encontrada: "2026-12-11"
     },
     {
@@ -4324,6 +4360,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "No sirve para la residencia: pide prácticas profesionales ya liberadas. Considérala para cuando egreses.",
+      vence: "2027-01-09",
       encontrada: "2026-12-11"
     },
     {
@@ -4340,9 +4377,9 @@ window.VACANTES = {
       stack: ["Excel", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21407941/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). ",
       encontrada: "2026-12-11"
     },
     {
@@ -4362,6 +4399,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "alto",
       nota: "Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
+      vence: "2027-01-10",
       encontrada: "2026-12-11"
     },
     {
@@ -4796,9 +4834,9 @@ window.VACANTES = {
       stack: ["Redes", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21493405/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
+      nota: "25 dic 2026: la oferta ya no está publicada en OCC. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -4815,9 +4853,9 @@ window.VACANTES = {
       stack: ["Redes", "Ciberseguridad", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21375861/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). ",
       encontrada: "2026-12-11"
     },
     {
@@ -4834,9 +4872,9 @@ window.VACANTES = {
       stack: ["Linux", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21376691/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). ",
       encontrada: "2026-12-11"
     },
     {
@@ -4853,9 +4891,9 @@ window.VACANTES = {
       stack: ["Python", "JavaScript", "C#/.NET", "SQL", "Web", "Git"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21377218/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). ",
       encontrada: "2026-12-11"
     },
     {
@@ -4872,9 +4910,9 @@ window.VACANTES = {
       stack: ["SQL", "Excel"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21377768/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). ",
       encontrada: "2026-12-11"
     },
     {
@@ -4891,9 +4929,9 @@ window.VACANTES = {
       stack: ["Excel"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21380801/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sueldo no publicado.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -4910,9 +4948,9 @@ window.VACANTES = {
       stack: ["Excel", "Ciberseguridad"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21381237/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -4929,9 +4967,9 @@ window.VACANTES = {
       stack: ["Excel", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21382002/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Publicada por Probecarios para una empresa cliente.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Publicada por Probecarios para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -4948,9 +4986,9 @@ window.VACANTES = {
       stack: ["Redes", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21382038/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -4960,16 +4998,16 @@ window.VACANTES = {
       ciudad: "Tlalnepantla de Baz, Edo. Méx.",
       region: "CDMX",
       modalidad: "Presencial, Tiempo completo",
-      inicio: "Por confirmar (publicada 21 oct 2026; vigente hasta 20 dic 2026)",
+      inicio: "Por confirmar (publicada 21 oct 2026)",
       duracion: "No especificada",
       pago: "$9,500 MXN/mes",
       requisitos: "Egresado de la carrera en Ingeniería en Sistemas, Ingeniería de Software, Ciencias de la Computación o carrera afín. Inglés Avanzado. Conocimientos en: Algoritmos computacionales Lenguaje de programación C#, . NET, Java, Python Lenguaje de consultas SQLBases de datos relacionales.",
       stack: ["Python", "Java", "C#/.NET", "SQL"],
-      fuente: "OCC Mundial",
-      url: "https://www.occ.com.mx/empleo/oferta/21382729/",
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/TVDYybBgPbJyngWNy-f8KWSI9aAzd2FHn5gioVNRJQRlGPYqun5ntw",
       verificacion: "agregador",
       encaje: "alto",
-      nota: "Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "24 dic 2026: ya no está en OCC (404), pero sigue publicada en SimplyHired. Pide egresados: pregunta si aceptan residentes. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -4986,9 +5024,9 @@ window.VACANTES = {
       stack: ["Excel", "Redes", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21382806/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Publicada por Probecarios para una empresa cliente.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Publicada por Probecarios para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -5005,9 +5043,9 @@ window.VACANTES = {
       stack: ["Java", "JavaScript", "C#/.NET", "SQL", "Excel", "QA"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21382833/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Publicada por Probecarios para una empresa cliente.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Publicada por Probecarios para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -5024,9 +5062,9 @@ window.VACANTES = {
       stack: ["Excel", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21383356/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). ",
       encontrada: "2026-12-11"
     },
     {
@@ -5043,9 +5081,9 @@ window.VACANTES = {
       stack: ["Power BI", "Excel", "Soporte técnico", "Power Platform", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21384041/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Publicada por Probecarios para una empresa cliente.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Publicada por Probecarios para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -5062,9 +5100,9 @@ window.VACANTES = {
       stack: ["Power BI", "Excel", "SAP", "Power Platform", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21384310/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). ",
       encontrada: "2026-12-11"
     },
     {
@@ -5081,9 +5119,9 @@ window.VACANTES = {
       stack: ["Excel", "Redes", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21384946/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5100,9 +5138,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21385229/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "24 dic 2026: la oferta ya no está publicada en OCC (404). ",
       encontrada: "2026-12-11"
     },
     {
@@ -5160,6 +5198,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "Sueldo no publicado.",
+      vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
     {
@@ -5179,6 +5218,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Tiempo completo: confirma que lo puedan registrar como residencia.",
+      vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
     {
@@ -5198,6 +5238,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "alto",
       nota: "Sueldo no publicado.",
+      vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
     {
@@ -5217,6 +5258,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Sueldo no publicado.",
+      vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
     {
@@ -5236,6 +5278,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Sueldo no publicado.",
+      vence: "2026-12-28",
       encontrada: "2026-12-11"
     },
     {
@@ -5388,6 +5431,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "Sueldo no publicado.",
+      vence: "2026-12-25",
       encontrada: "2026-12-11"
     },
     {
@@ -5445,6 +5489,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "alto",
       nota: "Sueldo no publicado.",
+      vence: "2027-01-04",
       encontrada: "2026-12-11"
     },
     {
@@ -5461,9 +5506,9 @@ window.VACANTES = {
       stack: ["SQL", "Excel", "IA", "Datos"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-analista-de-datos-en-tlalnepantla-de-baz-AB698D69371ACA9D61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Sueldo no publicado.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5502,6 +5547,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "",
+      vence: "2027-01-02",
       encontrada: "2026-12-11"
     },
     {
@@ -5518,9 +5564,9 @@ window.VACANTES = {
       stack: ["Excel", "Redes", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-practicante-de-soporte-ti-a-usuarios-practicante-medio-tiempo-en-miguel-hidalgo-2DDF09B7AA32053661373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sueldo no publicado.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5784,9 +5830,9 @@ window.VACANTES = {
       stack: ["SQL", "Redes", "Cloud", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-asistente-tecnico-it-junior-en-guadalajara-302C8218DBE3ACA761373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5803,9 +5849,9 @@ window.VACANTES = {
       stack: ["Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-en-campo-en-guadalajara-FF987801A7321EA561373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5822,9 +5868,9 @@ window.VACANTES = {
       stack: ["SQL", "Redes", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-aux-de-soporte-tecnico-jr-en-cuauhtemoc-EDA9C3BD540A18EF61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5844,6 +5890,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      vence: "2027-01-04",
       encontrada: "2026-12-11"
     },
     {
@@ -5898,9 +5945,9 @@ window.VACANTES = {
       stack: ["Excel", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-sistemas-y-ti-area-de-sistemas-y-tecnologias-de-la-informacion-en-centro-31629F57486D95DB61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5917,9 +5964,9 @@ window.VACANTES = {
       stack: ["Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-sistemas-medio-tiempo-en-san-pedro-garza-garcia-2AEBB59D9518F91761373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5939,6 +5986,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      vence: "2027-01-04",
       encontrada: "2026-12-11"
     },
     {
@@ -5977,7 +6025,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=012f5a7599dbda81",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Medio tiempo y en Torreón; mezcla desarrollo y soporte. El pago es bajo; pregunta si cubren las horas de residencia (500 h) con ese horario.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Medio tiempo y en Torreón; mezcla desarrollo y soporte. El pago es bajo; pregunta si cubren las horas de residencia (500 h) con ese horario.",
       encontrada: "2026-12-13"
     },
     {
@@ -6015,7 +6063,7 @@ window.VACANTES = {
       url: "https://mx.indeed.com/viewjob?jk=181b528dcea637ab",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia. La empresa no se identifica bien en la oferta; investiga antes de postular.",
+      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia. La empresa no se identifica bien en la oferta; investiga antes de postular.",
       encontrada: "2026-12-13"
     },
     {
@@ -6032,9 +6080,9 @@ window.VACANTES = {
       stack: ["C#",".NET","ASP.NET","SQL Server","JavaScript"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/yRNhfYHTxLdmsB5VvcdOvETHpNFAGsE-T3EC60oWNim9MIQsMiqMKw",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Coincide con tu stack (C#/.NET/SQL) y acepta estudiantes; piden inglés B2.",
+      nota: "24 dic 2026: SimplyHired indica que ya expiró. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Coincide con tu stack (C#/.NET/SQL) y acepta estudiantes; piden inglés B2.",
       encontrada: "2026-12-13"
     },
     {
@@ -6051,9 +6099,9 @@ window.VACANTES = {
       stack: ["Programación","SQL","Git","Pruebas"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/5HyhFzDqOhpQF61xY6HXfhcpvyZp-GtgP__B1aQ2S9WrjsWnQUzPog",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Remota, pagada y para estudiantes de últimos semestres. Es una agencia de RH: pregunta para qué empresa es y si firman convenio de residencia ene–jun.",
+      nota: "24 dic 2026: la oferta ya no está disponible en SimplyHired. Remota, pagada y para estudiantes de últimos semestres. Es una agencia de RH: pregunta para qué empresa es y si firman convenio de residencia ene–jun.",
       encontrada: "2026-12-13"
     },
     {
@@ -6070,9 +6118,9 @@ window.VACANTES = {
       stack: ["HTML","CSS","JavaScript","WordPress","UI"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/5wd-ysJdd2H_QMkZCBHQCFiyxkrks2nz1L78txpBV_IqdwzUuPAZOw",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Está pensada justo para residencia profesional de ISC y es remota, pero casi no paga. Postulas por correo con CV y portafolio (asunto «Residencia Profesional – Diseño Web»).",
+      nota: "24 dic 2026: SimplyHired indica que ya expiró. Está pensada justo para residencia profesional de ISC y es remota, pero casi no paga. Postulas por correo con CV y portafolio (asunto «Residencia Profesional – Diseño Web»).",
       encontrada: "2026-12-13"
     },
     {
@@ -6127,9 +6175,9 @@ window.VACANTES = {
       stack: ["Bases de datos","Respaldos","Reportes"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrador-de-base-de-datos-trabajo-remoto-en-iztacalco-52D0011DDEE2BCFF61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo alto para pedir cero experiencia y descripción genérica: investiga la empresa y nunca pagues ni des datos bancarios para entrar.",
+      nota: "24 dic 2026: la oferta ya no está publicada en Computrabajo. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo alto para pedir cero experiencia y descripción genérica: investiga la empresa y nunca pagues ni des datos bancarios para entrar.",
       encontrada: "2026-12-13"
     },
     {
@@ -6833,6 +6881,7 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "medio",
       nota: "Es empleo, no práctica: pregunta si aceptan convenio de residencia. El stack es muy cercano al tuyo.",
+      vence: "2027-01-03",
       encontrada: "2026-12-24"
     },
     {
@@ -6910,6 +6959,1153 @@ window.VACANTES = {
       encaje: "bajo",
       nota: "La duración coincide con tu residencia, pero es soporte de primer nivel e inventarios.",
       encontrada: "2026-12-24"
+    },
+    {
+      id: "zf-juarez-digitalization-intern",
+      top: true,
+      titulo: "Digitalization Intern",
+      empresa: "ZF (Electronic Systems Juárez)",
+      ciudad: "Ciudad Juárez, Chih.",
+      region: "Chihuahua",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "7.º semestre de ingeniería. HTML, CSS y JavaScript; programación en Python, C#, Java o JavaScript; SQL Server, MySQL o PostgreSQL; inglés; seguro facultativo.",
+      stack: ["JavaScript", "HTML", "CSS", "C#", "SQL", "Power BI"],
+      fuente: "ZF Careers (oficial, Req 92561)",
+      url: "https://jobs.zf.com/job/Juarez-Digitalization-Intern/1459441033/",
+      verificacion: "oficial",
+      encaje: "alto",
+      nota: "Desarrollo web interno para la planta: coincide con tu stack (C#, JavaScript y SQL). Las carreras que nombra son industriales y afines; aclara que eres de ISC.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "zf-monterrey-smart-factory-intern",
+      top: true,
+      titulo: "Smart Factory Intern (2 plazas publicadas)",
+      empresa: "ZF (Electronic Systems Monterrey)",
+      ciudad: "Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "Beca quincenal (monto no publicado)",
+      requisitos: "Estudiante de Software, Computación, Mecatrónica o afín. Bases de Python, C o Visual C++; inglés intermedio; seguro facultativo. Deseable Visual Studio y Power BI.",
+      stack: ["Python", "C++", "Visual Studio", "Power BI"],
+      fuente: "ZF Careers (oficial, Req 91877 y 91760)",
+      url: "https://jobs.zf.com/job/Smart-Factory-Intern/1459862233/",
+      verificacion: "oficial",
+      encaje: "alto",
+      nota: "Desarrollo de aplicaciones y tableros para la planta. Hay otra plaza igual con el Req 91760.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "aumovio-ags-intern-automatizacion-almacen",
+      top: true,
+      titulo: "Intern en Automatización de Procesos de Almacén",
+      empresa: "AUMOVIO",
+      ciudad: "Aguascalientes, Ags.",
+      region: "Aguascalientes",
+      modalidad: "Presencial",
+      inicio: "No especificado (publicada 23 dic 2026)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante activo de Sistemas, Informática o IA con al menos un año por terminar. SQL, C# y web; herramientas de IA (agentes, RPA); inglés A2; seguro médico vigente.",
+      stack: ["C#", "SQL", "RPA", "IA", "Excel"],
+      fuente: "AUMOVIO Careers (SmartRecruiters, oficial)",
+      url: "https://jobs.smartrecruiters.com/AUMOVIO/744000168796919",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "El stack coincide con el tuyo, pero pide que te falte al menos un año para terminar: pregúntalo antes de postular.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "niq-cdmx-intern-operations-early-career",
+      top: true,
+      titulo: "Intern – Operations (Early Career Program LATAM)",
+      empresa: "NielsenIQ",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Medio tiempo los primeros 6 meses",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "6 meses y posible contratación",
+      pago: "No publicado",
+      requisitos: "Último semestre de Sistemas, Computación, Ciencia de Datos o afín. Inglés para reuniones globales; Excel y manejo de datos.",
+      stack: ["Excel", "Power BI", "IA"],
+      fuente: "NielsenIQ (SmartRecruiters, oficial)",
+      url: "https://jobs.smartrecruiters.com/NielsenIQ/744000163928175",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "Pide estudiantes de último semestre y contempla pasar a tiempo completo al graduarte. Más datos que desarrollo.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "cemex-spgg-supply-chain-digital-services-intern",
+      top: true,
+      titulo: "Supply Chain Processes & Digital Services Intern",
+      empresa: "CEMEX",
+      ciudad: "San Pedro Garza García, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "25–30 horas semanales",
+      inicio: "Enero 2027",
+      duracion: "6 meses, renovable",
+      pago: "No publicado",
+      requisitos: "5.º a 8.º semestre de ingeniería (Industrial y de Sistemas, entre otras). Inglés, Office avanzado y análisis numérico.",
+      stack: ["Excel", "Análisis de datos"],
+      fuente: "CEMEX Careers (oficial, Req 63196)",
+      url: "https://jobs.cemex.com/job/San-Pedro-Garza-Garc%C3%ADa-%28CEN%29-SUPPLY-CHAIN-PROCESSES-&-DIGITAL-SERVICES-INTERN-Nuev-66265/1458237633/",
+      verificacion: "oficial",
+      encaje: "bajo",
+      nota: "Las fechas te quedan (enero 2027, 6 meses), pero pide hasta 8.º semestre y es análisis, no desarrollo.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "cemex-spgg-data-culture-intern",
+      top: true,
+      titulo: "Data Culture & Adoption Intern",
+      empresa: "CEMEX",
+      ciudad: "San Pedro Garza García, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "25–30 horas semanales",
+      inicio: "Diciembre 2026 (tentativo)",
+      duracion: "6 meses, renovable",
+      pago: "No publicado",
+      requisitos: "7.º a 10.º semestre de Ingeniería, Ciencia de Datos, Marketing o Negocios.",
+      stack: ["Power BI", "Snowflake", "SharePoint"],
+      fuente: "CEMEX Careers (oficial, Req 63268)",
+      url: "https://jobs.cemex.com/job/San-Pedro-Garza-Garc%C3%ADa-%28CEN%29-DATA-CULTURE-&-ADOPTION-INTERN-Nuev-66215/1460843533/",
+      verificacion: "oficial",
+      encaje: "bajo",
+      nota: "Es del área de TI y acepta tu semestre, pero el trabajo es comunicación y capacitación, no programación.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-venkel-veracruz-becario-desarrollo-2027",
+      titulo: "Becario TI – Desarrollo / Programación (Programa Talento Joven)",
+      empresa: "Venkel Cargo",
+      ciudad: "Veracruz, Ver.",
+      region: "Otra",
+      modalidad: "Presencial, medio tiempo",
+      inicio: "Enero 2027",
+      duracion: "Enero–julio 2027",
+      pago: "Apoyo económico mensual (monto no publicado)",
+      requisitos: "Estudiante activo de ISC, Informática o afín. Promedio mínimo de 8.0 y seguro facultativo vigente.",
+      stack: ["PHP", "Java", "JavaScript", "Node.js", "Laravel", "Vue", "API"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/x26ZdsWXyIgAnLJeMo-iN5Cu36zv88qk6-bmCn5gPRvCgd8HhYZ8cg",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Libera residencias y es desarrollo real, en tus fechas. También publica «Becario de Sistemas» para el mismo programa.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-johnson-electric-calera-practicante-powerbi",
+      top: true,
+      titulo: "Practicante de Sistemas para aplicación de Power BI y dashboards",
+      empresa: "Johnson Electric",
+      ciudad: "Calera, Zac.",
+      region: "Zacatecas",
+      modalidad: "Presencial, tiempo completo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante del área de TI. Automatización de formularios, documentos y flujos en Google Workspace y Microsoft 365.",
+      stack: ["Power BI", "Google Workspace", "Microsoft 365", "Automatización"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/ESvu9HmxA27c_1pw-rjiQB1DmaasD3QCxErooNl3n0LV48oKUXNdFw",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "De las pocas prácticas de sistemas en Zacatecas. Trabajas para Recursos Humanos creando herramientas digitales.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-digitalmerry-toluca-becario-desarrollo",
+      titulo: "Becario de desarrollo de software",
+      empresa: "Digital MERRY",
+      ciudad: "Toluca, Edo. Méx.",
+      region: "CDMX",
+      modalidad: "Horario flexible",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "Desde $6,000 MXN/mes",
+      requisitos: "Estudiante de ISC, TI o Desarrollo de Software que necesite hacer o liberar residencias. HTML, CSS y JavaScript básicos.",
+      stack: ["HTML", "CSS", "JavaScript", "WordPress", "SQL"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/vFQP-gKHdcD5ie_U0XG3C5f1PaYKmHOmABC1uu6Fw4v66bHOEMpNxQ",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Pide expresamente estudiantes que hagan su residencia. Buena parte es diseño web y WordPress.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-virtualvoices-gdl-becario-desarrollo-ia",
+      titulo: "Becario de Desarrollo de Software con Inteligencia Artificial",
+      empresa: "Virtual Voices",
+      ciudad: "Guadalajara, Jal.",
+      region: "Guadalajara (Jalisco)",
+      modalidad: "Por confirmar",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$4,000 – $6,000 MXN/mes",
+      requisitos: "Estudiante de Software, ISC o afín. Bases de programación y estructuras de datos; uso de IA para programar (Claude, ChatGPT, Cursor).",
+      stack: ["IA", "API", "QA", "Git"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/y09kdg_N1qFKA6fnpnKcffhxBlRIPtaweFuUfn9wtMgD0LD7MHiO_g",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Desarrollo real con agentes de IA e integraciones. Un buscador la muestra con inicio en enero de 2027: confírmalo.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-reclutamiento-spgg-practicante-web",
+      titulo: "Practicante de Desarrollo Web",
+      empresa: "Empresa de logística (vía Reclutamiento administrativo y de servicio)",
+      ciudad: "San Pedro Garza García, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial, medio tiempo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$7,500 MXN/mes",
+      requisitos: "Últimos semestres de Sistemas, Software o TI. Básico de JavaScript, Python o C#; HTML, CSS, SQL y Git. Sin experiencia.",
+      stack: ["JavaScript", "C#", "HTML", "CSS", "SQL", "Git"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/QMIDukWnojL9UYqCYhsHyDGC5Slp11JXWX6yta7OASTMBz4ajKexpA",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Desarrollo web con tu stack, últimos semestres y sin experiencia previa.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-collins-mexicali-innovacion-digital",
+      top: true,
+      titulo: "Practicante de Innovación Digital – Aeroestructuras (1er turno)",
+      empresa: "Collins Aerospace",
+      ciudad: "Mexicali, B.C.",
+      region: "Baja California",
+      modalidad: "Presencial",
+      inicio: "No especificado (publicada 15 dic 2026)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "ISC, Software o afín desde 5.º semestre. C#, Java o JavaScript; bases de datos; inglés intermedio.",
+      stack: ["C#", "Java", "JavaScript", "SQL Server", "Visual Studio"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/LY070nrEStRu2Mwu2kcald785T7U8oAv3pixA2xNBtHnHZUfeIY6oQ",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Desarrollo de aplicaciones con Visual Studio y SQL Server: muy cercano a tu stack.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-ge-aerospace-qro-data-ai-intern",
+      top: true,
+      titulo: "Data Science and AI Digital Technology Intern",
+      empresa: "GE Aerospace",
+      ciudad: "Querétaro, Qro.",
+      region: "Querétaro",
+      modalidad: "Por confirmar",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Computación o Software, 7.º a 9.º semestre. Python y SQL; nociones de AWS; inglés intermedio-avanzado.",
+      stack: ["Python", "SQL", "AWS"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/71BplBNlR7HQ0aUExf0VHYcZGDXxckwvO1B_5nJc3ddqfx_MScn70Q",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Acepta 9.º semestre. Ingeniería de datos y automatización con Python. Busca el ID R5041604 en el portal de GE.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-hella-tlaquepaque-radar-software-intern",
+      top: true,
+      titulo: "Software Engineering Intern – Automotive Radar Testing & Automation",
+      empresa: "FORVIA HELLA",
+      ciudad: "Tlaquepaque, Jal.",
+      region: "Guadalajara (Jalisco)",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de ingeniería. Python, Linux e inglés; pruebas automatizadas e integración continua.",
+      stack: ["Python", "Linux", "CI/CD", "QA"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/iJbpST5naOhp8yqgaOtbuutY6-Bek_LFjjo7RRJnQu-GruwNPgqbJg",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Buen proyecto de Python y pruebas automatizadas. Confirma requisitos en el portal de HELLA.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-hella-tlaquepaque-radar-lab-intern",
+      top: true,
+      titulo: "Engineering Intern – Automotive Radar Testing & Lab Automation",
+      empresa: "FORVIA HELLA",
+      ciudad: "Tlaquepaque, Jal.",
+      region: "Guadalajara (Jalisco)",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de ingeniería. Python, bases de datos e inglés.",
+      stack: ["Python", "Bases de datos", "Automatización"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/MNNQGkF1lqeU7Lvp_EC3x6NbwuqbaEOMbCuoRN32QkkplQgBk7V5fw",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Herramientas digitales para el laboratorio: inventario, monitoreo de bancos y acceso remoto.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-corning-reynosa-digital-automation-intern",
+      top: true,
+      titulo: "Digital Automation Intern",
+      empresa: "Corning",
+      ciudad: "Reynosa, Tamps.",
+      region: "Tamaulipas",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Últimos semestres de TI, Sistemas, Industrial o Mecatrónica. Básico de Power BI, SQL o Python; inglés intermedio-avanzado.",
+      stack: ["Power BI", "SQL", "Python"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/9VwIOLLbJP3rLLXIXY6xO66jEneNS--LkbMUfAYWicLlMAY4WxJVjQ",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Tableros, datos de planta y apps asistidas por IA.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-corning-reynosa-it-intern-mes",
+      top: true,
+      titulo: "IT Intern (proyectos MES)",
+      empresa: "Corning",
+      ciudad: "Reynosa, Tamps.",
+      region: "Tamaulipas",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de TI, Computación o afín. Office; suma saber SQL, Power BI, Python o pruebas de software.",
+      stack: ["SQL", "Power BI", "QA", "MES"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/EiIrOEx8hwQ0NSxhSUYiNjtqFauGJ4t1daPwHw6kyfwPGPvro0_Ujg",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Pruebas, documentación y análisis para sistemas de manufactura.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-clarios-spgg-intern-mes",
+      top: true,
+      titulo: "Intern – Manufacturing Execution System",
+      empresa: "Clarios",
+      ciudad: "San Pedro Garza García, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Por confirmar",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de TI o Sistemas; inglés. Análisis y modernización de una aplicación existente con herramientas de IA.",
+      stack: ["MES", "IA", "SQL"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/GVuOCLSEW1Ih8uNkfMTyYpcPLMdjc5-bTKmsb65VgbmuGyQfyhGCBw",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Modernizas una aplicación heredada con apoyo de Claude: cuenta como desarrollo.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-tanger-becario-brm-cdmx",
+      titulo: "Becario de Desarrollo y Soporte BRM",
+      empresa: "Tanger",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Tiempo completo (modalidad por confirmar)",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$10,000 – $15,000 MXN/mes",
+      requisitos: "Estudiante o recién egresado de Sistemas. Java o similar, SQL, Linux básico, API REST y Postman; deseable Git.",
+      stack: ["Java", "SQL", "Linux", "API", "Git"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/-OZq3vPiQQdfnd_slKUCThsAewFObRBzqrF2lsF78mnrnp9Za5ZBNQ",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "De las mejor pagadas: desarrollo, pruebas y soporte de facturación con un líder técnico.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-prs-queretaro-practicante-programacion-ia",
+      titulo: "Practicante – Auxiliar en Programación de IA",
+      empresa: "Programación Robótica y Sistemas CP",
+      ciudad: "Querétaro, Qro.",
+      region: "Querétaro",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$10,000 – $12,000 MXN/mes",
+      requisitos: "Últimos semestres o recién egresado de Sistemas o afín. Python, C# y C++ básicos; redes; deseable Git y SQL. Sin experiencia.",
+      stack: ["Python", "C#", "C++", "SQL", "Git", "Redes"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/YwFa25YJheCZQ5W5xBuKiKe6zsbli22DOe9Hh_OU31tViEOOef5xKw",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Bien pagada, usa C# y acepta proyectos escolares como experiencia.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-talento-ti-cdmx-practicante-calidad-datos",
+      titulo: "Practicante en Calidad de Datos",
+      empresa: "Talento en Tecnologías de la Información",
+      ciudad: "Bosques de las Lomas, CDMX",
+      region: "CDMX",
+      modalidad: "Remoto según la descripción; la ficha dice presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$11,800 – $12,000 MXN/mes",
+      requisitos: "Pasantes y recién egresados de Sistemas o Software. Java y POO, SQL, API e inglés B2+.",
+      stack: ["Java", "SQL", "API"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/rTiWp37p71d-C9YNSPc2AuAqWySvKrqnOsqZrdQ_CyConGO1L8AKPw",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Bien pagada, pero está dirigida a pasantes. Aclara la modalidad y si acepta residentes.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-promeritum-cuauhtemoc-datos-ia",
+      titulo: "Becario de Análisis de Datos e Inteligencia Artificial",
+      empresa: "Pro Meritum",
+      ciudad: "Cuauhtémoc, CDMX",
+      region: "CDMX",
+      modalidad: "Híbrido, 25 horas semanales con horario flexible",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "6 meses",
+      pago: "$10,000 MXN/mes",
+      requisitos: "7.º a 9.º semestre de ISC, IA, Ciencia de Datos o afín. Inglés avanzado, Excel intermedio y herramientas de IA; deseable SQL o Python.",
+      stack: ["IA", "SQL", "Python", "Excel"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/_LZzsveIPDHPhkvGBoh4GWpVLf5boIQNrJgTEca6ec4GIGEiXcZr7w",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Acepta 9.º semestre, dura 6 meses y es híbrida. Exige inglés avanzado.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-promeritum-lomas-ciencia-datos",
+      titulo: "Becario de Ciencia de Datos (banca)",
+      empresa: "Pro Meritum",
+      ciudad: "Lomas de Chapultepec, CDMX",
+      region: "CDMX",
+      modalidad: "Presencial, medio tiempo",
+      inicio: "Disponibilidad a partir de enero",
+      duracion: "No especificada",
+      pago: "$9,000 MXN/mes",
+      requisitos: "Estudiante de Ciencia de Datos, ingenierías o afín. Python intermedio, Excel e inglés intermedios.",
+      stack: ["Python", "IA", "Excel"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/ctj4vbeXsZHKaDDDNgu9Fta32glFslFB9zixgFdA_SXhAIqqapC1RA",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Empieza en enero. Transformación digital y agentes de IA en un banco.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-promeritum-bosch-colon-digitalizacion-rh",
+      top: true,
+      titulo: "Becario de Digitalización de RH en Bosch",
+      empresa: "Bosch (vía Pro Meritum)",
+      ciudad: "Colón, Qro.",
+      region: "Querétaro",
+      modalidad: "Presencial, 8:00–15:00",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "6 meses",
+      pago: "$8,000 MXN/mes",
+      requisitos: "ISC, Software o afín. Programación y bases de datos (SQL, MySQL o PostgreSQL) intermedias; deseable Power BI y Power Automate.",
+      stack: ["SQL", "Power BI", "Power Automate", "SharePoint"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/ypZ5Gk9tGKHksCW3fzbLF5nE35wCLwF40pKAOoNT9gEV4EnJsCxWbg",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Desarrollas plataformas, apps y tableros. Dura 6 meses y libera prácticas.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-viva-mty-practicante-gestion-datos",
+      top: true,
+      titulo: "Practicante Aeronáutica y Gestión de Datos",
+      empresa: "Viva Aerobus",
+      ciudad: "Aeropuerto de Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Híbrido (3 días en casa), 9:00–16:00",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$10,000 MXN/mes",
+      requisitos: "Desde 5.º semestre de Software o Aeronáutica. Inglés avanzado; Python, JavaScript y Java intermedios; Power BI.",
+      stack: ["Python", "JavaScript", "Java", "Power BI"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/eK0hc-z0of7A22F9j66i1y0WuSEXr10ZQsvxl9YEbqB5CC_DZW9M6w",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Buena paga e híbrida, pero buena parte es control documental.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-solstice-azcapotzalco-practicante-qa",
+      titulo: "Practicante / Becario de Ingeniería, Sistemas, Datos o Robótica",
+      empresa: "Solstice Advanced Materials",
+      ciudad: "Azcapotzalco, CDMX",
+      region: "CDMX",
+      modalidad: "Presencial, 6 horas por la mañana",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$8,000 MXN/mes",
+      requisitos: "6.º a 10.º semestre de Sistemas o afín, con término en diciembre de 2027. Dominio de Python e inglés avanzado.",
+      stack: ["Python", "QA", "IA"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/5D6qw7Q8JDP5Cs9i9Txr-KIoVbfs2RZ41xFn4saW0al09ePajT37sA",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Pruebas automatizadas. Pide terminar materias en diciembre de 2027: acláralo.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-celekta-spgg-practicante-sistemas",
+      titulo: "Practicante de Sistemas",
+      empresa: "CELEKTA",
+      ciudad: "San Pedro Garza García, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial, 7:00–14:00",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$8,000 – $8,500 MXN/mes",
+      requisitos: "ISC o Software a un año o más de terminar (graduación desde diciembre de 2027). SQL y Power BI.",
+      stack: ["SQL", "Power BI", "Automatización"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/YoXE6EaEYIJ8AIxZqV-bqcI_8C9DHMl4NZDfTFAxFegHySpclIfrAw",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Actividades interesantes, pero exige graduarte en diciembre de 2027 o después.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-microplus-mty-practicante-ciberseguridad",
+      titulo: "Practicante de Ciberseguridad (SOC / SIEM)",
+      empresa: "Microplus Cómputo y Servicios",
+      ciudad: "Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de Sistemas, TI o Ciberseguridad. Lectura técnica en inglés; valoran proyectos escolares.",
+      stack: ["Ciberseguridad", "SIEM"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/pAqDZW0s5B_peTVcBxBZ8u1zevNYWBzEJmfjptD5shEhVEeV6-z3dQ",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Proyecto propio desde el inicio (MITRE ATT&CK) con guía del SOC Manager.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-opmobility-mty-practicante-infraestructura-ti",
+      top: true,
+      titulo: "Practicante de Operaciones de Infraestructura de TI",
+      empresa: "OPmobility",
+      ciudad: "Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial, tiempo completo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$10,000 MXN/mes",
+      requisitos: "Estudiante de Computación o TI. Redes básicas (firewalls, switches, routers) y Office.",
+      stack: ["Soporte", "Redes"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/INlhBLw36ri16RSY-TeWZG159SuJAWImFD4BgbiB85J98D0vfV4JAg",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Bien pagada para ser soporte e infraestructura.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-siemens-qro-excellence-data-ai",
+      top: true,
+      titulo: "Excellence Data & AI (Practicante)",
+      empresa: "Siemens",
+      ciudad: "Querétaro, Qro.",
+      region: "Querétaro",
+      modalidad: "Por confirmar",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Últimos semestres de Datos, IA, Industrial o afín. Inglés avanzado y experiencia creando dashboards.",
+      stack: ["Dashboards", "IA", "Datos"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/swC8hLcs7myL-xdI9IXexzQNXpN5u41wfk3u0VZaijIWlAfGlpQPVw",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Empresa grande y área de datos. ISC entra como carrera afín.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-qualcomm-tijuana-support-engineering-intern",
+      top: true,
+      titulo: "Support Engineering Intern",
+      empresa: "Qualcomm",
+      ciudad: "Tijuana, B.C.",
+      region: "Baja California",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Ingeniería eléctrica o afín, con graduación desde diciembre de 2026. Deseable Python y C.",
+      stack: ["Python", "C", "Datos"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/6sEqFzeTsDxoJQ1FKPzDbDIVtIEnmlbdpxZt4lmy1lRH1O1gZ1iMYw",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Automatización de laboratorios con software y datos; tu fecha de graduación entra.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-arkham-forward-deployed-engineer-intern",
+      titulo: "Forward Deployed Engineer Intern",
+      empresa: "Arkham Technologies",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Híbrido",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante o recién egresado de Computación, Datos o afín. SQL y Python; sin experiencia profesional.",
+      stack: ["Python", "SQL", "IA"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/7zJI3yZoRqryv4nmVZplI-8Vlv0Lb3p4HkWZPfGaWiSKoaxLYZB4vg",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Ciencia de datos e IA generativa en proyectos con clientes.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-rodall-veracruz-practicante-desarrollador",
+      titulo: "Practicante Desarrollador de Software (agentes de IA)",
+      empresa: "Agencia Aduanal Rodall Oseguera",
+      ciudad: "Veracruz, Ver.",
+      region: "Otra",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "ISC o afín con conocimientos de programación. Front-end y back-end, PostgreSQL, Python y Power Automate.",
+      stack: ["Python", "PostgreSQL", "IA", "RPA"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/_zA4qOcNxVeb7i_vWZ6Shq-6Id8rqdEk79wgi8s_PqhP-qe3SADIWw",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Proyecto completo, útil como tema de residencia. Pregunta el pago; también buscan practicante de Ciencia de Datos.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-gak-veracruz-becario-tester",
+      titulo: "Becario en Sistemas (Tester)",
+      empresa: "GAK",
+      ciudad: "Veracruz y Puebla",
+      region: "Otra",
+      modalidad: "Medio tiempo, horario flexible",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$1,000 – $3,000 MXN/mes",
+      requisitos: "Estudiante de Sistemas, Software o TI. Ciclo de vida del software, SQL básico y seguro facultativo.",
+      stack: ["QA", "SQL", "Agile"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/KEB2GOhfdKNzlszwssCTXOXF2HMVfY7CvI95qKd4sNrnVmiZ_zZv9g",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "QA de aplicaciones web y móviles. El pago es bajo.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-conceptomovil-becario-bi",
+      titulo: "Becario de Planeación Financiera · BI",
+      empresa: "Concepto Móvil",
+      ciudad: "Anzures, CDMX",
+      region: "CDMX",
+      modalidad: "Medio tiempo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$5,000 – $8,200 MXN/mes",
+      requisitos: "Estudiante o recién egresado. SQL, automatización y scripts asistidos por IA; datos de varios ERP.",
+      stack: ["SQL", "Automatización", "IA", "ERP"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/TIpdE7CUFR_8Osx9VF75LbRuUOVF_k2uztQ42Ew6uVS5Jc3uA9WaRw",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Área de finanzas, pero el trabajo es extraer datos y automatizar.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-cenam-queretaro-residencias-isc",
+      titulo: "Residencias Profesionales para estudiantes de ISC",
+      empresa: "Centro Nacional de Metrología (CENAM)",
+      ciudad: "Los Cués, Qro.",
+      region: "Querétaro",
+      modalidad: "Híbrido",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "4 a 6 meses",
+      pago: "Sin pago (solo transporte)",
+      requisitos: "Estudiante de ISC o afín. Promedio mínimo de 8.0, kardex y seguro médico vigente.",
+      stack: ["Por definir según el proyecto"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/E1rMp6R9wRg0cFRj_4rPxcsB31OKI6Ad0e5LULixUziQFlcN3-DCUA",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Pide exactamente residentes de ISC por 4 a 6 meses, con proyecto supervisado. No da apoyo económico.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "ct-evenplan-polanco-data-dashboards",
+      titulo: "Becario Data y Dashboards",
+      empresa: "Servicios Integrales Evenplan",
+      ciudad: "Polanco, CDMX",
+      region: "CDMX",
+      modalidad: "Presencial, 8:00–14:00",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$8,000 MXN/mes",
+      requisitos: "Último semestre de Computación, Actuaría o afín. Excel avanzado; SQL y Python básicos; inglés B2.",
+      stack: ["SQL", "Python", "Excel", "Dashboards"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-data-y-dashboards-estudiantes-actuaria-matematicas-economia-computacion-en-miguel-hidalgo-C4369D4F29C6E7AE61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Pide último semestre, como tú, y libera prácticas. Revisa el nivel de inglés.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "ct-mobo-becario-bi",
+      titulo: "Becario de BI",
+      empresa: "MOBO",
+      ciudad: "Miguel Hidalgo, CDMX",
+      region: "CDMX",
+      modalidad: "8:30–12:30, medio tiempo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$5,000 MXN/mes",
+      requisitos: "Desde 6.º semestre de Administración, Industrial o afín. Excel intermedio, bases de datos y seguro facultativo.",
+      stack: ["Excel", "Power BI", "SQL"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-bi-en-miguel-hidalgo-30B2FD4A437F8E2F61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Reportes para Compras; no menciona Sistemas entre las carreras.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "occ-salinas-trainee-analisis-datos-21505660",
+      top: true,
+      titulo: "Trainee Administrativo y de Análisis de Datos",
+      empresa: "Grupo Salinas",
+      ciudad: "Tlalpan, CDMX",
+      region: "CDMX",
+      modalidad: "Presencial, 9:00–17:00",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$8,500 MXN/mes",
+      requisitos: "Recién egresados de Industrial, Administración o afín. Excel, Power BI, SQL y Python.",
+      stack: ["Power BI", "SQL", "Python", "Excel"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21505660/",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Busca recién egresados: pregunta si acepta residentes.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "occ-truper-becario-estudiantes-21505435",
+      top: true,
+      titulo: "Becario (Estudiantes)",
+      empresa: "Truper",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Presencial, medio tiempo por la mañana",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "Beca mensual (monto no publicado)",
+      requisitos: "Desde 7.º semestre de Computación, Ciencia de Datos o ingenierías. Excel medio.",
+      stack: ["Excel"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21505435/",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Acepta Computación, pero las actividades son seguimiento de proyectos.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "occ-american-industries-chihuahua-sistemas-21399442",
+      titulo: "Practicante de Sistemas",
+      empresa: "Grupo American Industries",
+      ciudad: "Chihuahua, Chih.",
+      region: "Chihuahua",
+      modalidad: "Presencial, medio tiempo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Últimos semestres de ISC, TI o Software. Hardware, redes básicas e inglés A2.",
+      stack: ["Soporte", "Redes"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21399442/",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Acepta tu carrera y semestre, pero es soporte técnico.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "autoliv-ags-launch-intern-data-ai",
+      top: true,
+      titulo: "Launch Intern (Data and AI)",
+      empresa: "Autoliv",
+      ciudad: "Aguascalientes, Ags.",
+      region: "Aguascalientes",
+      modalidad: "Por confirmar",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante avanzado de Ingeniería Informática o afín. Python (pandas, scikit-learn, numpy), SQL, bases de machine learning y Power BI. Inglés conversacional B2. Deseable: Git y proyectos propios de IA.",
+      stack: ["Python", "SQL", "Machine Learning", "Power BI", "Git"],
+      fuente: "Autoliv Careers (oficial, 7889710)",
+      url: "https://careermexico.autoliv.com/jobs/7889710-launch-intern-data-and-ai",
+      verificacion: "oficial",
+      encaje: "alto",
+      nota: "La mejor de Aguascalientes para datos e IA. Ofrecen compensación, pero no dicen cuánto: pregunta el monto y si aceptan residencia.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-mexq-ags-practicante-sistemas",
+      titulo: "Practicante de Sistemas",
+      empresa: "MexQ Calidad del Norte",
+      ciudad: "Aguascalientes, Ags.",
+      region: "Aguascalientes",
+      modalidad: "Presencial, medio tiempo, lun–vie 12:00–18:00",
+      inicio: "No especificado",
+      duracion: "No especificada",
+      pago: "$5,000 MXN/mes",
+      requisitos: "Estudiante de Sistemas (infraestructura). Office y nociones de sistemas.",
+      stack: ["Soporte técnico", "Redes", "Office"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/JR8bI4jF7HFgNbTimWmJrmFTyK4hkfU7VuV6IEx5BjvSYy6UsfWu6w",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es soporte y mantenimiento, no desarrollo. Liberan prácticas profesionales.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-bosch-ags-automatizacion-logistica",
+      top: true,
+      titulo: "Practicante de Automatización de Procesos de Logística en Bosch",
+      empresa: "Bosch (vía Pro Meritum)",
+      ciudad: "Aguascalientes, Ags.",
+      region: "Aguascalientes",
+      modalidad: "Presencial, 8:00–14:00",
+      inicio: "No especificado",
+      duracion: "11 meses",
+      pago: "$8,000 MXN/mes",
+      requisitos: "Estudiante de 5.º a 8.º semestre de Logística, Industrial, Gestión Empresarial o Administración, con término de materias en diciembre de 2027. Excel e inglés intermedios. Deseable: Power BI, Power Automate y SAP.",
+      stack: ["Power BI", "Power Automate", "Excel", "SAP"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/RuZDu-G19TXMpHeqksxoyj3HtQHuS8tHZoS6jcIo8a87D71z2x7irg",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "No mencionan Sistemas entre las carreras y dura 11 meses, más que tu residencia. Pregunta antes de postular.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-donaldson-ags-intern-feb-2027",
+      top: true,
+      titulo: "Intern (programa que inicia en febrero de 2027)",
+      empresa: "Donaldson",
+      ciudad: "Aguascalientes, Ags.",
+      region: "Aguascalientes",
+      modalidad: "Por confirmar",
+      inicio: "Febrero 2027",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de licenciatura o ingeniería. Inglés fluido y Office (Excel, Word, PowerPoint).",
+      stack: ["Office"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/Qd5Jrjp3JzE43jBfEikjm5m_eYTptnFBW2Cs3TV-ruq4f5PTAAYDwQ",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Programa general, sin área definida: pregunta si hay lugar en TI. Solo reciben solicitudes en su página oficial de empleo.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "occ-world-emblem-ags-junior-software-developer",
+      titulo: "Junior Software Developer",
+      empresa: "World Emblem of Mexico",
+      ciudad: "Jesús María, Ags.",
+      region: "Aguascalientes",
+      modalidad: "Presencial, tiempo completo",
+      inicio: "Inmediato (publicada el 22 dic 2026)",
+      duracion: "Permanente",
+      pago: "$35,000 – $40,000 MXN/mes",
+      requisitos: "De 0 a 2 años de experiencia, o carrera o bootcamp con proyectos reales. C# (o Java), POO, SQL básico, JavaScript o TypeScript, HTML, APIs REST. Inglés hablado y escrito. Deseable: .NET 6+, Angular o Vue, Azure DevOps.",
+      stack: ["C#/.NET", "SQL", "JavaScript", "TypeScript", "REST", "Azure"],
+      fuente: "OCC Mundial",
+      url: "https://www.occ.com.mx/empleo/oferta/21505475/",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es empleo, no práctica, y la ficha pide titulado. Aun así coincide mucho con tu stack: pregunta si te aceptan en residencia o al egresar.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-johnson-electric-calera-automatizacion-rh",
+      top: true,
+      titulo: "Practicante en Automatización de Procesos para Recursos Humanos",
+      empresa: "Johnson Electric",
+      ciudad: "Calera, Zac.",
+      region: "Zacatecas",
+      modalidad: "Presencial, tiempo completo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante activo de Ingeniería en Sistemas, TI o Informática. Básico o intermedio en macros y scripts (Google Apps Script, VBA), Power BI, Power Apps, Power Automate y bases de datos (Excel, Sheets, Access).",
+      stack: ["Apps Script", "VBA", "Power BI", "Power Automate", "Power Apps", "Bases de datos"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/olmrn_2FCPvAtRGrqVoys9iNl9X1BQa65q1XYq2r1Q6TPfMY-3zJEQ",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Pide justo tu carrera. Se parece mucho a la otra práctica de Johnson Electric (Power BI y dashboards): puede ser la misma plaza. Pregunta si hay pago.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-johnson-electric-calera-sistemas-mecatronicos",
+      top: true,
+      titulo: "Practicante de Sistemas Mecatrónicos (Python y C#)",
+      empresa: "Johnson Electric",
+      ciudad: "Calera, Zac.",
+      region: "Zacatecas",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de Mecatrónica, Automatización, Electrónica, Sistemas Computacionales o afín, disponible para prácticas o residencia. Python y C#, PLC en Ladder (básico), Linux, Arduino y Raspberry Pi, electrónica básica y modelado 3D.",
+      stack: ["Python", "C#/.NET", "Linux", "PLC", "Arduino", "Raspberry Pi"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/9Uzw0KP4Dox_qCGZG5Mb_MKNohiT2rQe7gW8oYFTnNEFHIqiJrrtHg",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Aceptan residencia y Sistemas Computacionales. Hay programación de verdad, pero también electrónica y PLC.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-partner-consulting-torreon-fullstack",
+      titulo: "Desarrollador Full Stack (C# y React)",
+      empresa: "Partner Consulting",
+      ciudad: "Torreón, Coah.",
+      region: "Torreón (Coahuila)",
+      modalidad: "Presencial, tiempo completo",
+      inicio: "No especificado",
+      duracion: "Empleo",
+      pago: "$25,000 MXN/mes",
+      requisitos: "C#, ASP.NET Core, Entity Framework Core, SQL Server y T-SQL, React o Angular/Blazor, JavaScript o TypeScript, APIs REST, JWT, Git. No indican años de experiencia.",
+      stack: ["C#/.NET", "SQL Server", "React", "JavaScript", "TypeScript", "REST", "Git"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/eq4M4VOhEC5Lw_AEYqdwUxgOcMu6wSP61kNMdLtTFYDfvflw9a2Nww",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es empleo, no práctica. Coincide con tu stack: escríbeles para preguntar si reciben residentes.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-nartex-torreon-auxiliar-sistemas",
+      titulo: "Auxiliar de Sistemas",
+      empresa: "Nartex Laboratorios Homeopáticos",
+      ciudad: "Torreón, Coah.",
+      region: "Torreón (Coahuila)",
+      modalidad: "Presencial, tiempo completo",
+      inicio: "No especificado",
+      duracion: "Empleo",
+      pago: "$11,500 – $12,000 MXN/mes",
+      requisitos: "Ingeniería en Sistemas, TI o Mecatrónica, de preferencia recién egresado. Hardware, redes LAN y WiFi básicas, Microsoft 365 y respaldos.",
+      stack: ["Soporte técnico", "Redes", "Microsoft 365"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/Q9CXfWI4bJAxWbkdK7rP-cWeAJucRHbG5BMvez181XrSRfPSmELaOA",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Es empleo de entrada en soporte, no práctica: pregunta si te lo registran como residencia.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-myvasupport-junior-developer-latam-remoto",
+      titulo: "Junior Software Developer (Remote – LATAM only)",
+      empresa: "My VA Support",
+      ciudad: "Remoto (LATAM)",
+      region: "Remoto",
+      modalidad: "Remoto (100 %), tiempo completo, lun–vie 8:00–17:00 hora de Florida",
+      inicio: "No especificado",
+      duracion: "Contrato por servicios",
+      pago: "USD 1,200 – 1,400 al mes",
+      requisitos: "Carrera en computación o formación equivalente. Proyectos o prácticas con Java/Spring Boot y React, PostgreSQL, APIs REST, Git y pruebas. Inglés profesional. No exigen mucha experiencia: aceptan proyectos de la universidad.",
+      stack: ["Java", "Spring Boot", "React", "TypeScript", "PostgreSQL", "Git"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/-QLYENiiXtvikyv1Bb1Ejoxs9Xt3wpaszjn8p7bMoNwaLUJTO3kazQ",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es trabajo por contrato, no práctica. Necesitas computadora propia e instalan software de monitoreo. Pregunta si pueden firmar tu residencia.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-sequoia-desarrollador-jr-remoto",
+      titulo: "Desarrollador Jr. (Java, remoto)",
+      empresa: "Sequoia Connect (para un cliente)",
+      ciudad: "Remoto (México)",
+      region: "Remoto",
+      modalidad: "Remoto (100 %), tiempo completo",
+      inicio: "No especificado",
+      duracion: "Empleo",
+      pago: "No publicado",
+      requisitos: "Sistemas, Telemática, Informática o afín. De 0 a 2 años de experiencia. Java, POO, HTML, CSS, JavaScript, APIs REST, SQL, Git y Linux. Inglés avanzado. Deseable: Spring Boot y Angular.",
+      stack: ["Java", "JavaScript", "SQL", "REST", "Git", "Linux"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/EvPxCam379W_Gk2BSmqYa9iS-_XMPupxwVMjoP8MdMM_4DaMP0Atkw",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es empleo de entrada, no práctica. También puedes buscarla en la página de vacantes de Sequoia.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "oakode-robotics-software-intern-remoto",
+      titulo: "Robotics and Software Engineering Intern (remote)",
+      empresa: "Oakode",
+      ciudad: "Remoto (cualquier país; empresa en Dubái)",
+      region: "Remoto",
+      modalidad: "Remoto (100 %)",
+      inicio: "No especificado",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de Robótica, Computación o afín, de cualquier país. Python o C++ y nociones de robótica (ROS, Arduino o Raspberry Pi). En inglés.",
+      stack: ["Python", "C++", "ROS", "Arduino"],
+      fuente: "Himalayas (agregador)",
+      url: "https://himalayas.app/companies/oakode/jobs/robotics-and-software-engineering-intern-remote-position-fortune-100-brand",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "No dicen si pagan ni nombran al cliente. Investiga a la empresa y confirma pago y constancia antes de dar tus datos.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-teamventi-sales-operations-intern-remoto",
+      titulo: "Becario para ventas TI (Sales Operations Intern, bilingüe)",
+      empresa: "Team Venti",
+      ciudad: "Remoto (México)",
+      region: "Remoto",
+      modalidad: "Remoto (100 %), tiempo completo, lun–vie 8:00–17:00",
+      inicio: "No especificado",
+      duracion: "6 meses",
+      pago: "$8,000 MXN/mes",
+      requisitos: "Egresados o estudiantes que terminen en los próximos 12 meses. Inglés hablado y escrito, CRM básico (Zoho, HubSpot) y nociones de PC y redes.",
+      stack: ["Microsoft 365", "CRM"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/wkMdDmSLaM6Lsj4yYVLrxOaVYsKFjDMOxPOqXR_WrOh1B2Hps3YTIA",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Es remota, pagada y dura 6 meses, pero el trabajo es de ventas. El 24 dic no aparecía en la página de empleos de la empresa: confirma que siga abierta.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "sh-mbq-practicante-ciberseguridad-remoto",
+      titulo: "Practicante de Ciberseguridad / Seguridad de la Información",
+      empresa: "MBQ Group Business & Quality Solutions",
+      ciudad: "Remoto (México)",
+      region: "Remoto",
+      modalidad: "Remoto (100 %), medio tiempo, horario flexible",
+      inicio: "No especificado",
+      duracion: "No especificada",
+      pago: "Sin pago",
+      requisitos: "Estudiante de Sistemas, TI, Ciberseguridad o Redes que necesite prácticas, estadías o servicio social. Bases de seguridad y redes. Deseable: Kali Linux e ISO 27001.",
+      stack: ["Ciberseguridad", "Redes", "Linux"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/syVzbDMX_gkw-c-tpszGUVdV1qg9btb2u9h7sbqHUU7BbXhRiyxmRA",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "No pagan. A cambio es remota, con horario flexible, y liberan prácticas; te forman en ISO 27001.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "occ-ilumina-analista-sistemas-jr-remoto",
+      titulo: "Analista de Sistemas Jr",
+      empresa: "Servicios Ilumina Tecnología e Innovación",
+      ciudad: "Ciudad de México (desde casa)",
+      region: "Remoto",
+      modalidad: "Remoto (desde casa), tiempo completo",
+      inicio: "No especificado",
+      duracion: "Empleo",
+      pago: "$10,000 – $12,000 MXN/mes",
+      requisitos: "Estudios técnicos como mínimo. MySQL, administración de redes y soporte. Deseable: comercio exterior y ERP.",
+      stack: ["MySQL", "Redes", "Soporte técnico", "Automatización"],
+      fuente: "OCC Mundial",
+      url: "https://www.occ.com.mx/empleo/oferta/21483414/",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Es empleo, no práctica. La ficha dice «desde casa», pero incluye soporte a equipos y red: confirma que sea 100 % remota.",
+      encontrada: "2026-12-24"
+    },
+    {
+      id: "occ-alen-practicante-inteligencia-comercial", top: true,
+      titulo: "Practicante de Inteligencia Comercial (Power BI y datos)",
+      empresa: "Grupo AlEn",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Híbrido, medio tiempo (6 horas diarias, lunes a viernes)",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Graduación en junio de 2027 o después; inglés intermedio. Excel y Power BI básico-intermedio; bases de Python, SQL, RPA o Machine Learning. Piden carreras de Ciencia de Datos, Analítica, Estadística o Matemáticas. Deseable: nube (GCP) o IA.",
+      stack: ["Power BI", "SQL", "Python", "Excel", "RPA"],
+      fuente: "OCC Mundial",
+      url: "https://www.occ.com.mx/empleo/oferta/21447325/",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Pasarás reportes manuales a Power BI y harás pruebas UAT. No nombran Sistemas entre las carreras: destaca tu SQL y pregunta. Publicada hace cerca de un mes.",
+      encontrada: "2026-12-25"
+    },
+    {
+      id: "occ-levbeth-mty-practicante-ti",
+      titulo: "Practicante de Tecnologías de la Información (TI)",
+      empresa: "Levbeth Medical",
+      ciudad: "Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Híbrido, medio tiempo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$6,000 – $7,000 MXN/mes",
+      requisitos: "Estudiante de los últimos semestres de TI, Industrial y de Sistemas o afín. Excel intermedio. Deseable: Power BI básico y bases de Python o C++.",
+      stack: ["Excel", "Power BI", "Python", "Documentación"],
+      fuente: "OCC Mundial",
+      url: "https://www.occ.com.mx/empleo/oferta/21502738/",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es para últimos semestres y dan laptop. Más documentación, procesos e ISO 9001 que desarrollo.",
+      encontrada: "2026-12-25"
+    },
+    {
+      id: "occ-nubecom-cdmx-becario-telecomunicaciones",
+      titulo: "Becario de Telecomunicaciones",
+      empresa: "Nubecom (Técnicos de la Nube)",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Presencial, medio tiempo, horario flexible",
+      inicio: "No especificado",
+      duracion: "No especificada",
+      pago: "$4,000 MXN/mes",
+      requisitos: "Estudiante o recién egresado de telecomunicaciones o afín; TI es un plus. No piden experiencia.",
+      stack: ["Redes", "Soporte técnico", "Documentación"],
+      fuente: "OCC Mundial",
+      url: "https://www.occ.com.mx/empleo/oferta/21489317/",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Soporte y redes, con posibilidad de planta. El pago es bajo.",
+      encontrada: "2026-12-25"
     }
   ]
 };

@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-26",
+  lastUpdated: "2026-12-27",
   searchLog: [
     {
       date: "2026-11-21",
@@ -121,6 +121,10 @@ window.VACANTES = {
     {
       date: "2026-12-26",
       summary: "Búsqueda de las 16:00 (corrió a las 22:38): 8 nuevas (0 con monto), 0 cerradas y 1 reabierta. Destacan Honeywell Automation Engineering en Ciudad Juárez (C# y Python), Michelin León Early Dreamers (inicia el 15 de febrero, con beca y área de Sistemas) y ArcelorMittal Monterrey (enero–junio 2027, con apoyo económico). También Moët Hennessy BI, GM datos de mercado y otras tres de Honeywell; todas salieron de iAgora. En OCC (65 búsquedas) no hubo nuevas que cumplieran; el Becario Tester de Aplicaciones Móviles (Polanco, $8,000) sigue publicado ahí y se reabrió. Amazon, Bosch, Continental y Toshiba sin plazas nuevas de TI. Sin revisar: Computrabajo (el navegador pidió un permiso) y, por eso, la vigencia de Grissmatte, que venció el 25 dic. Logika, que venció el 24 dic, sigue visible en Freehire."
+    },
+    {
+      date: "2026-12-27",
+      summary: "Búsqueda de las 9:00 (corrió a las 11:06): 4 nuevas (1 con monto), ninguna de encaje alto: Qualcomm SoC Engineering en Tijuana, NEORIS QA Mobile Jr en CDMX (acepta pasantes, pide un lenguaje como C#), Banca Mifel Trainee con pruebas funcionales en Polanco y Probecarios datos en Lomas ($7,000, 12 meses). 4 cerradas, todas de OCC: Grupo Salinas Evaluación de Tecnología, Qualtia Análisis de Datos, Probecarios Automatización y Control (Miguel Hidalgo) y Xignux Data Management. Computrabajo volvió a abrir: sus 73 vacantes siguen publicadas, incluidas Grissmatte e Hircasa. Amazon, GM, Bosch, Continental, AUMOVIO, HP, Intel, Capital One y Toshiba sin plazas nuevas de TI. Sin revisar: Thomson Reuters (límite de consultas)."
     }
   ],
   items: [
@@ -3722,9 +3726,9 @@ window.VACANTES = {
       stack: ["Evaluación de tecnología", "Excel", "Dashboards"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21387798/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "De las mejor pagadas para estudiantes. Es de análisis tecnológico, no de desarrollo.",
+      nota: "27 dic 2026: la oferta ya no está publicada en OCC. De las mejor pagadas para estudiantes. Es de análisis tecnológico, no de desarrollo.",
       encontrada: "2026-12-11"
     },
     {
@@ -5165,9 +5169,9 @@ window.VACANTES = {
       stack: ["Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21388703/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sueldo no publicado.",
+      nota: "27 dic 2026: la oferta ya no está publicada en OCC. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5184,9 +5188,9 @@ window.VACANTES = {
       stack: ["Excel"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21389407/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Publicada por Probecarios para una empresa cliente.",
+      nota: "27 dic 2026: la oferta ya no está publicada en OCC. Publicada por Probecarios para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -6848,9 +6852,9 @@ window.VACANTES = {
       stack: ["Dashboards","IA","Datos"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21387906/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Dashboards, agentes de IA y chatbots para compras. Piden un año: pregunta si aceptan 6 meses.",
+      nota: "27 dic 2026: la oferta ya no está publicada en OCC. Dashboards, agentes de IA y chatbots para compras. Piden un año: pregunta si aceptan 6 meses.",
       encontrada: "2026-12-24"
     },
     {
@@ -8553,6 +8557,84 @@ window.VACANTES = {
       encaje: "bajo",
       nota: "OJO: exige graduarte en diciembre de 2027 o después. Enfoque de marketing con análisis de datos. Publicada el 23 dic 2026.",
       encontrada: "2026-12-26"
+    },
+    {
+      id: "qualcomm-tijuana-soc-engineering-intern-fy27",
+      top: true,
+      titulo: "FY27 Intern – SoC Engineering Internship",
+      empresa: "Qualcomm",
+      ciudad: "Tijuana, B.C.",
+      region: "Baja California",
+      modalidad: "No especificada",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante inscrito en Computación, Ing. en Computación, Eléctrica o afín. Programación (C, C++, Python o Verilog), lógica digital y arquitectura de computadoras. Deseable IA y aprendizaje automático.",
+      stack: ["Python", "C++", "C", "IA"],
+      fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
+      url: "https://www.iagora.com/work/en/offer/internship-mexico-it/6699378",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Enfoque de chips (diseño y validación), con equipos de IA y de productividad de ingeniería donde encaja mejor Sistemas: menciónalos al postular. Publicada el 16 dic 2026.",
+      encontrada: "2026-12-27"
+    },
+    {
+      id: "occ-neoris-cdmx-qa-tester-mobile-jr",
+      top: true,
+      titulo: "QA Tester Mobile Jr (0 a 1 año de experiencia)",
+      empresa: "NEORIS (CEMTEC)",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Híbrido, tiempo completo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "Contrato permanente",
+      pago: "No publicado",
+      requisitos: "Pasante de Sistemas, Informática o afín. Bases sólidas en un lenguaje (Java, Python, JavaScript o C#), ciclo de vida del software, bases de datos y pruebas básicas. Valen proyectos escolares o prácticas.",
+      stack: ["QA", "C#", "JavaScript", "Java", "Bases de datos"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21504337/",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es empleo de planta, no prácticas: pregunta si aceptan a alguien de 9° semestre y si te firman la residencia. La misma oferta incluye un nivel Mid de 2 a 4 años; postula al Junior.",
+      encontrada: "2026-12-27"
+    },
+    {
+      id: "occ-mifel-cdmx-trainee-producto-tarjetas",
+      titulo: "Trainee Producto Tarjetas de Crédito (pruebas funcionales)",
+      empresa: "Banca Mifel",
+      ciudad: "Polanco, Miguel Hidalgo, CDMX",
+      region: "CDMX",
+      modalidad: "Presencial, medio tiempo (L-V 8:30 a 14:30)",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "Temporal (duración no especificada)",
+      pago: "No publicado",
+      requisitos: "Estudiante de últimos semestres o recién egresado de Sistemas, Administración, Economía o afín. Excel intermedio e inglés básico. Sin experiencia.",
+      stack: ["Pruebas funcionales", "Excel", "Documentación"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21421472/",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Pruebas funcionales, requerimientos y reportes junto a Tecnología; no es programación. Dice «sueldo competitivo» sin monto. Publicada hace cerca de un mes: postula pronto.",
+      encontrada: "2026-12-27"
+    },
+    {
+      id: "ct-mh-probecarios-actuaria-ciencia-datos-lomas",
+      titulo: "Becario de Actuaría / Ciencia de Datos (Customer Success)",
+      empresa: "Probecarios (consultora de opinión de clientes automotrices)",
+      ciudad: "Lomas de Chapultepec, Miguel Hidalgo, CDMX",
+      region: "CDMX",
+      modalidad: "Medio tiempo (L-V 8:30 a 12:30)",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "12 meses",
+      pago: "$7,000 MXN/mes",
+      requisitos: "Desde 7° semestre de Sistemas, TI, Ciencia de Datos, Actuaría o Industrial. Excel avanzado, estadística e inglés intermedio.",
+      stack: ["Excel", "Estadística", "Análisis de datos"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-actuaria-ciencia-de-datos-lomas-chapultepec-en-miguel-hidalgo-40847A1D0522464261373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "OJO: el programa dura 12 meses y son 20 h/semana; confirma que cubra las horas de tu residencia. Análisis en Excel y presentaciones, sin programación.",
+      encontrada: "2026-12-27"
     }
   ]
 };

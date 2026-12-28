@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-27",
+  lastUpdated: "2026-12-28",
   searchLog: [
     {
       date: "2026-11-21",
@@ -129,6 +129,10 @@ window.VACANTES = {
     {
       date: "2026-12-27",
       summary: "Búsqueda de las 16:00 (corrió a las 21:20): 2 nuevas (0 con monto), ambas de iAgora y ninguna de encaje alto: ABB Finance & Data Analytics en Apodaca (pide graduarse desde dic 2027) y el Programa de Becarios Nissan School en CDMX, Toluca, Aguascalientes y Manzanillo (12 meses, con beca). 0 cerradas. En OCC (91 búsquedas) no hubo nuevas que cumplieran; Amazon, Capital One, Thomson Reuters, HP, Intel, Bosch, Continental, AUMOVIO y Toshiba sin plazas nuevas de TI. Sigue abierta BMW IT Internship en San Luis Potosí (1 ene–30 jun 2027, $9,600). Sin revisar: Computrabajo (el navegador pidió un permiso) y, por eso, la vigencia de Grissmatte e Hircasa, que ya vencieron; tampoco GM. Logika, que venció el 24 dic, sigue visible en Freehire."
+    },
+    {
+      date: "2026-12-28",
+      summary: "Búsqueda de las 16:00 (corrió a las 17:05): 5 nuevas (2 con monto), ninguna de encaje alto: Sigma Soporte Técnico TI en Cancún ($8,000, medio tiempo), Geotest en Xalapa (acepta residencias en Sistemas y Desarrollo de Software), BRENDCAR Ciberseguridad IAM en CDMX (Java y SQL, acepta último semestre), Qualtia Monterrey (convocatoria general) y Probecarios Cloud en Naucalpan ($7,118, 12 meses). 7 cerradas, todas con fecha ya vencida: Kode IT Tecnología e IA, Volaris, Laboratorios Sophia, Master Talent Analista de Datos (Cancún) y Ferrero en OCC; Hircasa y Grissmatte en Computrabajo. Amazon, Capital One, Thomson Reuters, HP, Intel, Bosch, Continental, AUMOVIO, NielsenIQ, Toshiba y GM sin plazas nuevas de TI. No hay registro de la corrida de las 9:00 de hoy, así que la vigencia general de OCC y Computrabajo queda para la próxima mañana. Logika, que venció el 24 dic, sigue visible en Freehire."
     }
   ],
   items: [
@@ -1676,9 +1680,9 @@ window.VACANTES = {
       stack: ["Datos", "Analítica"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becarioa-de-ingenieria-y-gobierno-de-datos-en-alvaro-obregon-F8156F5FAF8B626361373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "28 dic 2026: la oferta ya no está publicada en Computrabajo. ",
       vence: "2026-12-26",
       encontrada: "2026-12-11"
     },
@@ -3789,9 +3793,9 @@ window.VACANTES = {
       stack: ["JavaScript", "Python", "SQL", "IA"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21392471/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Consultora de TI y desarrollo de software: encaja con tu perfil y tu sprint (IA, SQL, Python).",
+      nota: "28 dic 2026: la oferta ya no está publicada en OCC. Consultora de TI y desarrollo de software: encaja con tu perfil y tu sprint (IA, SQL, Python).",
       vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
@@ -5211,9 +5215,9 @@ window.VACANTES = {
       stack: ["SQL", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21391207/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sueldo no publicado.",
+      nota: "28 dic 2026: la oferta ya no está publicada en OCC. Sueldo no publicado.",
       vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
@@ -5231,9 +5235,9 @@ window.VACANTES = {
       stack: ["Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21391609/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: la oferta ya no está publicada en OCC. Tiempo completo: confirma que lo puedan registrar como residencia.",
       vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
@@ -5251,9 +5255,9 @@ window.VACANTES = {
       stack: ["Python", "SQL", "Power BI", "Excel", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21391756/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Sueldo no publicado.",
+      nota: "28 dic 2026: la oferta ya no está publicada en OCC. Sueldo no publicado.",
       vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
@@ -5271,9 +5275,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21392012/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sueldo no publicado.",
+      nota: "28 dic 2026: la oferta ya no está publicada en OCC. Sueldo no publicado.",
       vence: "2026-12-27",
       encontrada: "2026-12-11"
     },
@@ -5444,9 +5448,9 @@ window.VACANTES = {
       stack: ["Datos"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-en-sistemas-yo-administracion-en-guadalajara-5F88948F5D90955461373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sueldo no publicado.",
+      nota: "28 dic 2026: la oferta ya no está publicada en Computrabajo. Sueldo no publicado.",
       vence: "2026-12-25",
       encontrada: "2026-12-11"
     },
@@ -8679,6 +8683,101 @@ window.VACANTES = {
       encaje: "bajo",
       nota: "OJO: dura 12 meses y las plazas son para I+D y áreas económico-administrativas; pregunta si hay lugar en Sistemas. Dice que las entrevistas empezaron en junio de 2026: confirma que siga recibiendo gente.",
       encontrada: "2026-12-27"
+    },
+    {
+      id: "ct-sigma-cancun-soporte-tecnico-ti", top: true,
+      titulo: "Practicante de Soporte Técnico – TI",
+      empresa: "Sigma (Sigma Foodservice)",
+      ciudad: "Cancún (Benito Juárez), Q. Roo",
+      region: "Quintana Roo",
+      modalidad: "Presencial, medio tiempo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada (contrato por tiempo determinado)",
+      pago: "$8,000 MXN/mes",
+      requisitos: "Últimos semestres de Sistemas, Informática o TI. Básicos de Windows 10 y 11, instalación de software y equipos, y Microsoft 365. Interés en redes, seguridad y respaldos en la nube.",
+      stack: ["Soporte TI", "Windows", "Microsoft 365", "Redes"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-soporte-tecnico-ti-en-benito-juarez-595D8A5B90F7136E61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Medio tiempo y pide últimos semestres, como tú. Es soporte e inventario de equipos, sin programación. Publicada el 28 dic 2026.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "ct-geotest-xalapa-residencias-ti-software",
+      titulo: "Programa de Prácticas, Residencias y Servicio Social (incluye TI, Sistemas y Desarrollo de Software)",
+      empresa: "Geotecnia y Supervisión Técnica (Geotest)",
+      ciudad: "Xalapa, Ver.",
+      region: "Otra",
+      modalidad: "Mínimo 20 h por semana (confirma si es presencial)",
+      inicio: "Tú propones la fecha de inicio",
+      duracion: "Según tu programa escolar",
+      pago: "A convenir",
+      requisitos: "Estudiante activo con carta de presentación vigente. Vivir en Xalapa o su zona metropolitana, según el área. Disponibilidad para viajar.",
+      stack: ["Desarrollo de software", "Sistemas", "Soporte TI"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programa-de-practicas-residencias-y-servicio-social-en-xalapa-577689FCDD582F4A61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Acepta residencia profesional de forma explícita y da carta de terminación. No menciona apoyo económico: pregúntalo. Tampoco detalla las tareas ni el lenguaje.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "ct-brendcar-cdmx-becario-ciberseguridad-iam",
+      titulo: "Becario / Consultor Jr. de Ciberseguridad – Identidades (IAM) y Criptografía (HSM)",
+      empresa: "BRENDCAR Soluciones en Informática (para un banco)",
+      ciudad: "Cuauhtémoc, CDMX",
+      region: "CDMX",
+      modalidad: "Tiempo completo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "Contrato por tiempo indeterminado",
+      pago: "A convenir",
+      requisitos: "Último semestre o egresado de Sistemas, Informática, Desarrollo de Software o Ciberseguridad. Bases de programación (Java deseable, Python, Bash o PowerShell), SQL y APIs. Nociones de SSO, OAuth, SAML, Linux y Windows.",
+      stack: ["Java", "SQL", "APIs", "Ciberseguridad", "Linux"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ciberseguridad-gestion-de-identidades-iam-y-criptografia-hsm-becario-consultor-jr-en-cuauhtemoc-52DCDEBD7F95D77A61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Acepta último semestre y mezcla código, SQL y seguridad. OJO: la ficha marca 1 año de experiencia y es tiempo completo; confirma que lo registren como residencia.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "qualtia-monterrey-practicas-profesionales",
+      titulo: "Prácticas Profesionales (varias áreas, incluye Sistemas)",
+      empresa: "Qualtia Alimentos",
+      ciudad: "Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "No especificada",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Desde 6° semestre de Sistemas, Industrial, Administración, Finanzas o afín. Microsoft Office. El inglés suma, pero no es obligatorio.",
+      stack: ["Excel", "Análisis de datos"],
+      fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
+      url: "https://www.iagora.com/work/en/offer/internship-mexico-general/6615715",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "Convocatoria general: pregunta si hay lugar en Sistemas antes de postular. Publicada el 24 nov 2026, activa el 28 dic.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "occ-probecarios-naucalpan-cloud",
+      titulo: "Becario de Cloud – Naucalpan",
+      empresa: "Probecarios (para empresa de servicios de tecnología)",
+      ciudad: "Naucalpan de Juárez, Edo. Méx.",
+      region: "CDMX",
+      modalidad: "Híbrido (L-V 9:00 a 15:00)",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "12 meses",
+      pago: "$7,118 MXN/mes",
+      requisitos: "Desde 8° semestre de Sistemas, Informática o Tecnologías Computacionales. Inglés y Excel intermedios. Conocimientos generales de respaldos de información.",
+      stack: ["Cloud", "Veeam", "Excel"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21502030/",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "OJO: el programa dura 12 meses y el trabajo es cotizar licencias de respaldo Veeam, no operar nube. Publicada hace ~1 semana.",
+      encontrada: "2026-12-28"
     }
   ]
 };

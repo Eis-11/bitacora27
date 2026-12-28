@@ -125,6 +125,10 @@ window.VACANTES = {
     {
       date: "2026-12-27",
       summary: "Búsqueda de las 9:00 (corrió a las 11:06): 4 nuevas (1 con monto), ninguna de encaje alto: Qualcomm SoC Engineering en Tijuana, NEORIS QA Mobile Jr en CDMX (acepta pasantes, pide un lenguaje como C#), Banca Mifel Trainee con pruebas funcionales en Polanco y Probecarios datos en Lomas ($7,000, 12 meses). 4 cerradas, todas de OCC: Grupo Salinas Evaluación de Tecnología, Qualtia Análisis de Datos, Probecarios Automatización y Control (Miguel Hidalgo) y Xignux Data Management. Computrabajo volvió a abrir: sus 73 vacantes siguen publicadas, incluidas Grissmatte e Hircasa. Amazon, GM, Bosch, Continental, AUMOVIO, HP, Intel, Capital One y Toshiba sin plazas nuevas de TI. Sin revisar: Thomson Reuters (límite de consultas)."
+    },
+    {
+      date: "2026-12-27",
+      summary: "Búsqueda de las 16:00 (corrió a las 21:20): 2 nuevas (0 con monto), ambas de iAgora y ninguna de encaje alto: ABB Finance & Data Analytics en Apodaca (pide graduarse desde dic 2027) y el Programa de Becarios Nissan School en CDMX, Toluca, Aguascalientes y Manzanillo (12 meses, con beca). 0 cerradas. En OCC (91 búsquedas) no hubo nuevas que cumplieran; Amazon, Capital One, Thomson Reuters, HP, Intel, Bosch, Continental, AUMOVIO y Toshiba sin plazas nuevas de TI. Sigue abierta BMW IT Internship en San Luis Potosí (1 ene–30 jun 2027, $9,600). Sin revisar: Computrabajo (el navegador pidió un permiso) y, por eso, la vigencia de Grissmatte e Hircasa, que ya vencieron; tampoco GM. Logika, que venció el 24 dic, sigue visible en Freehire."
     }
   ],
   items: [
@@ -8634,6 +8638,46 @@ window.VACANTES = {
       verificacion: "agregador",
       encaje: "bajo",
       nota: "OJO: el programa dura 12 meses y son 20 h/semana; confirma que cubra las horas de tu residencia. Análisis en Excel y presentaciones, sin programación.",
+      encontrada: "2026-12-27"
+    },
+    {
+      id: "abb-apodaca-finance-data-analytics-intern",
+      top: true,
+      titulo: "Finance & Data Analytics Internship",
+      empresa: "ABB",
+      ciudad: "Apodaca, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante activo de Computación, Ciencia de Datos, Ingeniería, Finanzas o afín, con graduación en diciembre de 2027 o después. Excel básico e inglés intermedio-avanzado. Suman Power BI, Power Query, Python y SQL.",
+      stack: ["Excel", "Power BI", "Python", "SQL"],
+      fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
+      url: "https://www.iagora.com/work/en/offer/internship-mexico-finance/6662251",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "OJO: exige que te falte al menos un año para graduarte. Reportes, dashboards y automatización para Finanzas. Publicada el 5 dic 2026, activa el 27 dic.",
+      encontrada: "2026-12-27"
+    },
+    {
+      id: "nissan-cdmx-aguascalientes-programa-becarios-school",
+      top: true,
+      titulo: "Programa de Becarios Nissan School",
+      empresa: "Nissan",
+      ciudad: "CDMX, Toluca, Aguascalientes y Manzanillo",
+      region: "CDMX",
+      modalidad: "Híbrido o presencial, 5 a 6 h diarias",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "12 meses",
+      pago: "Beca mensual (monto no publicado)",
+      requisitos: "Estudiante activo y regular de ingeniería o licenciatura que termine materias en julio de 2027 o después. Inglés intermedio-avanzado. Hasta 29 años al 31 de julio de 2027.",
+      stack: ["Programa general", "Inglés"],
+      fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
+      url: "https://www.iagora.com/work/en/offer/internship-mexico-general/6694964",
+      verificacion: "agregador",
+      encaje: "bajo",
+      nota: "OJO: dura 12 meses y las plazas son para I+D y áreas económico-administrativas; pregunta si hay lugar en Sistemas. Dice que las entrevistas empezaron en junio de 2026: confirma que siga recibiendo gente.",
       encontrada: "2026-12-27"
     }
   ]

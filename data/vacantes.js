@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-28",
+  lastUpdated: "2026-12-29",
   searchLog: [
     {
       date: "2026-11-21",
@@ -133,6 +133,15 @@ window.VACANTES = {
     {
       date: "2026-12-28",
       summary: "Búsqueda de las 16:00 (corrió a las 17:05): 5 nuevas (2 con monto), ninguna de encaje alto: Sigma Soporte Técnico TI en Cancún ($8,000, medio tiempo), Geotest en Xalapa (acepta residencias en Sistemas y Desarrollo de Software), BRENDCAR Ciberseguridad IAM en CDMX (Java y SQL, acepta último semestre), Qualtia Monterrey (convocatoria general) y Probecarios Cloud en Naucalpan ($7,118, 12 meses). 7 cerradas, todas con fecha ya vencida: Kode IT Tecnología e IA, Volaris, Laboratorios Sophia, Master Talent Analista de Datos (Cancún) y Ferrero en OCC; Hircasa y Grissmatte en Computrabajo. Amazon, Capital One, Thomson Reuters, HP, Intel, Bosch, Continental, AUMOVIO, NielsenIQ, Toshiba y GM sin plazas nuevas de TI. No hay registro de la corrida de las 9:00 de hoy, así que la vigencia general de OCC y Computrabajo queda para la próxima mañana. Logika, que venció el 24 dic, sigue visible en Freehire."
+    },
+    {
+      date: "2026-12-28",
+      summary: "Revisión completa de vigencia a petición del usuario (20:30): de 358 abiertas quedan 341. 24 salieron de la lista: 11 caducadas (Caterpillar Monterrey, IBM Automatización Logística, Clarios Engineering AI y Mastercard en sus portales; Mármoles Puente, Bravo Montacargas y Probecarios Actuaría en Computrabajo; Axity Java en OCC; Schneider IT Developer en iAgora; Bosch logística Aguascalientes en SimplyHired; Logika, que venció) y 13 repetidas en dos portales. 7 nuevas (5 con monto): destacan Farmacias Guadalajara en Hidalgo (C#, 7.º a 9.º semestre), Clarios SAP Functional en San Pedro (oficial) y ORALTIS en Monterrey ($8,000–8,500, desarrollo web). OCC, Computrabajo, SimplyHired e iAgora se revisaron una por una. Indeed pide iniciar sesión: 23 siguen marcadas «sin confirmar». Amazon, HP, Thomson Reuters, Intel, Flex, Capital One, Bosch, Continental, AUMOVIO, Caterpillar y GE Aerospace sin plazas nuevas de TI. Sin revisar: Honeywell (límite de consultas)."
+    },
+    { date: "2026-12-28", summary: "Limpieza a petición del usuario: de 341 abiertas quedan 221. Se retiraron 120: 103 de encaje bajo y 23 sin confirmar (6 en ambos grupos). Quedan solo las de encaje alto o medio que se comprobó que seguían publicadas. No volver a agregar las retiradas." },
+    {
+      date: "2026-12-29",
+      summary: "Búsqueda de las 9:00 (corrió a las 13:00): 5 nuevas (3 con monto). La de encaje alto es Sincronía Logística en Tultitlán (Python y SQL, $6,200). De encaje medio: Belcorp CDMX ($10,000, SQL y Python en Finanzas, híbrido), Probecarios Mérida ($8,000, 6 meses), INVEX Ciberseguridad y Siemens Systems Modeling (oficial, graduación jun–dic 2027). 3 cerradas en OCC: Lp Logistica en Recursos Humanos – Becario de IT; Parker Hannifin – Practicante Digital & IT; Probecarios – Becario de Back Office TI – Miguel Hidalgo. Se revisó la vigencia de las 87 de OCC y las 42 de Computrabajo. No se agregaron las de encaje bajo ni las ya retiradas por el usuario. Amazon, Capital One, Thomson Reuters, HP, Intel, Continental, Bosch, AUMOVIO, NielsenIQ, Toshiba y GM sin plazas nuevas de TI."
     }
   ],
   items: [
@@ -150,9 +159,9 @@ window.VACANTES = {
       stack: ["Desarrollo digital", "Datos"],
       fuente: "Caterpillar Careers / agregadores",
       url: "https://careers.caterpillar.com/es/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. 2 dic 2026: no apareció en el portal oficial al buscarla (los agregadores aún la muestran); confirma que siga vigente. En el portal busca «Practicante» y filtra México. Inicio en enero encaja perfecto con tu periodo.",
+      nota: "28 dic 2026: ya no aparece en el portal oficial de Caterpillar. Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. 2 dic 2026: no apareció en el portal oficial al buscarla (los agregadores aún la muestran); confirma que siga vigente. En el portal busca «Practicante» y filtra México. Inicio en enero encaja perfecto con tu periodo.",
       encontrada: "2026-11-21"
     },
     {
@@ -169,9 +178,9 @@ window.VACANTES = {
       stack: ["Soporte TI", "Sistemas"],
       fuente: "Indeed / Glassdoor",
       url: "https://mx.indeed.com/q-pr%C3%A1cticas-profesionales-l-monterrey,-n.-l.-empleos.html",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Perfil más de TI/soporte que de desarrollo; buena paga.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Perfil más de TI/soporte que de desarrollo; buena paga.",
       encontrada: "2026-11-21"
     },
     {
@@ -188,9 +197,9 @@ window.VACANTES = {
       stack: ["Por confirmar área TI"],
       fuente: "Indeed / Glassdoor",
       url: "https://mx.indeed.com/q-pr%C3%A1cticas-profesionales-l-monterrey,-n.-l.-empleos.html",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Confirma que exista plaza en el área de TI/sistemas.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Confirma que exista plaza en el área de TI/sistemas.",
       encontrada: "2026-11-21"
     },
     {
@@ -207,9 +216,9 @@ window.VACANTES = {
       stack: ["Java", "Spring Boot"],
       fuente: "Glassdoor",
       url: "https://www.glassdoor.com.mx/Empleo/monterrey-practicas-profesionales-ingenieria-software-empleos-SRCH_IL.0,9_IM1579_KO10,53.htm",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Stack distinto a C#, pero los conceptos (API REST, POO, SQL) se transfieren.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Stack distinto a C#, pero los conceptos (API REST, POO, SQL) se transfieren.",
       encontrada: "2026-11-21"
     },
     {
@@ -245,9 +254,9 @@ window.VACANTES = {
       stack: ["PHP", "JavaScript", "TypeScript"],
       fuente: "Jooble / Computrabajo",
       url: "https://mx.jooble.org/trabajo-practicante-desarrollador-web/Aguascalientes%2C-Ags.",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Pide PHP; tu JS de la fase 3 te sirve.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Pide PHP; tu JS de la fase 3 te sirve.",
       encontrada: "2026-11-21"
     },
     {
@@ -264,9 +273,9 @@ window.VACANTES = {
       stack: ["Consultoría TI"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/q-practicas-profesionales-l-aguascalientes-empleos.html",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Consultora grande; revisa también su portal de carreras.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Consultora grande; revisa también su portal de carreras.",
       encontrada: "2026-11-21"
     },
     {
@@ -321,9 +330,9 @@ window.VACANTES = {
       stack: ["Frontend", "Full Stack"],
       fuente: "Glassdoor",
       url: "https://www.glassdoor.com.mx/Empleo/becario-en-desarrollo-de-software-empleos-SRCH_KO0,33.htm",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Encaja con tu ruta full stack.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Encaja con tu ruta full stack.",
       encontrada: "2026-11-21"
     },
     {
@@ -663,9 +672,9 @@ window.VACANTES = {
       stack: ["C#", ".NET", "Java", "React", "SQL", "AWS"],
       fuente: "Capital One Careers (Workday, oficial, R1004783, publicada 2 nov 2026)",
       url: "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Mexico-City-Mexico/Technology-Internship-Program---Mexico---2027_R1004783",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "No encaja en ene–jun 2027 y piden egresar entre dic 2027 y ago 2028. Si egresas antes, tu opción en Capital One es el Technology Development Program 2027 (ya registrado).",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). No encaja en ene–jun 2027 y piden egresar entre dic 2027 y ago 2028. Si egresas antes, tu opción en Capital One es el Technology Development Program 2027 (ya registrado).",
       encontrada: "2026-11-27"
     },
     {
@@ -834,9 +843,9 @@ window.VACANTES = {
       stack: ["Aplicaciones web", "Scripts", "Bases de datos", "Automatización"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-sistemas-en-benito-juarez-9E98E49DD6362CA161373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sí es desarrollo (herramientas internas) y paga bien. Confirma si liberan residencia y si la licencia de conducir es indispensable.",
+      nota: "28 dic 2026: la oferta ya no está publicada en Computrabajo. Sí es desarrollo (herramientas internas) y paga bien. Confirma si liberan residencia y si la licencia de conducir es indispensable.",
       vence: "2026-12-28",
       encontrada: "2026-12-02"
     },
@@ -911,9 +920,9 @@ window.VACANTES = {
       stack: ["Java", "JavaScript", "HTML", "CSS", "Python"],
       fuente: "Computrabajo / OCC",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-desarrollo-software-en-miguel-hidalgo-33B6AACDD22DDDA361373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "OJO: exige que te falten 6 meses o más para terminar; si egresas en junio 2027 estás en el límite. Pregunta antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). OJO: exige que te falten 6 meses o más para terminar; si egresas en junio 2027 estás en el límite. Pregunta antes de postular.",
       encontrada: "2026-12-02"
     },
     {
@@ -930,9 +939,9 @@ window.VACANTES = {
       stack: ["QA", "Python", "Git", "POO"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-a-tester-qa-para-web-en-miguel-hidalgo-783C92384CE8D3DF61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empieza en enero 2027, pero excluye a quien cursa el último semestre: probablemente no aplica a tu residencia de cierre.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empieza en enero 2027, pero excluye a quien cursa el último semestre: probablemente no aplica a tu residencia de cierre.",
       encontrada: "2026-12-02"
     },
     {
@@ -947,11 +956,11 @@ window.VACANTES = {
       pago: "A convenir",
       requisitos: "Estudiante de ISC, Software, TI o afín; JavaScript o Python; HTML, CSS; SQL básico; Google Apps Script; control de versiones.",
       stack: ["JavaScript", "HTML", "CSS", "SQL", "Python"],
-      fuente: "Computrabajo",
-      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becarios-de-ingenieria-en-software-sistemas-en-culiacan-40CB5A0E4E0B3BE661373E686DCF3405",
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/85QnmqPFxAi0PqhP4KT1JqupHCchRpRfPFP1Jk7pHI1qjNDvnkj9SQ",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Desarrollo web con tu stack (HTML, CSS, JS y SQL), pero está en Culiacán. La publicación incluye otra plaza de soporte: pide la de desarrollo.",
+      nota: "28 dic 2026: ya no está en Computrabajo, pero sigue publicada en SimplyHired. Desarrollo web con tu stack (HTML, CSS, JS y SQL), pero está en Culiacán. La publicación incluye otra plaza de soporte: pide la de desarrollo.",
       vence: "2027-01-02",
       encontrada: "2026-12-02"
     },
@@ -1219,9 +1228,9 @@ window.VACANTES = {
       stack: ["Programación general","SQL","Cloud","Testing","IA/ML (deseable)"],
       fuente: "Oracle Careers (oficial, requisición 352861, publicada 4 dic 2026)",
       url: "https://careers.oracle.com/en/sites/jobsearch/job/352861",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Muy buen perfil (desarrollo de software en Oracle MDC) pero empieza en julio 2027 y exige seguir inscrito: no cubre ene–jun 2027. Útil solo si tu residencia se pudiera mover o sigues como estudiante.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Muy buen perfil (desarrollo de software en Oracle MDC) pero empieza en julio 2027 y exige seguir inscrito: no cubre ene–jun 2027. Útil solo si tu residencia se pudiera mover o sigues como estudiante.",
       encontrada: "2026-12-08"
     },
     {
@@ -1259,9 +1268,9 @@ window.VACANTES = {
       stack: ["JavaScript","HTML","CSS","React"],
       fuente: "Lyft Careers (Greenhouse, oficial, ID 8797819002)",
       url: "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Stack frontend muy afín, pero es de verano 2027 y pide egresar dic 2027 o después: no encaja con residencia ene–jun 2027.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Stack frontend muy afín, pero es de verano 2027 y pide egresar dic 2027 o después: no encaja con residencia ene–jun 2027.",
       encontrada: "2026-12-08"
     },
     {
@@ -1297,9 +1306,9 @@ window.VACANTES = {
       stack: ["Excel","Análisis de datos","Calidad de datos"],
       fuente: "Computrabajo (Probecarios, empresa verificada)",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-analisis-y-calidad-de-datos-tijuana-baja-california-en-tijuana-88170C9A789AC53061373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Proyecto de depuración de datos del sistema NRP. Buen pago, pero dura 12 meses y exige seguir inscrito hasta dic 2027: difícil de empatar con residencia ene–jun 2027.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Proyecto de depuración de datos del sistema NRP. Buen pago, pero dura 12 meses y exige seguir inscrito hasta dic 2027: difícil de empatar con residencia ene–jun 2027.",
       encontrada: "2026-12-08"
     },
     {
@@ -1316,9 +1325,9 @@ window.VACANTES = {
       stack: ["C#","ASP.NET","SQL Server","APIs REST","Git"],
       fuente: "Indeed (vía buscador; Indeed bloquea la lectura automática)",
       url: "https://mx.indeed.com/cmp/Viakem/jobs",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Es la que mejor coincide con tu stack (C#, ASP.NET, SQL Server y Git). Empresa mexicana de química fina. No pude abrir la oferta ni confirmar fechas: búscala a mano en Indeed como «VIAKEM Practicante Desarrollo TI».",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Es la que mejor coincide con tu stack (C#, ASP.NET, SQL Server y Git). Empresa mexicana de química fina. No pude abrir la oferta ni confirmar fechas: búscala a mano en Indeed como «VIAKEM Practicante Desarrollo TI».",
       encontrada: "2026-12-10"
     },
     {
@@ -1335,9 +1344,9 @@ window.VACANTES = {
       stack: ["Automatización","APIs","LLM / IA","UML","BPMN"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-sistemas-inteligentes-y-ti-en-san-luis-potosi-8032E7AB8895072C61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Proyectos de automatización, integración de APIs (CRM, correo, bases de datos) y agentes con LLM. El horario de medio día deja espacio para la escuela. El pago es bajo y no indica fechas.",
+      nota: "28 dic 2026: la oferta ya no está publicada en Computrabajo. Proyectos de automatización, integración de APIs (CRM, correo, bases de datos) y agentes con LLM. El horario de medio día deja espacio para la escuela. El pago es bajo y no indica fechas.",
       encontrada: "2026-12-10"
     },
     {
@@ -1374,9 +1383,9 @@ window.VACANTES = {
       stack: ["RPA","Python","Bases de datos","GenAI"],
       fuente: "HP Careers (Workday)",
       url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Finance-Robotic-Process-Automation-Intern_UNI5132",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Automatizar procesos de finanzas con RPA, Python, bases de datos y GenAI. Exige graduarse en dic 2027 y dura un año: no empata con una residencia ene–jun 2027 si egresas a mediados de 2027.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Automatizar procesos de finanzas con RPA, Python, bases de datos y GenAI. Exige graduarse en dic 2027 y dura un año: no empata con una residencia ene–jun 2027 si egresas a mediados de 2027.",
       encontrada: "2026-12-10"
     },
     {
@@ -1393,9 +1402,9 @@ window.VACANTES = {
       stack: ["Python","Excel / macros"],
       fuente: "Computrabajo (Probecarios)",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-ingenieria-en-sistemas-electrico-bilingue-san-pedro-garza-garcia-nl-en-san-pedro-garza-garcia-98FEB7E3C015D55661373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Buen pago y horario de medio día, pero dura 12 meses y exige seguir inscrito 18 meses: no encaja si terminas la carrera en 2027.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Buen pago y horario de medio día, pero dura 12 meses y exige seguir inscrito 18 meses: no encaja si terminas la carrera en 2027.",
       encontrada: "2026-12-10"
     },
     {
@@ -1412,9 +1421,9 @@ window.VACANTES = {
       stack: ["QA / Testing","Android","iOS"],
       fuente: "OCC (antes en Computrabajo)",
       url: "https://www.occ.com.mx/empleo/oferta/21432922/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "26 dic 2026: sigue publicada en OCC (en Computrabajo se quitó el 24 dic). Parece de la misma empresa que el Becario Tester QA de Claro Drive. Excluye a quien curse su último semestre, así que no aplica si el 9° es tu último.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). 26 dic 2026: sigue publicada en OCC (en Computrabajo se quitó el 24 dic). Parece de la misma empresa que el Becario Tester QA de Claro Drive. Excluye a quien curse su último semestre, así que no aplica si el 9° es tu último.",
       encontrada: "2026-12-10"
     },
     {
@@ -1431,9 +1440,9 @@ window.VACANTES = {
       stack: ["Desarrollo de software"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-desarrollo-software-en-miguel-hidalgo-33B6AACDD22DDDA361373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Publicada hace menos de 1 día. Medio tiempo y con días en casa: compatible con residencia. Pregunta el stack en la entrevista.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario Desarrollo Software» de Empresa confidencial (Polanco) (Computrabajo / OCC), que también se retiró de la lista el 28 dic. Publicada hace menos de 1 día. Medio tiempo y con días en casa: compatible con residencia. Pregunta el stack en la entrevista.",
       encontrada: "2026-12-11"
     },
     {
@@ -1526,9 +1535,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-soporte-tecnico-en-tizayuca-DFF509301268AD5061373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -1602,9 +1611,9 @@ window.VACANTES = {
       stack: ["Soporte TI", "Respaldos"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-sistemas-estudiantes-ultimos-semestres-en-puebla-06B296426B126E2D61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       vence: "2027-01-08",
       encontrada: "2026-12-11"
     },
@@ -1622,9 +1631,9 @@ window.VACANTES = {
       stack: ["Ciberseguridad", "Informática"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-informatico-torre-murano-alvaro-obregon-en-alvaro-obregon-4341B3C1244B5F3661373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario (a) Informático- Torre Murano, Álvaro Obregón, CDMX» de Probecarios (OCC Mundial), que sigue en la lista.",
       encontrada: "2026-12-11"
     },
     {
@@ -1661,9 +1670,9 @@ window.VACANTES = {
       stack: ["Ciencia de datos", "Python", "SQL"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-ciencia-de-datos-tecnoparque-azcapotzalco-en-azcapotzalco-69043A1083237ED961373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Pide la carrera de Ciencia de Datos; pregunta si aceptan ISC.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario de Ciencia de Datos (TecnoParque)» de Sociedad Nacional Promotora de Becarios (para banco global fundado en 1865) (OCC), que también se retiró de la lista el 28 dic. Pide la carrera de Ciencia de Datos; pregunta si aceptan ISC.",
       encontrada: "2026-12-11"
     },
     {
@@ -1759,9 +1768,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-ti-soporte-tecnico-en-tijuana-367E4D0CA03D14CE61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -1797,9 +1806,9 @@ window.VACANTES = {
       stack: ["Redes", "Seguridad electrónica"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-trainee-de-ingenieria-redes-y-tecnologia-en-guadalajara-86EB2FB8ED1B1B5361373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -1816,9 +1825,9 @@ window.VACANTES = {
       stack: ["Power BI", "Excel", "Datos maestros"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-datos-maestros-en-queretaro-5C9681DC050A0CEC61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Pide 1 año de estadía: más largo que tu periodo enero–junio.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Pide 1 año de estadía: más largo que tu periodo enero–junio.",
       encontrada: "2026-12-11"
     },
     {
@@ -1892,9 +1901,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21487770/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -1931,9 +1940,9 @@ window.VACANTES = {
       stack: ["Soporte TI", "Help Desk"],
       fuente: "OCC / Indeed",
       url: "https://www.occ.com.mx/empleo/oferta/21454863/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2009,9 +2018,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21489369/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2227,9 +2236,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21485751/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2287,9 +2296,9 @@ window.VACANTES = {
       stack: ["Datos"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21487029/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Es para recién egresados: pregunta si aceptan estudiantes en residencia.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Trainee Administrativo y de Análisis de Datos» de Grupo Salinas (OCC), que también se retiró de la lista el 28 dic. Es para recién egresados: pregunta si aceptan estudiantes en residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -2445,9 +2454,9 @@ window.VACANTES = {
       stack: ["Ingeniería digital", "Automatización", "Datos"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=7613651de0090eba",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. La práctica mejor pagada que encontré. Publicada hace 1 día.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). La práctica mejor pagada que encontré. Publicada hace 1 día.",
       encontrada: "2026-12-11"
     },
     {
@@ -2485,9 +2494,9 @@ window.VACANTES = {
       stack: ["Automatización", "Datos", "IA"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=4372f61d6e8978cd",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Búscala también en search-careers.gm.com para postular por el portal oficial.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Búscala también en search-careers.gm.com para postular por el portal oficial.",
       encontrada: "2026-12-11"
     },
     {
@@ -2505,9 +2514,9 @@ window.VACANTES = {
       stack: ["IA", "Ingeniería"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=c4255251d3f72f07",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: ya no aparece en el portal oficial de Clarios. Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2525,9 +2534,9 @@ window.VACANTES = {
       stack: ["Producto", "Tecnología"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=472bb24a82510fe6",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: ya no aparece en el portal oficial de Mastercard. Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
       encontrada: "2026-12-11"
     },
     {
@@ -2545,9 +2554,9 @@ window.VACANTES = {
       stack: ["Automatización", "IT"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=ce9c083023157ea0",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2605,9 +2614,9 @@ window.VACANTES = {
       stack: ["Arquitectura de datos", "SQL"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=bb2cf28c8a455176",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2625,9 +2634,9 @@ window.VACANTES = {
       stack: ["Ciberseguridad"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=658932f93debdb0a",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2665,9 +2674,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=825306932a424aef",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2705,9 +2714,9 @@ window.VACANTES = {
       stack: ["Soporte técnico"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=3b33d70b0a56f62f",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo y no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2725,9 +2734,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=1341331c3b326a86",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2745,9 +2754,9 @@ window.VACANTES = {
       stack: ["TI"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=0f693a9ae4100e08",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2765,9 +2774,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=442dea39dae57a7d",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo y no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2784,9 +2793,9 @@ window.VACANTES = {
       stack: ["TI"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=3385e7d45f0f8407",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2801,11 +2810,11 @@ window.VACANTES = {
       pago: "$8,000 – $8,365 MXN/mes",
       requisitos: "Programa multi-área; pregunta por plazas de TI.",
       stack: ["Varias áreas"],
-      fuente: "Indeed",
-      url: "https://mx.indeed.com/viewjob?jk=5abd4b04fc364610",
-      verificacion: "agregador",
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/cSnVVgyuxR_ppF6LGSGvSfZB5s_KpRmVLMXLG6E5-caxQAUJbkBLgQ",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). 28 dic 2026: confirmada en SimplyHired.",
       encontrada: "2026-12-11"
     },
     {
@@ -2820,11 +2829,11 @@ window.VACANTES = {
       pago: "$11,000 MXN/mes",
       requisitos: "Ver requisitos en la oferta.",
       stack: ["TI"],
-      fuente: "Indeed / SimplyHired",
-      url: "https://mx.indeed.com/viewjob?jk=266403a2752e977e",
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/56pF7PVGsf4ce_WbaAIWdT7s9Pt-Lu_Hf7BEyQQNGwkrPK2PxhU2_A",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: confirmada en SimplyHired.",
       encontrada: "2026-12-11"
     },
     {
@@ -2841,9 +2850,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=f94262b3692775b3",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo y no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2879,9 +2888,9 @@ window.VACANTES = {
       stack: ["Business Intelligence", "SQL"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=f5dee2ad504876b0",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2898,9 +2907,9 @@ window.VACANTES = {
       stack: ["Centro de datos", "Infraestructura"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=1b0e122c37bc82fa",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -2995,9 +3004,9 @@ window.VACANTES = {
       stack: ["Auditoría TI", "Ciberseguridad"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=65c1ef1e8753cfbe",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3014,9 +3023,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=d76d861bedc00ced",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3033,9 +3042,9 @@ window.VACANTES = {
       stack: ["TI"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=de446339778aa7ab",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3052,9 +3061,9 @@ window.VACANTES = {
       stack: ["Minería de datos"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=89c539389c8ea2fc",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario en datamining» de Antevenio Mexico (OCC Mundial), que también se retiró de la lista el 28 dic.",
       encontrada: "2026-12-11"
     },
     {
@@ -3090,9 +3099,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=8e5a091919893437",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3128,9 +3137,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=38846852d8be54a0",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo y no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3147,9 +3156,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=858411e419192fb4",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo y no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3166,9 +3175,9 @@ window.VACANTES = {
       stack: ["TI"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=4c9f2837d9164ffd",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo y no se pudo confirmar que siga publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3224,9 +3233,9 @@ window.VACANTES = {
       stack: ["Java", "Python", "C#"],
       fuente: "Freehire (agregador)",
       url: "https://freehire.me/jobs/becario-de-desarrollo-de-software-remoto-innovacion-logika-en-transporte-53ukndey",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "25 dic 2026: ya pasó su fecha límite, aunque la página sigue visible. Es remota y pide C#: postula pronto y pregunta por el apoyo económico.",
+      nota: "28 dic 2026: cerró su periodo de postulación (24–25 dic 2026). 25 dic 2026: ya pasó su fecha límite, aunque la página sigue visible. Es remota y pide C#: postula pronto y pregunta por el apoyo económico.",
       encontrada: "2026-12-11"
     },
     {
@@ -3300,9 +3309,9 @@ window.VACANTES = {
       stack: ["QA / Testing", "Android"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21441044/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Misma empresa que los otros testers de Polanco; excluye a quien curse el último semestre.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Misma empresa que los otros testers de Polanco; excluye a quien curse el último semestre.",
       encontrada: "2026-12-11"
     },
     {
@@ -3319,9 +3328,9 @@ window.VACANTES = {
       stack: ["QA / Testing", "iOS", "Git"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21414351/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Misma empresa que los otros testers de Polanco.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Misma empresa que los otros testers de Polanco.",
       encontrada: "2026-12-11"
     },
     {
@@ -3399,9 +3408,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21426235/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3458,9 +3467,9 @@ window.VACANTES = {
       stack: ["Soporte TI", "Redes"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21466562/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Prestaciones superiores a las de ley.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Prestaciones superiores a las de ley.",
       encontrada: "2026-12-11"
     },
     {
@@ -3538,9 +3547,9 @@ window.VACANTES = {
       stack: ["Soporte TI"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21404496/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       vence: "2027-01-08",
       encontrada: "2026-12-11"
     },
@@ -3577,9 +3586,9 @@ window.VACANTES = {
       stack: ["TI"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21435857/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Publicada hace ~1 mes.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Publicada hace ~1 mes.",
       encontrada: "2026-12-11"
     },
     {
@@ -3597,9 +3606,9 @@ window.VACANTES = {
       stack: ["Digital", "IT"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21393453/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Publicada hace ~1 mes.",
+      nota: "29 dic 2026: la oferta ya no está publicada en OCC. Publicada hace ~1 mes.",
       vence: "2026-12-28",
       encontrada: "2026-12-11"
     },
@@ -3617,9 +3626,9 @@ window.VACANTES = {
       stack: ["TI"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21416176/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3655,9 +3664,9 @@ window.VACANTES = {
       stack: ["Soporte TI", "Help Desk"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21406945/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       vence: "2027-01-09",
       encontrada: "2026-12-11"
     },
@@ -3774,9 +3783,9 @@ window.VACANTES = {
       stack: ["Power BI", "SQL", "Python", "Excel"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21431988/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Pide recién egresados: pregunta si aceptan residentes.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Trainee Administrativo y de Análisis de Datos» de Grupo Salinas (OCC), que también se retiró de la lista el 28 dic. Pide recién egresados: pregunta si aceptan residentes.",
       encontrada: "2026-12-11"
     },
     {
@@ -3852,9 +3861,9 @@ window.VACANTES = {
       stack: ["Python", "PowerShell", "Inglés"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21479788/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "La clave es el inglés avanzado.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario de Ingeniería en Sistemas / Eléctrico Bilingüe» de Probecarios (para compañía estadounidense de hardware, software y automatización) (Computrabajo (Probecarios)), que también se retiró de la lista el 28 dic. La clave es el inglés avanzado.",
       encontrada: "2026-12-11"
     },
     {
@@ -3911,9 +3920,9 @@ window.VACANTES = {
       stack: ["QA / Testing", "iOS"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21421422/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada).",
       encontrada: "2026-12-11"
     },
     {
@@ -3949,9 +3958,9 @@ window.VACANTES = {
       stack: ["Datos", "Excel"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21481888/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Pide seguir inscrito hasta dic 2027: confirma si aplica para residencia.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario de Análisis y Calidad de Datos» de Probecarios (para empresa global de tecnología médica) (Computrabajo (Probecarios, empresa verificada)), que también se retiró de la lista el 28 dic. Pide seguir inscrito hasta dic 2027: confirma si aplica para residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -3969,9 +3978,9 @@ window.VACANTES = {
       stack: ["Ciencia de datos", "Python"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21458820/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Pide seguir inscrito hasta dic 2027.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Pide seguir inscrito hasta dic 2027.",
       encontrada: "2026-12-11"
     },
     {
@@ -4046,9 +4055,9 @@ window.VACANTES = {
       stack: ["Soporte TI", "Redes"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becariorecienegresado-ingeniero-en-sistemas-computacionales-medio-turno-matutino-en-guadalajara-9FF768015F9C0A8861373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Medio tiempo. Publicada hace más de 30 días.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Medio tiempo. Publicada hace más de 30 días.",
       vence: "2027-01-01",
       encontrada: "2026-12-11"
     },
@@ -4066,9 +4075,9 @@ window.VACANTES = {
       stack: ["Soporte TI", "Redes"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-informatica-recien-egresado-o-estudiante-en-benito-juarez-A0618E315B0FDF9861373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Publicada hace más de 30 días.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Publicada hace más de 30 días.",
       vence: "2027-01-07",
       encontrada: "2026-12-11"
     },
@@ -4124,9 +4133,9 @@ window.VACANTES = {
       stack: ["Power BI", "Power Automate", "RPA", "Excel", "IA"],
       fuente: "IBM Careers (oficial, ID 148231)",
       url: "https://careers.ibm.com/careers/JobDetail?jobId=148231",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Dashboards, automatización y RPA para Logística Global. Piden fecha de graduación a partir de diciembre de 2027: si egresas en 2027 pregunta antes de postularte. Las pasantías de IBM GDL salen seguido; revisa su portal cada semana.",
+      nota: "28 dic 2026: IBM indica que la vacante está cerrada. Dashboards, automatización y RPA para Logística Global. Piden fecha de graduación a partir de diciembre de 2027: si egresas en 2027 pregunta antes de postularte. Las pasantías de IBM GDL salen seguido; revisa su portal cada semana.",
       encontrada: "2026-12-11"
     },
     {
@@ -4297,9 +4306,9 @@ window.VACANTES = {
       stack: ["Python", "Excel", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21398984/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Publicada por Probecarios para una empresa cliente.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Publicada por Probecarios para una empresa cliente.",
       vence: "2027-01-03",
       encontrada: "2026-12-11"
     },
@@ -4377,9 +4386,9 @@ window.VACANTES = {
       stack: ["Java", "Redes", "Ciberseguridad"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21407096/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "No sirve para la residencia: pide prácticas profesionales ya liberadas. Considérala para cuando egreses.",
+      nota: "28 dic 2026: la oferta ya no está publicada en OCC. No sirve para la residencia: pide prácticas profesionales ya liberadas. Considérala para cuando egreses.",
       vence: "2027-01-09",
       encontrada: "2026-12-11"
     },
@@ -4455,9 +4464,9 @@ window.VACANTES = {
       stack: ["SQL", "Excel"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21417438/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Publicada por Probecarios para una empresa cliente.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Publicada por Probecarios para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -4569,9 +4578,9 @@ window.VACANTES = {
       stack: ["Excel"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21440779/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -4664,9 +4673,9 @@ window.VACANTES = {
       stack: ["Excel", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21459923/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Publicada por Evenplan (intermediario) para una empresa cliente.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario de Análisis de Datos y Negocio (Excel)» de Servicios Integrales Evenplan (para empresa global de consumo masivo, eCommerce) (Computrabajo), que sigue en la lista. Publicada por Evenplan (intermediario) para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -4683,9 +4692,9 @@ window.VACANTES = {
       stack: ["SQL", "Power BI", "Excel", "Cloud", "IA", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21462812/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Publicada por Evenplan (intermediario) para una empresa cliente.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario de Ingeniería de Datos / Data Engineering» de Servicios Integrales Evenplan (para empresa global de consumo masivo, I+D) (Computrabajo / OCC), que sigue en la lista. Publicada por Evenplan (intermediario) para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -4702,9 +4711,9 @@ window.VACANTES = {
       stack: ["SQL", "Power BI", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21463826/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -4721,9 +4730,9 @@ window.VACANTES = {
       stack: ["SQL", "Power BI", "Excel", "Power Platform", "IA"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21468015/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Publicada por Evenplan (intermediario) para una empresa cliente.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario de Ing. Mecatrónica / Mecánica / Programación / Química (herramientas digitales)» de Servicios Integrales Evenplan (para empresa trasnacional) (Computrabajo), que sigue en la lista. Publicada por Evenplan (intermediario) para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -4759,9 +4768,9 @@ window.VACANTES = {
       stack: ["SQL", "Power BI", "Datos"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21482138/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sueldo no publicado.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5295,9 +5304,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21393412/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sueldo no publicado.",
+      nota: "29 dic 2026: la oferta ya no está publicada en OCC. Sueldo no publicado.",
       vence: "2026-12-28",
       encontrada: "2026-12-11"
     },
@@ -5315,9 +5324,9 @@ window.VACANTES = {
       stack: ["Python", "Excel", "SAP"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21393542/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Publicada por Probecarios para una empresa cliente.",
+      nota: "29 dic 2026: la oferta ya no está publicada en OCC. Publicada por Probecarios para una empresa cliente.",
       encontrada: "2026-12-11"
     },
     {
@@ -5353,9 +5362,9 @@ window.VACANTES = {
       stack: ["Excel", "SAP"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21401155/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Sueldo no publicado.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5603,9 +5612,9 @@ window.VACANTES = {
       stack: ["Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21459314/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5641,9 +5650,9 @@ window.VACANTES = {
       stack: ["Redes", "Ciberseguridad", "Cloud", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21478677/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5660,9 +5669,9 @@ window.VACANTES = {
       stack: ["Linux", "Redes", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21480489/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5679,9 +5688,9 @@ window.VACANTES = {
       stack: ["Ciberseguridad", "Soporte técnico"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21487106/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5755,9 +5764,9 @@ window.VACANTES = {
       stack: ["Excel", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-customer-succes-y-soporte-tecnico-especializado-no-se-requiere-experiencia-en-miguel-hidalgo-F4A5405E20D656A561373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5774,9 +5783,9 @@ window.VACANTES = {
       stack: ["SQL", "Redes", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-soporte-tecnico-en-tlalnepantla-de-baz-8340158DD7525B4B61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5793,9 +5802,9 @@ window.VACANTES = {
       stack: ["Redes", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-soporte-tecnico-en-zapopan-DA18199F01B80F4361373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5812,9 +5821,9 @@ window.VACANTES = {
       stack: ["SQL", "Excel", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-soporte-tecnico-en-merida-DC3E8761E7AB08C861373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       encontrada: "2026-12-11"
     },
     {
@@ -5831,9 +5840,9 @@ window.VACANTES = {
       stack: ["SQL", "Excel", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-soporte-tecnico-y-atencion-a-clientes-en-tijuana-420C4A3D16C5B67F61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5907,9 +5916,9 @@ window.VACANTES = {
       stack: ["SQL", "Redes", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-help-desk-jr-en-cuauhtemoc-449B0F32E7F95D0661373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       vence: "2027-01-04",
       encontrada: "2026-12-11"
     },
@@ -5946,9 +5955,9 @@ window.VACANTES = {
       stack: ["Excel", "Redes", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-soporte-jr-soporte-a-equipos-de-computo-exp-en-ti-en-guadalajara-7FD6FA156774583661373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. La misma vacante está publicada en 5 ciudades; el enlace es la de Guadalajara.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. La misma vacante está publicada en 5 ciudades; el enlace es la de Guadalajara.",
       encontrada: "2026-12-11"
     },
     {
@@ -6003,9 +6012,9 @@ window.VACANTES = {
       stack: ["SQL", "Redes", "Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-soporte-tecnico-hl-software-en-guadalajara-53317AC25A752F1B61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia.",
       vence: "2027-01-04",
       encontrada: "2026-12-11"
     },
@@ -6043,9 +6052,9 @@ window.VACANTES = {
       stack: ["Programación","Levantamiento de requisitos","Soporte técnico","Redes"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=012f5a7599dbda81",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Medio tiempo y en Torreón; mezcla desarrollo y soporte. El pago es bajo; pregunta si cubren las horas de residencia (500 h) con ese horario.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Medio tiempo y en Torreón; mezcla desarrollo y soporte. El pago es bajo; pregunta si cubren las horas de residencia (500 h) con ese horario.",
       encontrada: "2026-12-13"
     },
     {
@@ -6081,9 +6090,9 @@ window.VACANTES = {
       stack: ["Programación","SQL","Bases de datos","Soporte técnico"],
       fuente: "Indeed",
       url: "https://mx.indeed.com/viewjob?jk=181b528dcea637ab",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Sin confirmar al 24 dic 2026: no se pudo comprobar si sigue publicada; abre el enlace antes de postular. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia. La empresa no se identifica bien en la oferta; investiga antes de postular.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (no se pudo confirmar que siga publicada). Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Tiempo completo: confirma que lo puedan registrar como residencia. La empresa no se identifica bien en la oferta; investiga antes de postular.",
       encontrada: "2026-12-13"
     },
     {
@@ -6176,9 +6185,9 @@ window.VACANTES = {
       stack: ["JavaScript","PHP","WordPress","Móvil"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/m56QkSiQzPyfMBvS5qyuIqkm1zAUQ0v1VYohmYmOjFKCI8zF0JM5fg",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Remota y acepta prácticas, pero prácticamente no paga.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Remota y acepta prácticas, pero prácticamente no paga.",
       encontrada: "2026-12-13"
     },
     {
@@ -6499,9 +6508,9 @@ window.VACANTES = {
       stack: ["Soporte técnico","ServiceNow","Hardware"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21494758/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Soporte nivel 1 y 2. Piden que te falte un año o más para graduarte e inglés fluido.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Soporte nivel 1 y 2. Piden que te falte un año o más para graduarte e inglés fluido.",
       encontrada: "2026-12-24"
     },
     {
@@ -6537,9 +6546,9 @@ window.VACANTES = {
       stack: ["Soporte técnico","Windows","macOS","Redes"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21501857/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Soporte técnico, solo 4 horas diarias e híbrida: compatible con clases.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Soporte técnico, solo 4 horas diarias e híbrida: compatible con clases.",
       encontrada: "2026-12-24"
     },
     {
@@ -6613,9 +6622,9 @@ window.VACANTES = {
       stack: ["Flutter","Python","C","GitHub","IA"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-innovacion-en-queretaro-4FC9CF9C19AB81D661373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Programación de sistemas embebidos, interesante, pero piden año y medio de prácticas.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Programación de sistemas embebidos, interesante, pero piden año y medio de prácticas.",
       encontrada: "2026-12-24"
     },
     {
@@ -6689,9 +6698,9 @@ window.VACANTES = {
       stack: ["TI","Excel"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicantes-de-ingenieria-para-distintas-areas-estudiantes-vigentes-en-queretaro-749FCC3914A1D44B61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Tiene plazas en TI, aunque la lista de carreras no menciona Sistemas: aclara en tu postulación que buscas esa área.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Tiene plazas en TI, aunque la lista de carreras no menciona Sistemas: aclara en tu postulación que buscas esa área.",
       encontrada: "2026-12-24"
     },
     {
@@ -6708,9 +6717,9 @@ window.VACANTES = {
       stack: ["Automatización","Power BI","Excel"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21394161/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Dashboards y formularios digitales para RH. Piden terminar créditos en diciembre de 2027 o después y un año de proyecto.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Dashboards y formularios digitales para RH. Piden terminar créditos en diciembre de 2027 o después y un año de proyecto.",
       encontrada: "2026-12-24"
     },
     {
@@ -6727,9 +6736,9 @@ window.VACANTES = {
       stack: ["Redes","Linux","Monitoreo","Ciberseguridad"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21420184/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empresa de ciberseguridad, pero el turno es nocturno o de fin de semana y no publica beca.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empresa de ciberseguridad, pero el turno es nocturno o de fin de semana y no publica beca.",
       encontrada: "2026-12-24"
     },
     {
@@ -6746,9 +6755,9 @@ window.VACANTES = {
       stack: ["Soporte técnico","Hardware"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21504321/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Soporte genérico y piden que te falte al menos un año de carrera.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Soporte genérico y piden que te falte al menos un año de carrera.",
       encontrada: "2026-12-24"
     },
     {
@@ -6765,9 +6774,9 @@ window.VACANTES = {
       stack: ["Power BI","Power Automate","IA","Excel"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21505817/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Medio tiempo en un grupo financiero, pero pide recién egresados: pregunta si aceptan residentes.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Medio tiempo en un grupo financiero, pero pide recién egresados: pregunta si aceptan residentes.",
       encontrada: "2026-12-24"
     },
     {
@@ -6784,9 +6793,9 @@ window.VACANTES = {
       stack: ["Sistemas","Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicantes-de-area-nominas-contabilidad-general-administracion-sistemas-refacciones-y-taller-toyota-montejo-y-altabrisa-periferico-en-merida-E4A2143CD999945861373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Es una agencia, no la armadora. No describe las tareas de Sistemas.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Es una agencia, no la armadora. No describe las tareas de Sistemas.",
       encontrada: "2026-12-24"
     },
     {
@@ -6803,9 +6812,9 @@ window.VACANTES = {
       stack: ["Soporte técnico"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-en-soporte-tecnico-124-en-benito-juarez-43CE9AE1DE1272FA61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Se anuncia como beca, pero parece empleo de tiempo completo: confirma si aceptan convenio de residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Se anuncia como beca, pero parece empleo de tiempo completo: confirma si aceptan convenio de residencia.",
       encontrada: "2026-12-24"
     },
     {
@@ -6918,9 +6927,9 @@ window.VACANTES = {
       stack: ["Python","SQL","pandas","scikit-learn"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21439732/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Empieza en enero, pero piden 12 meses y la oferta decía decidir antes del 18 de diciembre: confirma si sigue disponible.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Empieza en enero, pero piden 12 meses y la oferta decía decidir antes del 18 de diciembre: confirma si sigue disponible.",
       encontrada: "2026-12-24"
     },
     {
@@ -6937,9 +6946,9 @@ window.VACANTES = {
       stack: ["DevOps","GCP","Docker","Linux","Git"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21471214/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Para egresados; te sirve como opción al terminar la residencia. Es la versión de CDMX de la plaza de Monterrey ya registrada.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Para egresados; te sirve como opción al terminar la residencia. Es la versión de CDMX de la plaza de Monterrey ya registrada.",
       encontrada: "2026-12-24"
     },
     {
@@ -6956,9 +6965,9 @@ window.VACANTES = {
       stack: ["Excel","Power BI","Copilot"],
       fuente: "Toshiba Careers (Greenhouse, oficial, ID 5334484007)",
       url: "https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5334484007",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Las horas y el semestre te quedan, pero el trabajo es comercial (ventas y entregas), no desarrollo.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Las horas y el semestre te quedan, pero el trabajo es comercial (ventas y entregas), no desarrollo.",
       encontrada: "2026-12-24"
     },
     {
@@ -6975,9 +6984,9 @@ window.VACANTES = {
       stack: ["Soporte","Hardware"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-tecnologias-informacion-en-tlalnepantla-de-baz-750F1379B9AEDF9861373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "La duración coincide con tu residencia, pero es soporte de primer nivel e inventarios.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). La duración coincide con tu residencia, pero es soporte de primer nivel e inventarios.",
       encontrada: "2026-12-24"
     },
     {
@@ -7075,9 +7084,9 @@ window.VACANTES = {
       stack: ["Excel", "Análisis de datos"],
       fuente: "CEMEX Careers (oficial, Req 63196)",
       url: "https://jobs.cemex.com/job/San-Pedro-Garza-Garc%C3%ADa-%28CEN%29-SUPPLY-CHAIN-PROCESSES-&-DIGITAL-SERVICES-INTERN-Nuev-66265/1458237633/",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Las fechas te quedan (enero 2027, 6 meses), pero pide hasta 8.º semestre y es análisis, no desarrollo.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Las fechas te quedan (enero 2027, 6 meses), pero pide hasta 8.º semestre y es análisis, no desarrollo.",
       encontrada: "2026-12-24"
     },
     {
@@ -7095,9 +7104,9 @@ window.VACANTES = {
       stack: ["Power BI", "Snowflake", "SharePoint"],
       fuente: "CEMEX Careers (oficial, Req 63268)",
       url: "https://jobs.cemex.com/job/San-Pedro-Garza-Garc%C3%ADa-%28CEN%29-DATA-CULTURE-&-ADOPTION-INTERN-Nuev-66215/1460843533/",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Es del área de TI y acepta tu semestre, pero el trabajo es comunicación y capacitación, no programación.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Es del área de TI y acepta tu semestre, pero el trabajo es comunicación y capacitación, no programación.",
       encontrada: "2026-12-24"
     },
     {
@@ -7504,9 +7513,9 @@ window.VACANTES = {
       stack: ["SQL", "Power BI", "Automatización"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/YoXE6EaEYIJ8AIxZqV-bqcI_8C9DHMl4NZDfTFAxFegHySpclIfrAw",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Actividades interesantes, pero exige graduarte en diciembre de 2027 o después.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Actividades interesantes, pero exige graduarte en diciembre de 2027 o después.",
       encontrada: "2026-12-24"
     },
     {
@@ -7561,11 +7570,11 @@ window.VACANTES = {
       pago: "No publicado",
       requisitos: "Últimos semestres de Datos, IA, Industrial o afín. Inglés avanzado y experiencia creando dashboards.",
       stack: ["Dashboards", "IA", "Datos"],
-      fuente: "SimplyHired",
-      url: "https://www.simplyhired.mx/job/swC8hLcs7myL-xdI9IXexzQNXpN5u41wfk3u0VZaijIWlAfGlpQPVw",
+      fuente: "iAgora",
+      url: "https://www.iagora.com/work/en/offer/internship-mexico-it/6712531",
       verificacion: "agregador",
       encaje: "medio",
-      nota: "Empresa grande y área de datos. ISC entra como carrera afín.",
+      nota: "28 dic 2026: ya no está en SimplyHired, pero sigue activa en iAgora. Empresa grande y área de datos. ISC entra como carrera afín.",
       encontrada: "2026-12-24"
     },
     {
@@ -7697,9 +7706,9 @@ window.VACANTES = {
       stack: ["SQL", "Python", "Excel", "Dashboards"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-data-y-dashboards-estudiantes-actuaria-matematicas-economia-computacion-en-miguel-hidalgo-C4369D4F29C6E7AE61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Pide último semestre, como tú, y libera prácticas. Revisa el nivel de inglés.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Becario Data y Dashboards (Actuaría, Matemáticas, Economía, Computación)» de Servicios Integrales Evenplan (área de datos de retail y telecom) (OCC), que sigue en la lista. Pide último semestre, como tú, y libera prácticas. Revisa el nivel de inglés.",
       encontrada: "2026-12-24"
     },
     {
@@ -7716,9 +7725,9 @@ window.VACANTES = {
       stack: ["Excel", "Power BI", "SQL"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-bi-en-miguel-hidalgo-30B2FD4A437F8E2F61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Reportes para Compras; no menciona Sistemas entre las carreras.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Reportes para Compras; no menciona Sistemas entre las carreras.",
       encontrada: "2026-12-24"
     },
     {
@@ -7736,9 +7745,9 @@ window.VACANTES = {
       stack: ["Power BI", "SQL", "Python", "Excel"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21505660/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Busca recién egresados: pregunta si acepta residentes.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Busca recién egresados: pregunta si acepta residentes.",
       encontrada: "2026-12-24"
     },
     {
@@ -7756,9 +7765,9 @@ window.VACANTES = {
       stack: ["Excel"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21505435/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Acepta Computación, pero las actividades son seguimiento de proyectos.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Acepta Computación, pero las actividades son seguimiento de proyectos.",
       encontrada: "2026-12-24"
     },
     {
@@ -7775,9 +7784,9 @@ window.VACANTES = {
       stack: ["Soporte", "Redes"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21399442/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Acepta tu carrera y semestre, pero es soporte técnico.",
+      nota: "28 dic 2026: repetida: es la misma vacante que «Practicante de Sistemas (mesa de ayuda)» de Grupo American Industries (OCC), que también se retiró de la lista el 28 dic. Acepta tu carrera y semestre, pero es soporte técnico.",
       encontrada: "2026-12-24"
     },
     {
@@ -7834,9 +7843,9 @@ window.VACANTES = {
       stack: ["Power BI", "Power Automate", "Excel", "SAP"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/RuZDu-G19TXMpHeqksxoyj3HtQHuS8tHZoS6jcIo8a87D71z2x7irg",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "No mencionan Sistemas entre las carreras y dura 11 meses, más que tu residencia. Pregunta antes de postular.",
+      nota: "28 dic 2026: SimplyHired indica que la oferta expiró. No mencionan Sistemas entre las carreras y dura 11 meses, más que tu residencia. Pregunta antes de postular.",
       encontrada: "2026-12-24"
     },
     {
@@ -7854,9 +7863,9 @@ window.VACANTES = {
       stack: ["Office"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/Qd5Jrjp3JzE43jBfEikjm5m_eYTptnFBW2Cs3TV-ruq4f5PTAAYDwQ",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Programa general, sin área definida: pregunta si hay lugar en TI. Solo reciben solicitudes en su página oficial de empleo.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Programa general, sin área definida: pregunta si hay lugar en TI. Solo reciben solicitudes en su página oficial de empleo.",
       encontrada: "2026-12-24"
     },
     {
@@ -7951,9 +7960,9 @@ window.VACANTES = {
       stack: ["Soporte técnico", "Redes", "Microsoft 365"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/Q9CXfWI4bJAxWbkdK7rP-cWeAJucRHbG5BMvez181XrSRfPSmELaOA",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Es empleo de entrada en soporte, no práctica: pregunta si te lo registran como residencia.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Es empleo de entrada en soporte, no práctica: pregunta si te lo registran como residencia.",
       encontrada: "2026-12-24"
     },
     {
@@ -8008,9 +8017,9 @@ window.VACANTES = {
       stack: ["Python", "C++", "ROS", "Arduino"],
       fuente: "Himalayas (agregador)",
       url: "https://himalayas.app/companies/oakode/jobs/robotics-and-software-engineering-intern-remote-position-fortune-100-brand",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "No dicen si pagan ni nombran al cliente. Investiga a la empresa y confirma pago y constancia antes de dar tus datos.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). No dicen si pagan ni nombran al cliente. Investiga a la empresa y confirma pago y constancia antes de dar tus datos.",
       encontrada: "2026-12-24"
     },
     {
@@ -8027,9 +8036,9 @@ window.VACANTES = {
       stack: ["Microsoft 365", "CRM"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/wkMdDmSLaM6Lsj4yYVLrxOaVYsKFjDMOxPOqXR_WrOh1B2Hps3YTIA",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Es remota, pagada y dura 6 meses, pero el trabajo es de ventas. El 24 dic no aparecía en la página de empleos de la empresa: confirma que siga abierta.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Es remota, pagada y dura 6 meses, pero el trabajo es de ventas. El 24 dic no aparecía en la página de empleos de la empresa: confirma que siga abierta.",
       encontrada: "2026-12-24"
     },
     {
@@ -8046,9 +8055,9 @@ window.VACANTES = {
       stack: ["Ciberseguridad", "Redes", "Linux"],
       fuente: "SimplyHired",
       url: "https://www.simplyhired.mx/job/syVzbDMX_gkw-c-tpszGUVdV1qg9btb2u9h7sbqHUU7BbXhRiyxmRA",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "No pagan. A cambio es remota, con horario flexible, y liberan prácticas; te forman en ISO 27001.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). No pagan. A cambio es remota, con horario flexible, y liberan prácticas; te forman en ISO 27001.",
       encontrada: "2026-12-24"
     },
     {
@@ -8065,9 +8074,9 @@ window.VACANTES = {
       stack: ["MySQL", "Redes", "Soporte técnico", "Automatización"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21483414/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Es empleo, no práctica. La ficha dice «desde casa», pero incluye soporte a equipos y red: confirma que sea 100 % remota.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Es empleo, no práctica. La ficha dice «desde casa», pero incluye soporte a equipos y red: confirma que sea 100 % remota.",
       encontrada: "2026-12-24"
     },
     {
@@ -8122,9 +8131,9 @@ window.VACANTES = {
       stack: ["Redes", "Soporte técnico", "Documentación"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21489317/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Soporte y redes, con posibilidad de planta. El pago es bajo.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Soporte y redes, con posibilidad de planta. El pago es bajo.",
       encontrada: "2026-12-25"
     },
     {
@@ -8222,9 +8231,9 @@ window.VACANTES = {
       stack: ["C#", ".NET", "Visual Basic", "SQL Server", "Tableau", "Power BI"],
       fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
       url: "https://www.iagora.com/work/en/offer/internship-mexico-it/6697369",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Es tu stack exacto (.NET, C#, SQL Server), pero pide graduarte en dic 2027 o después: pregunta si cuenta la fecha de titulación. Publicada el 16 dic 2026.",
+      nota: "28 dic 2026: iAgora indica que la oferta expiró. Es tu stack exacto (.NET, C#, SQL Server), pero pide graduarte en dic 2027 o después: pregunta si cuenta la fecha de titulación. Publicada el 16 dic 2026.",
       encontrada: "2026-12-25"
     },
     {
@@ -8322,9 +8331,9 @@ window.VACANTES = {
       stack: ["Power BI", "SQL", "Excel", "Python"],
       fuente: "P&G Careers",
       url: "https://www.pgcareers.com/mx/en/job/R000157317",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Paga muy bien, pero dura 12 a 18 meses y pide graduarte desde dic 2027. Solo te sirve si tu graduación oficial cae en esa fecha.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Paga muy bien, pero dura 12 a 18 meses y pide graduarte desde dic 2027. Solo te sirve si tu graduación oficial cae en esa fecha.",
       encontrada: "2026-12-25"
     },
     {
@@ -8342,9 +8351,9 @@ window.VACANTES = {
       stack: ["Power BI", "Python", "SQL"],
       fuente: "P&G Careers",
       url: "https://www.pgcareers.com/mx/en/job/R000156708",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "El pago depende de las horas. Dura 12 a 18 meses y pide graduarte desde dic 2027: pregunta antes de invertir tiempo en las pruebas.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). El pago depende de las horas. Dura 12 a 18 meses y pide graduarte desde dic 2027: pregunta antes de invertir tiempo en las pruebas.",
       encontrada: "2026-12-25"
     },
     {
@@ -8362,9 +8371,9 @@ window.VACANTES = {
       stack: ["Power BI", "Excel", "SAP", "Databricks"],
       fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
       url: "https://www.iagora.com/work/en/offer/internship-mexico-it/6554890",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Mezcla soporte de plataformas y limpieza de datos. Pide graduarte en dic 2027 o después: confirma tu fecha.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Mezcla soporte de plataformas y limpieza de datos. Pide graduarte en dic 2027 o después: confirma tu fecha.",
       encontrada: "2026-12-25"
     },
     {
@@ -8382,9 +8391,9 @@ window.VACANTES = {
       stack: ["Redes", "Servidores", "Soporte técnico"],
       fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
       url: "https://www.iagora.com/work/en/offer/internship-mexico-it/6619034",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Administras equipo y servidores de laboratorio. Dura un año y exige ser estudiante activo: no cuadra con enero–junio.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Administras equipo y servidores de laboratorio. Dura un año y exige ser estudiante activo: no cuadra con enero–junio.",
       encontrada: "2026-12-25"
     },
     {
@@ -8401,9 +8410,9 @@ window.VACANTES = {
       stack: ["Soporte técnico", "Windows", "Redes"],
       fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
       url: "https://www.iagora.com/work/en/offer/internship-mexico-it/6709369",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Soporte de equipos, sin desarrollo. Publicada el 18 dic 2026.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Soporte de equipos, sin desarrollo. Publicada el 18 dic 2026.",
       encontrada: "2026-12-25"
     },
     {
@@ -8501,9 +8510,9 @@ window.VACANTES = {
       stack: ["C", "C++", "Linux", "Sistemas embebidos"],
       fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
       url: "https://www.iagora.com/work/en/offer/internship-mexico-it/6524026",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Firmware para termostatos y alarmas: exige C/C++ y bases de electrónica. Publicada el 27 oct 2026, activa el 26 dic.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Firmware para termostatos y alarmas: exige C/C++ y bases de electrónica. Publicada el 27 oct 2026, activa el 26 dic.",
       encontrada: "2026-12-26"
     },
     {
@@ -8561,9 +8570,9 @@ window.VACANTES = {
       stack: ["Power BI", "Python", "SQL", "Excel"],
       fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
       url: "https://www.iagora.com/work/en/offer/internship-mexico-it/6720560",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "OJO: exige graduarte en diciembre de 2027 o después. Enfoque de marketing con análisis de datos. Publicada el 23 dic 2026.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). OJO: exige graduarte en diciembre de 2027 o después. Enfoque de marketing con análisis de datos. Publicada el 23 dic 2026.",
       encontrada: "2026-12-26"
     },
     {
@@ -8639,9 +8648,9 @@ window.VACANTES = {
       stack: ["Excel", "Estadística", "Análisis de datos"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-actuaria-ciencia-de-datos-lomas-chapultepec-en-miguel-hidalgo-40847A1D0522464261373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "OJO: el programa dura 12 meses y son 20 h/semana; confirma que cubra las horas de tu residencia. Análisis en Excel y presentaciones, sin programación.",
+      nota: "28 dic 2026: la oferta ya no está publicada en Computrabajo. OJO: el programa dura 12 meses y son 20 h/semana; confirma que cubra las horas de tu residencia. Análisis en Excel y presentaciones, sin programación.",
       encontrada: "2026-12-27"
     },
     {
@@ -8659,9 +8668,9 @@ window.VACANTES = {
       stack: ["Excel", "Power BI", "Python", "SQL"],
       fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
       url: "https://www.iagora.com/work/en/offer/internship-mexico-finance/6662251",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "OJO: exige que te falte al menos un año para graduarte. Reportes, dashboards y automatización para Finanzas. Publicada el 5 dic 2026, activa el 27 dic.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). OJO: exige que te falte al menos un año para graduarte. Reportes, dashboards y automatización para Finanzas. Publicada el 5 dic 2026, activa el 27 dic.",
       encontrada: "2026-12-27"
     },
     {
@@ -8679,9 +8688,9 @@ window.VACANTES = {
       stack: ["Programa general", "Inglés"],
       fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
       url: "https://www.iagora.com/work/en/offer/internship-mexico-general/6694964",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "OJO: dura 12 meses y las plazas son para I+D y áreas económico-administrativas; pregunta si hay lugar en Sistemas. Dice que las entrevistas empezaron en junio de 2026: confirma que siga recibiendo gente.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). OJO: dura 12 meses y las plazas son para I+D y áreas económico-administrativas; pregunta si hay lugar en Sistemas. Dice que las entrevistas empezaron en junio de 2026: confirma que siga recibiendo gente.",
       encontrada: "2026-12-27"
     },
     {
@@ -8755,9 +8764,9 @@ window.VACANTES = {
       stack: ["Excel", "Análisis de datos"],
       fuente: "iAgora (agregador; toma la oferta del sitio de la empresa)",
       url: "https://www.iagora.com/work/en/offer/internship-mexico-general/6615715",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "Convocatoria general: pregunta si hay lugar en Sistemas antes de postular. Publicada el 24 nov 2026, activa el 28 dic.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Convocatoria general: pregunta si hay lugar en Sistemas antes de postular. Publicada el 24 nov 2026, activa el 28 dic.",
       encontrada: "2026-12-28"
     },
     {
@@ -8774,10 +8783,243 @@ window.VACANTES = {
       stack: ["Cloud", "Veeam", "Excel"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21502030/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "bajo",
-      nota: "OJO: el programa dura 12 meses y el trabajo es cotizar licencias de respaldo Veeam, no operar nube. Publicada hace ~1 semana.",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). OJO: el programa dura 12 meses y el trabajo es cotizar licencias de respaldo Veeam, no operar nube. Publicada hace ~1 semana.",
       encontrada: "2026-12-28"
+    },
+    {
+      id: "clarios-spgg-intern-sap-functional",
+      top: true,
+      titulo: "Intern – SAP Functional",
+      empresa: "Clarios",
+      ciudad: "San Pedro Garza García, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Tiempo completo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de TI, Computación, Sistemas de Negocio o Industrial; Excel, análisis de datos e inglés avanzado.",
+      stack: ["SAP S/4HANA", "Pruebas", "Excel", "Análisis de datos"],
+      fuente: "Clarios Careers (Workday)",
+      url: "https://clarios.wd5.myworkdayjobs.com/es/ClariosCareers/job/Mexico-Nuevo-Len-San-Pedro-Garza-Garcia/Intern---SAP-Functional_WD50648-2",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "Pruebas funcionales, validación de datos y documentación de procesos en SAP; no es programación. Publicada hace más de 30 días.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "sh-fragua-hidalgo-becario-desarrollo-software",
+      top: true,
+      titulo: "Becario de Desarrollo de Software",
+      empresa: "Corporativo Fragua (Farmacias Guadalajara)",
+      ciudad: "Villa de Tezontepec, Hgo.",
+      region: "Hidalgo",
+      modalidad: "Presencial, 30 h por semana",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "Apoyo económico (monto no publicado)",
+      requisitos: "7.º a 9.º semestre de Sistemas Computacionales, Software, Informática o TI. Básicos de Java, Python, JavaScript o C#, SQL, Git y VS Code; seguro facultativo vigente.",
+      stack: ["C#", "Java", "Python", "JavaScript", "SQL", "Git"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/mX6nb_vwtOxz4TTRwfln8ohCFKeraS0Hs2oEI-9EDuqVYldBhqdXQg",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Pide justo tu semestre y tu stack, y libera prácticas. Da comedor, transporte y seguro médico, pero está en Hidalgo. Pregunta el monto del apoyo.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "sh-oraltis-mty-practicante-soluciones-digitales",
+      titulo: "Practicante de Desarrollo de Soluciones Digitales",
+      empresa: "ORALTIS",
+      ciudad: "Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial, 4 a 6 h diarias",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$8,000 – $8,500 MXN/mes",
+      requisitos: "Estudiante activo de Sistemas Computacionales, Software, TI o afín. Programación básica; deseables desarrollo web, Python y SQL. Sin experiencia previa.",
+      stack: ["Desarrollo web", "Python", "SQL", "IA", "Dashboards"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/Lp2OB0RnkHxcsOfi3YT7Kc5CY1jUGoA8uo4NyvOXjJp85hqEiN0BhQ",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Es desarrollo de verdad: plataformas web, aplicaciones internas y un proyecto propio. Horario compatible con la escuela.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "sh-gsf-leon-becario-reporteria-sql",
+      titulo: "Becario Analista de Reportería (SQL Server)",
+      empresa: "GSF Asesores Financieros",
+      ciudad: "San Isidro de Jerez, Gto.",
+      region: "Guanajuato",
+      modalidad: "Presencial, medio tiempo o tiempo completo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "Desde $6,000 MXN/mes",
+      requisitos: "Scripts, vistas, procedimientos almacenados y funciones en SQL Server; reportes, validación de datos y control de versiones. No indica carrera ni semestre.",
+      stack: ["SQL Server", "SQL", "Reportes"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/pqN4qXPErumTVimKEo9WN9283X9GwDiZcxIQEENOf4C3vV8Lzoup1w",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Muy buena para fortalecer SQL Server. Pregunta si la registran como residencia.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "sh-mas-carga-cdmx-practicante-ti",
+      titulo: "Practicante de Tecnologías de la Información (TI)",
+      empresa: "MAS Aerotransportes Mas de Carga",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Presencial, lunes a viernes de 9 a 18 h",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$6,000 MXN/mes",
+      requisitos: "Últimos semestres de Sistemas Computacionales, Informática o TI. Microsoft 365 y Excel; deseable Power BI. Pregunta por seguro facultativo.",
+      stack: ["Excel", "Power BI", "Microsoft 365"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/4ckT9ArF5uXgtES5RCrvwfkV_nFgE3B89C4ASPZCgu5TPuBtllbQlg",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Dashboards y digitalización de procesos, sin programación. Tiempo completo por $6,000.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "sh-amalga-mty-it-office-operations-intern",
+      titulo: "IT Office Operations Intern (soporte técnico)",
+      empresa: "Amalga Group",
+      ciudad: "Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Presencial; soporte TI es de tiempo completo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$11,111 – $11,112 MXN/mes",
+      requisitos: "Últimos semestres de Sistemas, TI o Software para el área de soporte; inglés B2 o más; Windows y macOS, redes básicas y Google Workspace.",
+      stack: ["Soporte TI", "Redes", "Inglés"],
+      fuente: "SimplyHired",
+      url: "https://www.simplyhired.mx/job/5X6Z05sUXH5ahc0hP6syKYAxJSjybHfwnpns-5Mqre9ZAbjAT1lcxA",
+      verificacion: "cerrada",
+      encaje: "bajo",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Bien pagada y con inglés diario, pero es soporte. Puede formalizarse como prácticas profesionales. Pide el área «Jr. Tech Specialist».",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "occ-oxxo-ags-practicante-ingenieria",
+      top: true,
+      titulo: "Practicante de Ingeniería (indicadores y reportes)",
+      empresa: "OXXO (publicada por CANACO Monterrey)",
+      ciudad: "Aguascalientes, Ags.",
+      region: "Aguascalientes",
+      modalidad: "Presencial, lunes a viernes de 8 a 14 h",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$9,000 – $11,300 MXN/mes",
+      requisitos: "Desde 4.º semestre; incluye Ingeniería en Sistemas Computacionales. Excel intermedio con tablas dinámicas.",
+      stack: ["Excel", "Indicadores"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21392866/",
+      verificacion: "cerrada",
+      encaje: "bajo",
+      nota: "28 dic 2026: retirada de la lista a petición del usuario (encaje bajo; la oferta seguía publicada). Acepta tu carrera, paga bien y es medio tiempo en Aguascalientes, pero no es de TI: son indicadores y seguimiento de proyectos. Publicada hace más de un mes.",
+      encontrada: "2026-12-28"
+    },
+    {
+      id: "ct-sincronia-tultitlan-practicante-programacion-datos",
+      titulo: "Practicante de Programación y Análisis de Datos",
+      empresa: "Sincronía Logística",
+      ciudad: "Tultitlán, Edo. Méx.",
+      region: "CDMX",
+      modalidad: "Presencial (la oferta no menciona trabajo remoto)",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "Según tus prácticas, estancias o estadías",
+      pago: "$6,200 MXN/mes",
+      requisitos: "Estudiante de Sistemas, Informática, Ciencia de Datos o afín. Python, bases de datos y Excel. Deseable: SQL, Power BI o Tableau, Pandas y NumPy.",
+      stack: ["Python", "SQL", "Pandas", "Power BI", "Excel"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-programacion-y-analisis-de-datos-en-tultitlan-1016EB112595A45661373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Programas en Python para automatizar procesos y armar reportes. El apoyo es bruto y se paga por semana. El horario se adapta a tus prácticas.",
+      encontrada: "2026-12-29"
+    },
+    {
+      id: "occ-belcorp-cdmx-practicante-datos-cobranza",
+      top: true,
+      titulo: "Practicante de Crédito y Cobranza (análisis de datos)",
+      empresa: "Belcorp",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Híbrido, medio tiempo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$10,000 MXN/mes",
+      requisitos: "Próximo a concluir la carrera o recién egresado de Finanzas, Actuaría, Inteligencia de Negocios, Ciencia de Datos o afín. Excel intermedio-avanzado, SQL y Python básico-intermedio, uso avanzado de herramientas de IA. Prácticas o proyectos previos con datos.",
+      stack: ["SQL", "Python", "Excel", "Power BI", "IA"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21492757/",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Automatizas reportes con SQL, Python e IA, pero dentro de Finanzas. Tu carrera no aparece por nombre («o carreras afines»): confírmalo. Monto bruto, más vales de despensa y restaurante.",
+      encontrada: "2026-12-29"
+    },
+    {
+      id: "occ-probecarios-merida-integracion-datos",
+      titulo: "Becario de Ingeniería (integración de datos)",
+      empresa: "Probecarios (multinacional china de energías renovables)",
+      ciudad: "Mérida, Yuc.",
+      region: "Yucatán",
+      modalidad: "Zona Mérida, lunes a viernes de 9 a 15 h (confirma si es presencial)",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "6 meses",
+      pago: "$8,000 MXN/mes",
+      requisitos: "Estudiante activo desde 6.º semestre de Ing. Eléctrica, Mecánica o Computación. Inglés intermedio-avanzado y Excel intermedio.",
+      stack: ["Datos", "Excel", "Inglés"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21489144/",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Los 6 meses coinciden con tu periodo. Es integración de datos en sistemas internos; pregunta cuánto hay de programación. Beca neta.",
+      encontrada: "2026-12-29"
+    },
+    {
+      id: "occ-invex-cdmx-becario-ciberseguridad",
+      titulo: "Becario de Ciberseguridad",
+      empresa: "INVEX Grupo Financiero",
+      ciudad: "Miguel Hidalgo, CDMX",
+      region: "CDMX",
+      modalidad: "Presencial, lunes a viernes de 9 a 15 h",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "Temporal (duración no especificada)",
+      pago: "No publicado",
+      requisitos: "Ing. en Sistemas, Telecomunicaciones o Computación, pasante o titulado.",
+      stack: ["Ciberseguridad", "Reportes", "Bases de datos"],
+      fuente: "OCC / Computrabajo",
+      url: "https://www.occ.com.mx/empleo/oferta/21509313/",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Con sueldo («competitivo», sin monto), IMSS y prestaciones de ley. Pide pasante: pregunta si aceptan residencia de 9.º semestre. Las tareas son sobre todo reportes y seguimiento.",
+      encontrada: "2026-12-29"
+    },
+    {
+      id: "siemens-cdmx-ssp-systems-modeling-intern",
+      top: true,
+      titulo: "Strategic Student Program – Systems Modeling Intern",
+      empresa: "Siemens Industry Software (Altair México)",
+      ciudad: "Ciudad de México",
+      region: "CDMX",
+      modalidad: "Híbrido, medio tiempo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "Plazo fijo (duración no especificada)",
+      pago: "No publicado",
+      requisitos: "Estudiante activo que se gradúe entre junio y diciembre de 2027, de Ingeniería, Computación o Matemáticas Aplicadas. Inglés avanzado, scripting, MATLAB u Octave, herramientas de modelado 1D y teoría de control.",
+      stack: ["MATLAB", "Octave", "Scripting", "Simulación", "Inglés"],
+      fuente: "Siemens Careers",
+      url: "https://jobs.siemens.com/en_US/externaljobs/JobDetail/507974",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "La fecha de graduación coincide con la tuya y ofrece «sueldo competitivo» sin monto. Es simulación, no desarrollo web. Publicada en junio de 2026 y aún abierta en el portal: postula pronto.",
+      encontrada: "2026-12-29"
     }
   ]
 };

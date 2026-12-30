@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-29",
+  lastUpdated: "2026-12-30",
   searchLog: [
     {
       date: "2026-11-21",
@@ -147,6 +147,10 @@ window.VACANTES = {
     {
       date: "2026-12-29",
       summary: "Búsqueda de las 16:00: 2 nuevas, ambas con monto y de encaje medio: Enel Green Power en CDMX ($8,000, soporte e inventario de TI, híbrido, medio tiempo, último año de carrera) y CESEHSA en Toluca ($6,000, soporte e infraestructura, tiempo completo). 0 cerradas: no había ofertas con fecha límite vencida; la vigencia completa se revisó en la corrida anterior de hoy. No se agregaron las de encaje bajo: tres de Probecarios que exigen seguir inscrito un año o más (BI $9,000, Soporte $9,600 y Ciberseguridad $6,555), San Pablo Farmacia (sin apoyo económico) ni las ya retiradas por el usuario. Oracle y Amazon sin plazas nuevas de TI; los demás portales oficiales no se consultaron."
+    },
+    {
+      date: "2026-12-30",
+      summary: "Búsqueda de las 16:00: 2 nuevas (1 con monto), ambas de encaje alto: Gomsa Camiones en San Luis Potosí (residente de desarrollo y análisis de datos; libera residencias y da apoyo económico, sin monto publicado) y Atenai México (Practicante AI Engineer, 100 % remoto, $10,000–12,000, inglés indispensable). 1 cerrada: Parker Hannifin Toluca – Practicante de Sistemas Computacionales (Residencias), con fecha límite vencida y ya retirada de OCC. No se agregaron: becario de Ingeniería de Software en Cuauhtémoc ($9,600, JavaScript/Python/SQL, OCC 21510690) porque exige seguir inscrito hasta abril de 2028; MSTAR IT Soporte ($9,600), que pide 3.º a 7.º semestre; ni las que piden experiencia o título. Los portales oficiales no se consultaron en esta corrida."
     }
   ],
   items: [
@@ -3886,9 +3890,9 @@ window.VACANTES = {
       stack: [".NET", "SQL", "Soporte TI"],
       fuente: "OCC",
       url: "https://www.occ.com.mx/empleo/oferta/21394125/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Es explícitamente para residencias y pide .NET: de las que mejor encajan contigo.",
+      nota: "30 dic 2026: la oferta ya no está publicada en OCC. Es explícitamente para residencias y pide .NET: de las que mejor encajan contigo.",
       vence: "2026-12-29",
       encontrada: "2026-12-11"
     },
@@ -9198,6 +9202,44 @@ window.VACANTES = {
       encaje: "medio",
       nota: "Libera prácticas o estadía y da apoyo de comedor. Verías servidores, redes, cuentas y tickets, no desarrollo. OJO: son 10 horas al día por $6,000; pregunta si aceptan un horario menor.",
       encontrada: "2026-12-29"
+    },
+    {
+      id: "ct-gomsa-slp-residente-desarrollo-analisis-datos",
+      titulo: "Practicante/Residente – Desarrollo y Análisis de Datos",
+      empresa: "Gomsa Camiones (Mercedes-Benz y Freightliner)",
+      ciudad: "Soledad de Graciano Sánchez, San Luis Potosí",
+      region: "San Luis Potosí",
+      modalidad: "No especificada (pregunta el horario)",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Seguro facultativo activo y disponibilidad de horario. Excel y herramientas digitales. Harías herramientas digitales para Servicio, bases de datos, tableros de control y pruebas.",
+      stack: ["Bases de datos", "Tableros", "Excel", "Pruebas"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicanteresidente-desarrollo-y-analisis-de-datos-en-soledad-de-graciano-sanchez-81984AF443E3FD3261373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Es explícitamente para residentes: libera residencias profesionales y da apoyo económico (no dice cuánto). No menciona lenguajes ni motor de base de datos; pregúntalo junto con el monto, el horario y la duración.",
+      encontrada: "2026-12-30"
+    },
+    {
+      id: "occ-atenai-remoto-practicante-ai-engineer",
+      titulo: "Practicante AI Engineer",
+      empresa: "Atenai México (publicada por Sara Minerva González Hernández)",
+      ciudad: "Ciudad de México (remoto)",
+      region: "Remoto",
+      modalidad: "100 % remoto, tiempo completo, 9:00 a 18:00",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada (contratación permanente)",
+      pago: "$10,000 – $12,000 MXN/mes",
+      requisitos: "Estudiante o recién graduado de Sistemas, Computación o afín. Inglés hablado y escrito indispensable (hay entrevista). Programación básica (Python, Java o C++) y herramientas de IA y aprendizaje automático.",
+      stack: ["Python", "Java", "C++", "IA", "Machine Learning", "Inglés"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21496781/",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Acepta estudiantes, es remota y paga bien. OJO: pide horario completo e inglés en la entrevista, y la publica una persona y no la empresa: verifica a Atenai y que firme convenio de residencia. El mismo puesto aparece también en OCC 21437713 (Growth First).",
+      encontrada: "2026-12-30"
     }
   ]
 };

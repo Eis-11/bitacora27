@@ -155,6 +155,10 @@ window.VACANTES = {
     {
       date: "2026-12-31",
       summary: "Búsqueda de las 9:00 (corrió a las 14:30): 3 nuevas (1 con monto). De encaje alto: Dimex Capital en Monterrey (Ingeniería de Datos con SQL y Python, $10,000–10,600, híbrido, medio tiempo) e IRL en Tlalnepantla (desarrollo de software e IA, apoyo económico sin monto publicado). De encaje medio: Clarios en San Pedro Garza García (oficial, automatización para compras). 4 cerradas: Macro Distribuidora eléctrica Mrj – Practicante de Programación; Operadora de Hospitales Angeles – Becario ó Practicante en Sistemas; R&R It Consulting Negocios Integrales – Desarrollador Fullstack Jr; Laboratorios Grin (vía ANCABE) – Becario de Automatización y Análisis de Datos. Se revisó la vigencia de las 90 de OCC y las 46 de Computrabajo. No se agregaron: Grupo Habi en San Luis Potosí (soporte, sin monto), Softtek Aguascalientes y Nologin (piden 1 año de experiencia) ni las ya retiradas por el usuario. Amazon, Capital One, Thomson Reuters, HP, Intel, Caterpillar, Flex, Continental, Bosch, AUMOVIO y NielsenIQ sin plazas nuevas de TI; GM no se pudo consultar porque pide verificación."
+    },
+    {
+      date: "2026-12-31",
+      summary: "Búsqueda de las 16:00: 2 nuevas (0 con monto), ambas de OCC. De encaje alto: International Motors en Apodaca (software embebido y pruebas con Python y C/C++, híbrido, medio tiempo, inglés avanzado). De encaje medio: ZTE en CDMX (redes y telecomunicaciones, presencial). 0 cerradas: no había ofertas con fecha límite vencida; la vigencia completa se revisó en la corrida anterior de hoy. No se agregaron las repetidas ni las ya retiradas por el usuario, ni las que piden otra carrera, título o experiencia. Amazon, Capital One, Thomson Reuters, HP, Intel, Caterpillar, Clarios, Continental y Bosch sin plazas nuevas de TI; GM no se consultó."
     }
   ],
   items: [
@@ -9301,6 +9305,46 @@ window.VACANTES = {
       verificacion: "oficial",
       encaje: "medio",
       nota: "Automatizarías descargas de reportes, avisos por correo y correcciones de precios para el área de compras. Acepta Sistemas y Software. No publica pago, horario ni herramientas; la oferta está en inglés.",
+      encontrada: "2026-12-31"
+    },
+    {
+      id: "occ-international-motors-apodaca-cab-chassis-intern",
+      top: true,
+      titulo: "Cab and Chassis Functions Intern (software embebido)",
+      empresa: "International Motors México",
+      ciudad: "Apodaca, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Híbrido, medio tiempo",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante activo de 7.º, 8.º o semestres posteriores de Computación, Tecnologías de Software, Electrónica, Eléctrica o Mecatrónica. Nociones de C/C++, Python, electrónica y herramientas de IA. Inglés avanzado (80 %).",
+      stack: ["Python", "C/C++", "Pruebas automatizadas", "Automatización", "IA"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21435872/",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Es desarrollo de verdad: herramientas y casos de prueba con Python y funciones de software para camiones en C/C++. Acepta tu carrera y semestre. No publica el pago; otras prácticas de la misma empresa en OCC anuncian unos $11,025 al mes. Se publicó hace ~1 mes: confirma que siga abierta.",
+      encontrada: "2026-12-31"
+    },
+    {
+      id: "occ-zte-cdmx-engineering-intern-redes",
+      top: true,
+      titulo: "Engineering Intern (redes y telecomunicaciones)",
+      empresa: "ZTE",
+      ciudad: "Miguel Hidalgo, CDMX",
+      region: "CDMX",
+      modalidad: "Presencial",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudios universitarios sin título en TI o afín. Conocimientos y experiencia en redes y telecomunicaciones. Inglés intermedio-avanzado.",
+      stack: ["Redes", "Telecomunicaciones", "Soporte"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21421378/",
+      verificacion: "agregador",
+      encaje: "medio",
+      nota: "Es de redes, no de desarrollo: diseño, configuración y diagnóstico. Pide experiencia en redes, pero no dice cuánta. No publica pago ni duración. Se publicó hace ~1 mes: confirma que siga abierta.",
       encontrada: "2026-12-31"
     }
   ]

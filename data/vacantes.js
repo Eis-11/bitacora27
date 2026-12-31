@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-30",
+  lastUpdated: "2026-12-31",
   searchLog: [
     {
       date: "2026-11-21",
@@ -151,6 +151,10 @@ window.VACANTES = {
     {
       date: "2026-12-30",
       summary: "Búsqueda de las 16:00: 2 nuevas (1 con monto), ambas de encaje alto: Gomsa Camiones en San Luis Potosí (residente de desarrollo y análisis de datos; libera residencias y da apoyo económico, sin monto publicado) y Atenai México (Practicante AI Engineer, 100 % remoto, $10,000–12,000, inglés indispensable). 1 cerrada: Parker Hannifin Toluca – Practicante de Sistemas Computacionales (Residencias), con fecha límite vencida y ya retirada de OCC. No se agregaron: becario de Ingeniería de Software en Cuauhtémoc ($9,600, JavaScript/Python/SQL, OCC 21510690) porque exige seguir inscrito hasta abril de 2028; MSTAR IT Soporte ($9,600), que pide 3.º a 7.º semestre; ni las que piden experiencia o título. Los portales oficiales no se consultaron en esta corrida."
+    },
+    {
+      date: "2026-12-31",
+      summary: "Búsqueda de las 9:00 (corrió a las 14:30): 3 nuevas (1 con monto). De encaje alto: Dimex Capital en Monterrey (Ingeniería de Datos con SQL y Python, $10,000–10,600, híbrido, medio tiempo) e IRL en Tlalnepantla (desarrollo de software e IA, apoyo económico sin monto publicado). De encaje medio: Clarios en San Pedro Garza García (oficial, automatización para compras). 4 cerradas: Macro Distribuidora eléctrica Mrj – Practicante de Programación; Operadora de Hospitales Angeles – Becario ó Practicante en Sistemas; R&R It Consulting Negocios Integrales – Desarrollador Fullstack Jr; Laboratorios Grin (vía ANCABE) – Becario de Automatización y Análisis de Datos. Se revisó la vigencia de las 90 de OCC y las 46 de Computrabajo. No se agregaron: Grupo Habi en San Luis Potosí (soporte, sin monto), Softtek Aguascalientes y Nologin (piden 1 año de experiencia) ni las ya retiradas por el usuario. Amazon, Capital One, Thomson Reuters, HP, Intel, Caterpillar, Flex, Continental, Bosch, AUMOVIO y NielsenIQ sin plazas nuevas de TI; GM no se pudo consultar porque pide verificación."
     }
   ],
   items: [
@@ -5352,9 +5356,9 @@ window.VACANTES = {
       stack: ["Python", "JavaScript", "SQL", "Web"],
       fuente: "OCC Mundial",
       url: "https://www.occ.com.mx/empleo/oferta/21395092/",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "alto",
-      nota: "Sueldo no publicado.",
+      nota: "31 dic 2026: la oferta ya no está publicada en OCC. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5390,9 +5394,9 @@ window.VACANTES = {
       stack: ["Sistemas"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-o-practicante-en-sistemas-en-benito-juarez-9648E2D04D27F7CC61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Busca recién egresados: pregunta si aceptan estudiantes en residencia. Sueldo no publicado.",
+      nota: "31 dic 2026: la oferta ya no está publicada en Computrabajo. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -5754,9 +5758,9 @@ window.VACANTES = {
       stack: ["Python", "JavaScript", "C#/.NET", "SQL", "Cloud", "DevOps"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-fullstack-jr-presencial-en-naucalpan-de-juarez-F70793FA19B3BBCD61373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
+      nota: "31 dic 2026: la oferta ya no está publicada en Computrabajo. Empleo de entrada (piden poca o ninguna experiencia), no es práctica: pregunta si te aceptan con convenio de residencia. Busca recién egresados: pregunta si aceptan estudiantes en residencia. Tiempo completo: confirma que lo puedan registrar como residencia. Sueldo no publicado.",
       encontrada: "2026-12-11"
     },
     {
@@ -6384,9 +6388,9 @@ window.VACANTES = {
       stack: ["Python","Power BI","Power Automate","Power Apps","Excel"],
       fuente: "Computrabajo",
       url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-automatizacion-y-analisis-de-datos-en-benito-juarez-62ABDAEF992F001761373E686DCF3405",
-      verificacion: "agregador",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Buen perfil de automatización y datos; dura 12 meses, así que confirma si aceptan enero–junio.",
+      nota: "31 dic 2026: la oferta ya no está publicada en Computrabajo. Buen perfil de automatización y datos; dura 12 meses, así que confirma si aceptan enero–junio.",
       encontrada: "2026-12-24"
     },
     {
@@ -9240,6 +9244,64 @@ window.VACANTES = {
       encaje: "alto",
       nota: "Acepta estudiantes, es remota y paga bien. OJO: pide horario completo e inglés en la entrevista, y la publica una persona y no la empresa: verifica a Atenai y que firme convenio de residencia. El mismo puesto aparece también en OCC 21437713 (Growth First).",
       encontrada: "2026-12-30"
+    },
+    {
+      id: "occ-dimex-mty-practicante-ingenieria-datos",
+      titulo: "Practicante de Ingeniería de Datos",
+      empresa: "Dimex Capital (dmX)",
+      ciudad: "Monterrey, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "Híbrido, medio tiempo, 9:00 a 14:00",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "$10,000 – $10,600 MXN/mes",
+      requisitos: "Estudiante de Sistemas, Ingeniería de Datos, Informática o afín. Bases de datos, SQL y Python; transformación de datos desde APIs, Excel y archivos planos. Opcional: Azure / Fabric.",
+      stack: ["SQL", "Python", "APIs", "Azure", "Microsoft Fabric"],
+      fuente: "OCC",
+      url: "https://www.occ.com.mx/empleo/oferta/21511073/",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Son prácticas profesionales con convenio y seguro de Caintra, medio tiempo y buen pago. Parte del trabajo es atender tickets y accesos del área de datos. Pregunta la duración y si lo registran como residencia.",
+      encontrada: "2026-12-31"
+    },
+    {
+      id: "ct-irl-tlalnepantla-becario-desarrollo-software-ia",
+      titulo: "Becario de Desarrollo de Software e Inteligencia Artificial",
+      empresa: "IRL Soluciones y Servicios Empresariales",
+      ciudad: "Tlalnepantla de Baz, Edo. Méx.",
+      region: "CDMX",
+      modalidad: "Lunes a viernes de 9:00 a 14:00",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "A convenir",
+      requisitos: "Estudiante activo de Sistemas Computacionales, Desarrollo de Software, TI o afín, con seguro facultativo vigente y disponibilidad para prácticas o servicio social. Bases de desarrollo Full Stack e interés en IA aplicada al desarrollo.",
+      stack: ["Full Stack", "IA", "Bases de datos", "Automatización", "Pruebas"],
+      fuente: "Computrabajo",
+      url: "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-becario-de-desarrollo-de-software-e-inteligencia-artificial-en-tlalnepantla-de-baz-208AAF9D8414D14B61373E686DCF3405",
+      verificacion: "agregador",
+      encaje: "alto",
+      nota: "Es desarrollo de herramientas internas, con pruebas, documentación y apoyo a usuarios. Da apoyo económico, pero no dice cuánto. No menciona lenguajes: pregúntalos junto con el monto y la duración.",
+      encontrada: "2026-12-31"
+    },
+    {
+      id: "clarios-spgg-intern-supply-chain-analytics",
+      top: true,
+      titulo: "Intern – Supply Chain Analytics",
+      empresa: "Clarios",
+      ciudad: "San Pedro Garza García, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "No especificada",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de Sistemas, Software, Ciencia de Datos, Industrial o Mecatrónica. Interés en automatización y transformación digital; nociones de compras.",
+      stack: ["Automatización", "Análisis de datos", "Reportes"],
+      fuente: "Clarios Careers (Workday)",
+      url: "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/Mexico-Nuevo-Len-San-Pedro-Garza-Garcia/Intern---Supply-Chain-Analytics_WD51664-2",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "Automatizarías descargas de reportes, avisos por correo y correcciones de precios para el área de compras. Acepta Sistemas y Software. No publica pago, horario ni herramientas; la oferta está en inglés.",
+      encontrada: "2026-12-31"
     }
   ]
 };

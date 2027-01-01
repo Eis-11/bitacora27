@@ -163,6 +163,10 @@ window.VACANTES = {
     {
       date: "2027-01-01",
       summary: "Búsqueda de las 9:00 (corrió a las 14:05): 1 nueva (0 con monto), de encaje medio: Clarios Internship Program en San Pedro Garza García (oficial; acepta TI desde 5.º semestre y menciona Python, Power BI y Power Apps; pide inglés avanzado). 1 cerrada: Intel Guadalajara – Silicon Design Flows and Methodology Intern, ya retirada de su portal. Se revisó la vigencia de las 92 de OCC y las 44 de Computrabajo: todas siguen publicadas. En OCC (116 búsquedas) y Computrabajo (96) no hubo nuevas que cumplieran; no se agregaron: ASEC Chihuahua (PLC y robótica), Grupo Premier Culiacán (practicantes de varias áreas, sin detalle de Sistemas), Probecarios Automatización Toluca (pide electrónica o mecatrónica), ANCABE Inteligencia de Negocios (pide Actuaría, Economía o Industrial) ni los puestos junior que piden título o experiencia. Amazon, Capital One, Thomson Reuters, HP, Caterpillar, Flex, Continental, Bosch, AUMOVIO, NielsenIQ y Toshiba sin plazas nuevas de TI; GM no se consultó."
+    },
+    {
+      date: "2027-01-01",
+      summary: "Búsqueda de las 16:00: 0 nuevas y 0 cerradas. Se hicieron 116 búsquedas en OCC y 100 en Computrabajo; lo que cumple ya estaba registrado. Ninguna oferta tiene la fecha límite vencida; la vigencia completa se revisó en la corrida anterior de hoy. No se agregaron: Fonelli CDMX (Full Stack Junior con C#/ASP.NET Core y Angular, pide 1 a 2 años de experiencia), Unibien (Web y Automatización Jr, $15,000, pide título), Grupo Cantec (Trainee en IA, pide carrera concluida), Evenplan Querétaro ($8,000, inventarios y datos, exige seguir inscrito hasta diciembre de 2027) ni Continental y AUMOVIO (automatización de procesos para Industrial, Mecánica o Logística). Amazon, Capital One, Bosch y NielsenIQ sin plazas nuevas de TI; Thomson Reuters, HP, Intel, Clarios y Caterpillar no se pudieron consultar porque su portal limitó las consultas, y GM no se consultó."
     }
   ],
   items: [

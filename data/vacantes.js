@@ -12,7 +12,7 @@
  * encaje:       "alto" | "medio" | "bajo"  (fechas ene–jun 2027 + perfil ISC 9° semestre + stack C#/JS/SQL)
  */
 window.VACANTES = {
-  lastUpdated: "2026-12-31",
+  lastUpdated: "2027-01-01",
   searchLog: [
     {
       date: "2026-11-21",
@@ -159,6 +159,10 @@ window.VACANTES = {
     {
       date: "2026-12-31",
       summary: "Búsqueda de las 16:00: 2 nuevas (0 con monto), ambas de OCC. De encaje alto: International Motors en Apodaca (software embebido y pruebas con Python y C/C++, híbrido, medio tiempo, inglés avanzado). De encaje medio: ZTE en CDMX (redes y telecomunicaciones, presencial). 0 cerradas: no había ofertas con fecha límite vencida; la vigencia completa se revisó en la corrida anterior de hoy. No se agregaron las repetidas ni las ya retiradas por el usuario, ni las que piden otra carrera, título o experiencia. Amazon, Capital One, Thomson Reuters, HP, Intel, Caterpillar, Clarios, Continental y Bosch sin plazas nuevas de TI; GM no se consultó."
+    },
+    {
+      date: "2027-01-01",
+      summary: "Búsqueda de las 9:00 (corrió a las 14:05): 1 nueva (0 con monto), de encaje medio: Clarios Internship Program en San Pedro Garza García (oficial; acepta TI desde 5.º semestre y menciona Python, Power BI y Power Apps; pide inglés avanzado). 1 cerrada: Intel Guadalajara – Silicon Design Flows and Methodology Intern, ya retirada de su portal. Se revisó la vigencia de las 92 de OCC y las 44 de Computrabajo: todas siguen publicadas. En OCC (116 búsquedas) y Computrabajo (96) no hubo nuevas que cumplieran; no se agregaron: ASEC Chihuahua (PLC y robótica), Grupo Premier Culiacán (practicantes de varias áreas, sin detalle de Sistemas), Probecarios Automatización Toluca (pide electrónica o mecatrónica), ANCABE Inteligencia de Negocios (pide Actuaría, Economía o Industrial) ni los puestos junior que piden título o experiencia. Amazon, Capital One, Thomson Reuters, HP, Caterpillar, Flex, Continental, Bosch, AUMOVIO, NielsenIQ y Toshiba sin plazas nuevas de TI; GM no se consultó."
     }
   ],
   items: [
@@ -556,9 +560,9 @@ window.VACANTES = {
       stack: ["Python", "Automatización", "Herramientas internas"],
       fuente: "Intel Careers (Workday, oficial, JR0286647)",
       url: "https://intel.wd1.myworkdayjobs.com/External/job/Mexico-Guadalajara/Silicon-Design---Flows-and-Methodology-Intern_JR0286647",
-      verificacion: "oficial",
+      verificacion: "cerrada",
       encaje: "medio",
-      nota: "Parte del trabajo es programar herramientas internas y automatizar flujos. El área es de hardware, pero el trabajo diario es más de software.",
+      nota: "1 ene 2027: la oferta ya no está publicada en el portal de Intel. Parte del trabajo es programar herramientas internas y automatizar flujos. El área es de hardware, pero el trabajo diario es más de software.",
       encontrada: "2026-11-22"
     },
     {
@@ -9346,6 +9350,26 @@ window.VACANTES = {
       encaje: "medio",
       nota: "Es de redes, no de desarrollo: diseño, configuración y diagnóstico. Pide experiencia en redes, pero no dice cuánta. No publica pago ni duración. Se publicó hace ~1 mes: confirma que siga abierta.",
       encontrada: "2026-12-31"
+    },
+    {
+      id: "clarios-spgg-internship-program-mexico",
+      top: true,
+      titulo: "Clarios Internship Program – Mexico (prácticas profesionales)",
+      empresa: "Clarios",
+      ciudad: "San Pedro Garza García, N.L.",
+      region: "Monterrey (Nuevo León)",
+      modalidad: "No especificada",
+      inicio: "No especificado (pregunta si puede ser enero 2027)",
+      duracion: "No especificada",
+      pago: "No publicado",
+      requisitos: "Estudiante de Ingeniería, TI, administrativas o afines, de 5.º semestre en adelante. Herramientas como Office, Power Apps, Power BI o Python. Inglés avanzado. De preferencia, servicio social terminado.",
+      stack: ["Python", "Power BI", "Power Apps"],
+      fuente: "Clarios Careers (Workday)",
+      url: "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/Mexico-Nuevo-Len-San-Pedro-Garza-Garcia/Clarios-Internship-Program---Mexico_WD40330",
+      verificacion: "oficial",
+      encaje: "medio",
+      nota: "Es la convocatoria general de prácticas de Clarios: acepta TI, pero no dice área ni proyecto. Al postular, aclara que buscas software o datos. No publica pago, horario ni duración. Lleva más de 30 días publicada.",
+      encontrada: "2027-01-01"
     }
   ]
 };
